@@ -1,0 +1,217 @@
+SYNTHÈSE DE L'OPÉRATION REACTIV ET ÉTAT DES LIEUX DES VIOLATIONS DE DONNÉES DE L'ÉTAT EN OCTOBRE deux mille vingt-six.
+
+LEXIQUE COMPLET.
+
+      L'ANSSI désigne l'Agence nationale de la sécurité des systèmes d'information qui coordonne la réponse technique et l'appui aux ministères.
+
+      REACTIV désigne le dispositif REponse & ACTion Interministérielle face aux Violations de données mis en place le premier septembre deux mille vingt-six.
+
+      Le MFA désigne l'authentification multifacteur ou double authentification permettant de renforcer la protection des comptes.
+
+      Un infostealer désigne un programme destiné à voler des informations sensibles comme des données de connexion.
+
+      L'IDOR désigne une vulnérabilité de type Indirect Object Reference qui permet d'accéder à un objet sans authentification après une première connexion.
+
+      Le RIE désigne le Réseau interministériel de l'État utilisé pour la latéralisation des attaquants.
+
+      Le MEAE désigne le Ministère de l'Europe et des Affaires étrangères qui a subi une intrusion sur son portail des bibliothèques le vingt octobre deux mille vingt-six.
+
+      L'OFB désigne l'Office français de la biodiversité qui a vu les données de plus de mille personnes exposées le quatre octobre deux mille vingt-six.
+
+      France Travail désigne l'organisme dont la vente de données de plus de soixante mille agents et professionnels a été revendiquée le huit octobre deux mille vingt-six.
+
+      La CAF désigne la Caisse d'allocations familiales dont la plateforme vacaf.org a subi une exfiltration de données concernant près de un virgule deux million de dossiers entre le huit et le dix octobre deux mille vingt-six.
+
+      L'ASP désigne l'Agence de service et de paiement qui a vu le portail DEFI compromis avec l'exfiltration de données de trente mille cinq cents usagers.
+
+      Le CERT-FR désigne le site publiant les bulletins d'alerte pour les vulnérabilités critiques qualifiées par l'ANSSI.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET OBJECTIFS DE L'OPÉRATION REACTIV.
+
+   A. Origine et mission de l'opération.
+
+      L'opération REACTIV a été initiée suite à l'intensification des attaques cybercriminelles liées à des violations de données affectant les services de l'État.
+
+      Le premier septembre deux mille vingt-six, le Premier ministre a demandé à l'ANSSI de mettre en place une capacité renforcée de réaction, d'intervention et d'assistance.
+
+      Le nom de l'opération signifie REponse & ACTion Interministérielle face aux Violations de données.
+
+      Ce dispositif opérationnel permet de mobiliser immédiatement les compétences et les moyens nécessaires pour intervenir aux côtés des ministères concernés.
+
+      L'opération consiste en un basculement immédiat des efforts opérationnels de l'ANSSI pour renforcer l'appui fourni dans le traitement des compromissions de comptes et l'analyse des violations.
+
+   B. Renforcement de l'autorité de l'ANSSI.
+
+      Dans le cadre de cette opération, l'autorité de l'ANSSI est renforcée pour mieux protéger les données des citoyens confiées aux administrations.
+
+      L'Agence dispose désormais de la possibilité de faire prendre aux ministères, dans des délais contraints, les mesures d'urgence qui s'imposent.
+
+      Une communication technique de crise est centralisée par l'ANSSI en cas d'attaque relative à cette menace touchant des services de l'État.
+
+   C. Lien avec la feuille de route de sécurité numérique deux mille vingt-six à deux mille vingt-sept.
+
+      L'opération REACTIV contribue au déploiement opérationnel des mesures de la feuille de route des efforts prioritaires en matière de sécurité numérique de l'État deux mille vingt-six à deux mille vingt-sept.
+
+      Le Premier ministre a demandé l'accélération de la mise en œuvre de cette feuille de route pour rehausser durablement le niveau de sécurité des systèmes d'information.
+
+      La réalisation des objectifs deux mille vingt-six de cette feuille de route progresse notablement et atteint soixante-dix pour cent d'avancement au plan interministériel.
+
+II. TENDANCES ET VULNÉRABILITÉS CYBERNÉTIQUES.
+
+   A. Évolution du nombre de violations de données.
+
+      Depuis le trente septembre deux mille vingt-six, date du précédent point de situation, soixante-quatre nouvelles violations de données ont été signalées à l'ANSSI.
+
+      Sur l'ensemble de ces événements de sécurité, cinq concernent des ministères ou des organismes sous tutelle et font l'objet d'un traitement avec l'appui de l'ANSSI.
+
+      Concernant le périmètre spécifique des ministères, l'ANSSI observe une baisse importante du nombre de violations de données détectées ou revendiquées par rapport au dernier point de situation.
+
+   B. Typologie des vulnérabilités récurrentes.
+
+      L'ensemble des violations de données exploitées s'appuient sur des faiblesses et des vulnérabilités déjà mentionnées dans le point de situation de septembre deux mille vingt-six.
+
+      Les attaquants exploitent notamment l'absence de double authentification ou une authentification faible, ainsi que des problèmes liés à la sous-traitance et à la chaîne d'approvisionnement.
+
+      D'autres vulnérabilités sont systématiquement identifiées, comme la compromission de comptes par le biais d'infostealers, les défauts de développement et de configuration ou encore les vulnérabilités de type IDOR.
+
+      Les investigations montrent une technique récurrente consistant à réutiliser des secrets volés pour accéder légitimement aux applications ministérielles et extraire les données.
+
+   C. État d'avancement des mesures de sécurisation.
+
+      Les progrès réalisés sur les mesures de sécurisation sont jugés significatifs, particulièrement en ce qui concerne la mise en œuvre du MFA.
+
+      La réalisation des objectifs de l'année deux mille vingt-six de la feuille de route des efforts prioritaires en matière de sécurité numérique de l'État deux mille vingt-six à deux mille vingt-sept progresse de manière notable.
+
+      Le taux d'avancement de cette feuille de route atteint actuellement soixante-dix pour cent au plan interministériel.
+
+III. IMPACTS DES VIOLATIONS ET MÉTHODES DE DÉFENSE.
+
+   A. Nature des données exfiltrées.
+
+      L'exfiltration de données personnelles constitue l'impact principal des violations observées durant le mois d'octobre deux mille vingt-six. Les attaquants ciblent prioritairement les données d'identité et d'authentification comme les annuaires internes, les condensats de mots de passe ainsi que les comptes de service et de migration.
+
+      Les dossiers relatifs aux mineurs sont également touchés avec l'exfiltration d'identités, de dates de naissance d'enfants, de réservations de séjours et de dossiers d'aides. Les données sociales et financières sont visées par le vol de dossiers d'allocataires incluant le nom, le matricule, le quotient familial et la composition familiale.
+
+      Les informations de paiement et d'aides financières sont également compromises lors de ces incidents. Les données professionnelles et RH subissent des fuites concernant les coordonnées des agents comme les téléphones ou la gestion de la formation des personnels sur plusieurs années.
+
+      Enfin, les contenus de messagerie sont impactés puisque les boîtes aux lettres sont accédées et exfiltrées pour tout compte compromis. Des communications sont réalisées auprès des personnes concernées lorsque la nature des données le justifie.
+
+   B. Rôle et actions techniques de l'ANSSI.
+
+      L'ANSSI assure la coordination technique des opérations et le partage des marqueurs d'attaque entre les différents acteurs. Elle apporte un appui direct à l'analyse forensique et à la remédiation des systèmes d'information touchés.
+
+      L'Agence déploie des plans de remédiation structurés qui s'appuient sur la feuille de route des efforts prioritaires en matière de sécurité numérique de l'État deux mille vingt-six à deux mille vingt-sept. Ces plans intègrent des exigences techniques constituant un socle minimal de sécurité établi à partir des investigations de REACTIV et des audits.
+
+      Dans le cadre de l'opération REACTIV, l'autorité de l'ANSSI est renforcée pour permettre aux ministères de prendre des mesures d'urgence dans des délais contraints. L'Agence centralise également la communication technique de crise en cas d'attaque relative à cette menace touchant des services de l'État.
+
+      L'Agence mène des travaux d'investigation et des audits, comme pour l'application BNUM ou les portails de l'ASP. Elle publie également des retours d'expérience, notamment celui du vingt octobre sur les violations de données applicatives.
+
+   C. Stratégies d'endiguement et de remédiation.
+
+      La première action d'endiguement consiste à renouveler les secrets d'authentification qui sont compromis ou suspectés de l'être. Cette mesure vise à contrer la technique récurrente de réutilisation de secrets volés pour accéder légitimement aux applications ministérielles.
+
+      La protection des comptes doit être renforcée par la mise en place systématique d'une authentification forte et par un contrôle strict des comptes à privilèges. Le déploiement de l'authentification multifacteur progresse de manière significative avec un avancement de soixante-dix pour cent au plan interministériel.
+
+      Le durcissement du filtrage des accès est impératif pour empêcher l'exfiltration des données. Il est également nécessaire de renforcer la sécurité des applications, particulièrement pour les services exposés à internet ou des réseaux tiers.
+
+      Les ministères mettent en œuvre des plans de continuité d'activité et de remédiation pour élever durablement le niveau de sécurité. Ces actions incluent le durcissement des accès d'administration et une supervision renforcée des flux de données.
+
+IV. SUIVI DES INCIDENTS PAR MINISTÈRES ET ORGANISMES.
+
+   A. Éducation nationale et Affaires étrangères.
+
+      Le ministère de l'Éducation nationale a rapporté entre juillet et septembre deux mille vingt-six des incidents de sécurité ciblant vingt-cinq des trente académies.
+
+      L'attaquant a pu accéder à plusieurs services nationaux déconcentrés et exfiltrer des données comme des annuaires, des bases applicatives ou des boîtes aux lettres.
+
+      Un plan de remédiation construit avec l'ANSSI est mis en œuvre pour durcir les accès d'administration et la supervision des flux de données.
+
+      Le ministère de l'Europe et des Affaires étrangères a détecté une intrusion dans l'environnement de production de son portail des bibliothèques le vingt octobre deux mille vingt-six.
+
+      Cette attaque a permis l'accès aux données personnelles d'une centaine d'utilisateurs via l'usage de comptes techniques volés sur un serveur compromis.
+
+   B. Économie, finances et Transition écologique.
+
+      La Direction générale des finances publiques a subi en août deux mille vingt-six des incidents ayant entraîné l'exfiltration de données fiscales et cadastrales.
+
+      L'ANSSI conduit actuellement plusieurs audits pour vérifier l'effet du plan de remédiation mis en place par la DGFIP.
+
+      L'ANSSI concentre ses efforts sur l'application Bureau numérique en poursuivant les investigations et l'appui à la remédiation.
+
+      L'Office français de la biodiversité a subi le quatre octobre deux mille vingt-six l'exploitation d'une vulnérabilité de type IDOR sur son API de paiement.
+
+      Cette faille sur le portail de l'examen du permis de chasser a exposé les données personnelles de plus de mille personnes, dont des mineurs.
+
+   C. Travail, Solidarités et Agriculture.
+
+      Le huit octobre deux mille vingt-six, la vente de données concernant plus de soixante mille agents et professionnels a été revendiquée sur un forum cybercriminel.
+
+      La compromission d'un compte d'agent avec validation du second facteur par SMS a permis l'exfiltration de données le vingt-six septembre deux mille vingt-six.
+
+      La plateforme vacaf.org a subi une violation de données le neuf octobre deux mille vingt-six touchant près de un virgule deux million de dossiers.
+
+      L'exploitation de comptes de partenaires via des infostealers et d'une vulnérabilité IDOR a permis une extraction automatisée de données entre le huit et le dix octobre deux mille vingt-six.
+
+      Le ministère de l'Agriculture a identifié des certificats VPN compromis, mais l'authentification multifacteur a empêché toute connexion de l'attaquant.
+
+      L'Agence de service et de paiement a vu son portail DEFI compromis par un compte usurpé, entraînant l'exfiltration des données de trente mille cinq cents usagers.
+
+V. FOCUS SUR LES NOUVEAUX INCIDENTS CRITIQUES D'OCTOBRE deux mille vingt-six.
+
+   A. Compromissions de l'OFB et de la plateforme VACAF.
+
+      Le quatre octobre deux mille vingt-six, l'Office français de la biodiversité a subi l'exploitation d'une vulnérabilité de type IDOR sur l'API de paiement de son portail d'inscription au permis de chasser.
+
+      Cette faille a exposé les données personnelles de plus de mille personnes, dont des mineurs, qui ont été publiées en accès libre le jour même.
+
+      L'application a été mise hors ligne le soir de l'incident et les usagers ont reçu un message de vigilance individuel.
+
+      Le site a pu être remis en ligne au cours du mois d'octobre après la correction des vulnérabilités.
+
+      La plateforme vacaf.org du dispositif d'aide aux vacances des caisses d'allocations familiales a été victime d'une violation détectée le neuf octobre deux mille vingt-six.
+
+      L'attaque a utilisé des identifiants de partenaires issus d'infostealers sans double authentification et une URL exposant les identifiants des dossiers pour extraire des données entre le huit et le dix octobre.
+
+      Près de un virgule deux million de dossiers sont concernés, incluant les noms, les matricules CAF, le quotient familial, les identités de mineurs, les aides financières et les réservations.
+
+      Le service a été mis hors ligne et la remise en ligne est conditionnée par un test d'intrusion et la mise en œuvre d'un mécanisme de double authentification.
+
+   B. Fuites de données chez France Travail et l'ASP.
+
+      Le huit octobre deux mille vingt-six, la vente de données concernant plus de soixante mille agents et professionnels a été revendiquée sur un forum cybercriminel.
+
+      La compromission a été réalisée le vingt-six septembre via le compte d'un agent avec validation du second facteur par SMS, permettant l'exfiltration de noms, d'e-mails, de téléphones et d'identifiants internes.
+
+      L'Agence de service et de paiement a fait l'objet de plusieurs violations de données sans lien identifié entre elles au cours des derniers mois.
+
+      Le portail DEFI, dédié à la rémunération des stagiaires, a été compromis via un compte usurpé et une vulnérabilité, avec une attaque revendiquée le neuf octobre deux mille vingt-six.
+
+      L'exfiltration sur ce portail concerne trente mille cinq cents usagers qui ont été notifiés après l'isolement immédiat du service.
+
+      L'ASP a lancé un processus de durcissement de sa sécurité par la revue de ses portails et l'amélioration de la détection en lien avec ses ministères de tutelles et l'ANSSI.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre un signalement, qui est un événement inattendu menaçant la sécurité, avec un incident, qui correspond à une compromission avérée ou une attaque réussie.
+
+      La baisse du nombre de violations détectées sur le périmètre des ministères ne signifie pas une absence de menace, mais reflète une évolution de la situation opérationnelle.
+
+      L'usage de secrets volés pour accéder légitimement aux données est une technique récurrente qui nécessite le renouvellement des secrets et le durcissement des accès.
+
+      Les vulnérabilités comme l'absence de MFA ou les failles IDOR sont des éléments déjà mentionnés en septembre deux mille vingt-six et font l'objet d'un traitement particulier.
+
+      L'avancement de la feuille de route des efforts prioritaires en matière de sécurité numérique de l'État atteint soixante-dix pour cent au plan interministériel.
+
+EXEMPLES CITÉS.
+
+      L'Office français de la biodiversité a subi une exploitation de vulnérabilité IDOR sur son API de paiement le quatre octobre deux mille vingt-six, exposant les données de plus de mille personnes.
+
+      La plateforme VACAF a vu près de un virgule deux million de dossiers compromis entre le huit et le dix octobre deux mille vingt-six suite à l'utilisation d'infostealers et de failles IDOR.
+
+      France Travail a fait l'objet d'une revendication de vente de données concernant plus de soixante mille agents et professionnels sur un forum cybercriminel le huit octobre deux mille vingt-six.
+
+      L'ASP a notifié trente mille cinq cents usagers après la compromission du portail DEFI survenue le trente septembre deux mille vingt-six par l'usurpation d'un compte.
+
+      Depuis le trente septembre deux mille vingt-six, soixante-quatre nouvelles violations de données ont été portées à la connaissance de l'ANSSI, dont cinq concernent des ministères ou organismes sous tutelle.

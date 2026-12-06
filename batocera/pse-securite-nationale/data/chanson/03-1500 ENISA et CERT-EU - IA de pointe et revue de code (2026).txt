@@ -1,0 +1,53 @@
+TITRE : Cyber Code Riddim Riddim
+
+[Intro]
+ENISA et CERT-EU dans la vibration,
+L'intelligence artificielle pour la nation.
+
+[Couplet 1]
+L'action clé quatre du plan de l'Union,
+Vigilo arrive en septembre deux mille vingt-six pour la mission.
+Vingt-sept bases de code ont été passées au scanner,
+Vingt-cinq en open-source pour bien les tester.
+GPT-cinq point cinq et Anthropic Mythos cinq,
+Des modèles de pointe pour un audit de haut niveau, sans déclin.
+Deux cent vingt problèmes ont été détectés par l'IA,
+Mais l'œil de l'expert reste le seul vrai guide ici-bas.
+
+[Refrain]
+L'IA trouve les failles, mais l'humain garde le contrôle,
+Pour la cybersécurité, c'est notre seul rôle.
+Vérifie la sévérité, ne laisse pas l'automate décider,
+Dans le rythme du code, on doit tous valider.
+
+[Couplet 2]
+Quatre nouveaux CVE ont été attribués,
+Quatre-vingt-quinze pour cent de vrais positifs confirmés.
+L'IA surestime souvent la gravité du danger,
+Sans le contexte du déploiement, elle peut s'égarer.
+Vigilo est spécialisé, plus précis que les agents,
+Alors que les outils généraux sont moins exigeants.
+Six mille six cent quarante-huit virgule quatre-vingt-dix euros le coût,
+Pour protéger les services, on reste debout.
+
+[Refrain]
+L'IA trouve les failles, mais l'humain garde le contrôle,
+Pour la cybersécurité, c'est notre seul rôle.
+Vérifie la sévérité, ne laisse pas l'automate décider,
+Dans le rythme du code, on doit tous valider.
+
+[Pont]
+Utilise la CVD pour signaler les erreurs,
+Le CERT-EU coordonne pour éviter les frayeurs.
+Dans un bac à sable, l'environnement est isolé,
+Pour que la sécurité reste toujours préservée.
+
+[Refrain final]
+L'IA trouve les failles, mais l'humain garde le contrôle,
+Pour la cybersécurité, c'est notre seul rôle.
+Vérifie la sévérité, ne laisse pas l'automate décider,
+Dans le rythme du code, on doit tous valider.
+
+[Outro]
+L'expertise humaine est la clé de la loi,
+Cybersécurité de l'Union, on garde la foi.

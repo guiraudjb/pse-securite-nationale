@@ -1,4 +1,4 @@
-DGSI, FLASH INGÉRENCE ÉCONOMIQUE 2026, NUMÉROS 118 À 123, DÉPLACEMENTS, APPLICATIONS ET AUDITS ÉTRANGERS, RECHERCHE, MODES OPÉRATOIRES ET CADEAUX.
+DGSI, FLASH INGÉRENCE ÉCONOMIQUE 2026, NUMÉROS 118 À 124, DÉPLACEMENTS, APPLICATIONS ET AUDITS ÉTRANGERS, RECHERCHE, MODES OPÉRATOIRES, CADEAUX ET INFRASTRUCTURES CRITIQUES.
 
 LEXIQUE COMPLET.
 
@@ -231,6 +231,38 @@ VII. LES CADEAUX OFFERTS PAR DES ACTEURS ÉTRANGERS, FLASH 123 DE SEPTEMBRE 2026
       Il ne faut pas exposer de cadeaux dans les salles de réunion ou les bureaux sensibles, ne jamais utiliser un support numérique offert sans analyse et se débarrasser de tout cadeau suspect.
 
       Il faut sensibiliser en priorité les dirigeants, les acheteurs et les personnes en contact avec l'étranger, et adopter une charte des cadeaux imposant la déclaration des offres étrangères.
+
+VIII. LES INFRASTRUCTURES CRITIQUES, FLASH 124 DE NOVEMBRE 2026.
+
+   A. Les risques.
+
+      Les infrastructures critiques, qui concourent à la production et à la distribution de biens ou services indispensables à la continuité de la vie de la Nation, sont exposées à des actions clandestines menées sous le seuil d'un conflit armé et visant à punir les alliés de l'Ukraine.
+
+      Le flash cite la découverte d'un drone explosif à l'aéroport de Leipzig début août 2026, attribué à la Russie, et la multiplication des cyberattaques contre des infrastructures sensibles en Europe.
+
+      Les cibles s'étendent aux laboratoires, sous-traitants, sites industriels et logistiques, souvent moins protégés.
+
+   B. Les cas présentés.
+
+      Un drone équipé de capteurs optiques a survolé plusieurs fois de nuit des infrastructures stratégiques, sans que le système de détection fonctionne ni que le pilote soit appréhendé.
+
+      Une entreprise stratégique a subi un départ de feu criminel puis deux inondations par sabotage, accompagnés de lettres anonymes. Une autre a découvert trois sabotages de produits dont des composants électriques avaient été sectionnés avant livraison.
+
+      Trois personnes se sont introduites sur un site protégé en découpant un grillage, et un prestataire a été retrouvé seul, téléphone en main, dans une partie sensible après l'heure autorisée.
+
+      Plusieurs centaines de messageries d'un établissement de recherche abritant des zones à régime restrictif ont été compromises, et des infrastructures stratégiques attaquées simultanément ont été prises en main à distance, avec des dégâts matériels.
+
+   C. Les préconisations.
+
+      Contre le repérage, adapter la sécurité du site à sa sensibilité, conserver des preuves vidéo, sensibiliser les salariés et consigner date, heure, durée et modèle lors d'un survol.
+
+      Contre le sabotage, réaliser un audit de sûreté bâtimentaire, que la DGSI peut proposer, contrôler les accès, désigner un responsable sûreté, encadrer les déplacements exposés et s'informer sur l'opération tranquillité entreprises et commerces, OTEC.
+
+      Contre les intrusions, tester la sûreté physique, accompagner les visiteurs, formaliser la remontée d'information et déposer plainte systématiquement.
+
+      Contre les cyberattaques, journaliser les événements critiques, nommer un RSSI, écrire les bonnes pratiques, définir une politique de mises à jour et de sauvegardes, sensibiliser et auditer. En cas d'attaque, isoler les systèmes, conserver les preuves, porter plainte et saisir la CNIL si des données personnelles sont touchées.
+
+      Dans tous les cas, signaler l'incident à la DGSI à l'adresse dédiée à la sécurité économique.
 
 POINTS D'ATTENTION.
 

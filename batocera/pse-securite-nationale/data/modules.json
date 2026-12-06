@@ -79,6 +79,7 @@
     "03-740 Campus Cyber et ENISA - Kit conseil cybersécurité PME, collectivités et bonnes pratiques de cyber-résilience.csv",
     "03-750 IHEMI - Revue Défis n°1, la cybersécurité et l'intelligence stratégique en 2013.csv",
     "03-760 ANSSI - REACTIV point de situation septembre 2026.csv",
+    "03-765 ANSSI - REACTIV point de situation octobre 2026.csv",
     "03-770 ANSSI et C4 - Ciblage d'entités françaises par le mode opératoire Turla du FSB.csv",
     "03-780 ANSSI - L'IA générative face aux attaques informatiques, synthèse de la menace 2025.csv",
     "03-790 ANSSI et G7 - Préparer l'ère post-quantique, appel à l'action.csv",
@@ -99,6 +100,7 @@
     "03-940 ANSSI - La supervision de sécurité, clés de décision et pilotage d'un projet.csv",
     "03-950 ANSSI - L'investigation et la qualification d'incidents, les clés de décision.csv",
     "03-960 ANSSI - Sécurité des systèmes d'IA générative et confiance dans l'IA par les risques cyber.csv",
+    "03-965 CIANum - IA générative et vulnérabilités des utilisateurs.csv",
     "03-970 ANSSI - Migration vers la cryptographie post-quantique, avis 2022 et 2023 et transition de TLS, SSH et IPsec.csv",
     "03-980 ANSSI - Mécanismes cryptographiques, règles de dimensionnement, sélection des algorithmes et analyse de risque.csv",
     "03-990 ANSSI - Cybersécurité des systèmes industriels, méthode de classification et mesures détaillées.csv",
@@ -151,5 +153,7 @@
     "03-1450 Directives NIS 1 et NIS 2 - sécurité des réseaux et des systèmes d'information dans l'Union européenne.csv",
     "03-1460 Qualifications et visas de sécurité de l'ANSSI - prestataires PASSI, PDIS, PRIS et produits qualifiés.csv",
     "03-1470 Filière métallurgique de défense - alliages critiques et vecteurs d'ingérence sur la BITD.csv",
-    "03-1480 Vol d'hafnium à Jarrie et souveraineté de la filière - doctrine et recommandations.csv"
+    "03-1480 Vol d'hafnium à Jarrie et souveraineté de la filière - doctrine et recommandations.csv",
+    "03-1490 ENISA - État de la cybersécurité dans l'Union européenne 2026.csv",
+    "03-1500 ENISA et CERT-EU - IA de pointe et revue de code (2026).csv"
 ]

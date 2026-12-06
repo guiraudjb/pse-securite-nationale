@@ -1,0 +1,279 @@
+ANALYSE DE L'EXPÉRIENCE DE L'ENISA SUR L'UTILISATION DES MODÈLES D'IA DE POINTE POUR LA REVUE DE CODE.
+
+LEXIQUE COMPLET.
+
+      ENISA désigne l'Agence de l'Union européenne pour la cybersécurité, une agence dédiée à l'établissement d'un niveau élevé de cybersécurité à travers l'Europe.
+
+      CERT-EU désigne le service de cybersécurité pour les institutions, organismes, bureaux et agences de l'Union.
+
+      CVD désigne le processus de divulgation coordonnée des vulnérabilités, qui doit être suivi pour rapporter les problèmes via les canaux appropriés.
+
+      CVE désigne les identifiants de vulnérabilités et d'expositions communes, dont quatre nouveaux ont été assignés suite à l'expérience.
+
+      Vigilo désigne un pipeline de tests d'intrusion alimenté par l'IA, développé en interne par le CERT-EU et publié en septembre deux mille vingt-six.
+
+      Frontier AI désigne des modèles d'intelligence artificielle avancés avec des capacités de cybersécurité, tels que GPT-5.5 Cyber ou Anthropic Mythos cinq.
+
+      True positive désigne un résultat d'audit confirmé comme étant une vulnérabilité réelle, avec un taux de quatre-vingt-quinze pour cent parmi les quatre-vingt-huit résultats évalués par les propriétaires de code.
+
+      White box désigne un mode d'analyse où l'outil examine le code source et, optionnellement, une instance active de l'application.
+
+      Grey box désigne un mode de test qui cible uniquement l'application en cours d'exécution en agissant comme un attaquant externe authentifié.
+
+      NIS deux désigne la directive (EU) 2022/2555 qui définit les mesures de cybersécurité au sein de l'Union.
+
+      Agentic skills désigne des compétences développées par ENISA, comme Code Auditor, qui instruisent un agent d'IA sur la manière d'effectuer un audit de sécurité structuré.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET OBJECTIFS DE L'EXPÉRIMENTATION.
+
+   A. Cadre de l'plan d'action de l'UE sur la cybersécurité et l'IA.
+
+      Cette expérimentation s'inscrit dans le cadre de l'action clé quatre du plan d'action de l'UE sur la cybersécurité et l'IA.
+
+      L'action clé quatre prévoit que l'ENISA coopère avec les entités de l'Union pour émettre des orientations, des recommandations et des bonnes pratiques concernant la protection contre les menaces liées à l'IA.
+
+      Cette mission vise également à assurer l'intégration sécurisée de l'IA dans les opérations de cybersécurité à partir du troisième trimestre deux mille vingt-six.
+
+      L'objectif global est de renforcer la sécurité des services exposés publiquement face aux menaces alimentées par l'intelligence artificielle.
+
+   B. Partenariat entre l'ENISA et le CERT-EU.
+
+      L'ENISA a mené cette étude avec le soutien du CERT-EU, qui est le service de cybersécurité pour les institutions, organes, bureaux et agences de l'Union.
+
+      Le CERT-EU a apporté son expertise technique en fournissant Vigilo, un harnais de sécurité spécialisé qu'il a développé.
+
+      Ce partenariat a permis à l'ENISA de tester ses propres compétences en audit de code, notamment via les outils Code Auditor et Findings Browser Report.
+
+      Le CERT-EU agit en tant que coordinateur de la divulgation coordonnée des vulnérabilités pour les entités de l'Union, conformément à l'article douze(un) de la directive (EU) 2022/2555.
+
+      Cette collaboration s'appuie sur le cadre réglementaire du Règlement (EU, Euratom) 2023/2841 qui définit les mesures pour un niveau élevé de cybersécurité au sein de l'Union.
+
+   C. Objectifs de l'audit de code par l'IA.
+
+      L'objectif principal était d'expérimenter l'utilisation des modèles d'IA de pointe pour réaliser des audits de sécurité axés sur le code source.
+
+      L'étude visait à évaluer comment ces modèles pouvaient soutenir la revue de sécurité des logiciels open-source maintenus par les entités de l'Union.
+
+      L'expérimentation cherchait à déterminer si des outils personnalisés pouvaient améliorer les performances des modèles d'IA lors de l'examen du code.
+
+      Il s'agissait également de vérifier si l'IA pouvait être utilisée de manière sûre, répétée et responsable dans des revues de code en conditions réelles.
+
+      Enfin, l'étude voulait comprendre si l'usage de l'IA permettait d'améliorer la sécurité des services publics et essentiels pour les citoyens de l'Union.
+
+II. MÉTHODOLOGIE ET OUTILS DE L'ÉTUDE.
+
+   A. Sélection des bases de code et des entités de l'Union.
+
+      L'ENISA a compilé une liste non exhaustive de logiciels open-source maintenus par des entités de l'Union sur la base des suggestions du CERT-EU. La sélection s'est concentrée sur les applications déployées dans l'infrastructure des entités de l'Union ou soutenant des services essentiels pour ces entités et les citoyens.
+
+      Le choix des bases de code a été validé en accord avec les propriétaires de code respectifs. Une sélection spécifique d'entités de l'Union a été invitée à soumettre pour examen le code d'applications open-source critiques et exposées à Internet qu'elles maintiennent.
+
+      L'expérience a porté sur un total de vingt-sept bases de code, dont vingt-cinq étaient déjà en open-source et deux allaient le devenir prochainement. L'utilisation de l'open-source visait à simuler les capacités de scan que pourraient utiliser des acteurs malveillants.
+
+   B. Modèles d'IA de pointe utilisés.
+
+      L'ENISA a bénéficié d'un accès structuré à divers modèles d'IA de pointe dotés de capacités avancées en cybersécurité. Ces modèles ont été utilisés pour scanner le code source des logiciels sélectionnés sans tester d'applications en direct.
+
+      Les modèles utilisés incluent les familles OpenAI GPT-5.5 et GPT-5.6, incluant les versions cyber, ainsi que le modèle OpenAI Astra. L'étude a également mobilisé le modèle Anthropic Mythos cinq.
+
+      L'accès à ces modèles de pointe a été obtenu gratuitement via les programmes d'accès des fournisseurs. Les modèles ont été testés dans le cadre de l'action clé quatre du plan d'action de l'Union sur la cybersécurité et l'IA.
+
+   C. Harnais de sécurité Vigilo et compétences agentiques de l'ENISA.
+
+      Le Vigilo est un pipeline de tests d'intrusion piloté par l'IA développé en interne par le CERT-EU et publié en open-source en septembre deux mille vingt-six. Il orchestre plusieurs agents spécialisés qui partagent leurs découvertes via une base de connaissances commune pour analyser des classes de vulnérabilités spécifiques.
+
+      Le harnais peut fonctionner en mode white-box pour analyser le code source ou en mode grey-box pour tester une application en cours d'exécution. En mode white-box, il a été utilisé lors de l'expérience pour confirmer les découvertes au niveau de la source.
+
+      L'ENISA a également développé deux compétences agentiques pour améliorer la performance des modèles. La compétence Code Auditor guide l'agent à travers un audit structuré en plusieurs phases, tandis que Findings Browser Report transforme les résultats en rapports HTML interactifs.
+
+   D. Configuration de l'environnement de test sécurisé.
+
+      Un environnement de test sécurisé et isolé a été mis en place pour empêcher les modèles d'IA d'accéder à des systèmes ou données hors du périmètre de l'expérience. Les outils et les harnais ont été exécutés dans un bac à sable séparé de la machine hôte.
+
+      L'architecture de cet environnement local comprend un moteur Docker contenant les plugins, les compétences et les modèles d'IA agentiques. Les scripts d'analyse et les modèles de rapport sont également intégrés dans ce conteneur sécurisé.
+
+      La sécurité de cet environnement repose sur la segmentation du réseau, des limites de confiance clairement définies, le contrôle d'accès et la surveillance. Cette isolation est nécessaire car les outils de sécurité modernes peuvent exécuter des commandes et appeler des services distants.
+
+III. RÉSULTATS ET ANALYSE DES DÉCOUVERTES.
+
+   A. Volume et répartition des vulnérabilités identifiées.
+
+      L'expérience menée par ENISA et CERT-EU a permis d'analyser un total de vingt-sept bases de code, dont vingt-cinq étaient déjà en open-source et deux allaient le devenir prochainement.
+
+      Les modèles d'intelligence artificielle utilisés lors de cet audit ont identifié un total de deux cent vingt problèmes potentiels au sein de ces différents projets.
+
+      La répartition de ces deux cent vingt découvertes selon les niveaux de sévérité estimés par les outils d'intelligence artificielle montre une prédominance des niveaux élevés et moyens.
+
+      Les outils ont classé quatre pour cent des découvertes en sévérité critique, quarante-quatre pour cent en élevée, trente-quatre pour cent en moyenne et dix-huit pour cent en faible. Après revue humaine, les quatre-vingt-huit découvertes évaluées se répartissent en vingt-six pour cent d'élevées, trente-quatre pour cent de moyennes, vingt-neuf pour cent de faibles et onze pour cent d'informationnelles.
+
+   B. Taux de vrais positifs et validation par les propriétaires de code.
+
+      Au moment de la publication du rapport en novembre deux mille vingt-six, les propriétaires de code avaient achevé l'évaluation de quatre-vingt-huit découvertes parmi les deux cent vingt initiales.
+
+      L'analyse de ces retours montre un taux de vrais positifs extrêmement élevé, puisque quatre-vingt-quinze pour cent des découvertes évaluées ont été confirmées par les experts.
+
+      Les cinq pour cent restants ont été classés comme des faux positifs ou non applicables, principalement en raison du manque d'informations sur l'environnement d'exécution.
+
+      Cette validation par les experts humains a également conduit à l'attribution de quatre nouveaux identifiants de vulnérabilités communes et expositions, les CVE ID.
+
+   C. Évaluation de la sévérité par l'IA versus l'expertise humaine.
+
+      L'expérience révèle une tendance des modèles d'intelligence artificielle à surestimer la sévérité des problèmes identifiés par rapport au jugement humain.
+
+      Une comparaison entre la classification de l'IA et la revue humaine montre que de nombreuses découvertes ont été déclassées après l'intervention des experts.
+
+      L'utilisation du harnais spécialisé Vigilo a permis d'obtenir des évaluations plus proches de la réalité, avec soixante-quatorze pour cent de sévérité maintenue par les propriétaires de code.
+
+      En revanche, les agents de codage à usage général avec des plug-ins de sécurité n'ont vu leur sévérité maintenue que dans soixante pour cent des cas.
+
+      Ces résultats soulignent que l'intelligence artificielle peut accélérer la recherche de vulnérabilités mais ne peut en aucun cas remplacer l'expertise humaine pour décider de la sévérité réelle.
+
+IV. COMPARAISON DES APPROCHES ET PERFORMANCES.
+
+   A. Efficacité des agents généralistes avec plug-ins.
+
+      Les agents de codage à usage général dotés de compétences ou de plug-ins de sécurité, tels que Codex ou OpenCode, se sont révélés être des solutions rapides et peu coûteuses.
+
+      Ces outils offrent une base utile pour effectuer des révisions de code de routine, par exemple lors de la soumission d'une pull request.
+
+      Cependant, ces agents présentent une fiabilité moindre concernant l'évaluation de la sévérité des vulnérabilités identifiées.
+
+      En effet, les propriétaires de code n'ont conservé la classification de sévérité initiale de ces agents que dans soixante pour cent des cas après leur propre examen.
+
+      La majorité des changements effectués par les experts humains après l'utilisation de ces outils ont consisté en des déclassements de la sévérité.
+
+   B. Performance du harnais spécialisé Vigilo.
+
+      Le harnais spécialisé Vigilo, développé par CERT-EU et publié en septembre deux mille vingt-six, fonctionne comme un pipeline de tests d'intrusion piloté par l'IA.
+
+      Contrairement aux agents simples, il orchestre plusieurs agents spécialisés qui partagent leurs découvertes via une base de connaissances commune.
+
+      Ce système inclut une étape de critique adversaire qui réexamine chaque résultat pour en contester la sévérité et fusionner les doublons.
+
+      Cette approche plus rigoureuse permet d'obtenir des évaluations de sévérité beaucoup plus proches de celles des propriétaires de code.
+
+      Les experts ont maintenu la classification de sévérité attribuée par Vigilo dans soixante-quatorze pour cent des cas lors de leur revue.
+
+   C. Analyse des coûts et des temps d'exécution par taille de dépôt.
+
+      L'analyse montre que le temps d'exécution et le coût augmentent avec la taille des dépôts de code, mais d'autres facteurs entrent en jeu.
+
+      Le type de codebase, son architecture et le nombre de points d'entrée influencent également la durée et le coût de l'audit.
+
+      Les agents généralistes avec plug-ins sont globalement plus rapides et moins onéreux que le harnais spécialisé Vigilo.
+
+      Vigilo nécessite plus de temps et consomme plus de tokens car il effectue des étapes supplémentaires comme la génération automatique de correctifs.
+
+      Pour l'ensemble de l'expérience, le coût financier total des scans est estimé à environ EUR six mille six cent quarante-huit virgule quatre-vingt-dix.
+
+      Le coût moyen d'un audit de code est d'environ EUR cent trente-deux virgule vingt-sept pour dix mille lignes de code.
+
+V. LEÇONS APPRISES ET RECOMMANDATIONS STRATÉGIQUES.
+
+   A. Rôle indispensable de l'expertise humaine dans la boucle.
+
+      L'expérience démontre que les modèles d'IA de pointe peuvent accélérer la recherche de vulnérabilités mais ne peuvent en aucun cas remplacer le jugement humain.
+
+      Les experts doivent rester responsables de la suppression des doublons, de la définition des priorités et de la confirmation de la reproductibilité des découvertes.
+
+      L'intervention humaine est cruciale pour décider de la sévérité et de la divulgation afin de garantir que les outils d'IA sont utilisés de manière sûre.
+
+      Une validation par des personnes possédant l'expertise et le contexte, comme des testeurs d'intrusion ou des développeurs, est nécessaire pour confirmer chaque résultat.
+
+      Un cycle de correctifs entièrement automatisé présente des risques de nouveaux défauts ou de l'échec de la résolution du problème sous-jacent.
+
+   B. Limites liées au manque de contexte de déploiement.
+
+      Les modèles d'IA ont une compréhension limitée de l'environnement dans lequel le logiciel est exécuté, ce qui les conduit à surestimer la sévérité de certains problèmes.
+
+      Sans informations sur la configuration ou l'infrastructure de production, un agent d'IA peut manquer un contexte critique pour évaluer l'impact réel.
+
+      L'expérience a montré que les modèles peuvent mal juger la sévérité car ils ignorent quels composants sont approuvés ou quels contrôles externes existent.
+
+      Pour cette étude, les modèles n'ont reçu aucune information sur les déploiements de production, ce qui explique en partie les cinq pour cent de faux positifs.
+
+      La sévérité d'une découverte peut rarement être déterminée par le seul code source sans connaître les privilèges et la joignabilité des éléments.
+
+   C. Gestion de la charge de travail et pénurie d'experts.
+
+      L'utilisation de l'IA change l'économie de la découverte de vulnérabilités en rendant les faiblesses plus rapides et moins coûteuses à trouver.
+
+      Cependant, la validation, la priorisation et la correction de ces découvertes exigent toujours un temps et un effort d'expert qui ne peuvent pas être accélérés de la même manière.
+
+      Le volume important de résultats produits par les modèles peut imposer une charge de révision significative aux propriétaires du code.
+
+      La pénurie d'experts capables de vérifier les résultats générés par l'IA deviendra une contrainte de plus en plus sérieuse si le rythme des découvertes se maintient.
+
+      Les efforts futurs devraient se concentrer sur le soulagement des propriétaires de code par le tri et la consolidation des résultats avant la vérification humaine.
+
+   D. Importance de la divulgation coordonnée des vulnérabilités.
+
+      Toutes les découvertes doivent être signalées via le canal de CVD approprié pour garantir la sécurité des utilisateurs.
+
+      Pour les entités de l'Union, la divulgation doit être coordonnée par le CERT-EU, qui agit comme coordinateur de CVD conformément à l'article douze(un) de la directive (EU) 2022/2555.
+
+      Les projets open-source maintenus par la communauté doivent suivre la propre politique de CVD de chaque projet.
+
+      Les rapports qui contournent ces canaux risquent d'être ignorés et peuvent exposer les utilisateurs si une vulnérabilité devient publique avant qu'un correctif ne soit disponible.
+
+      Les chercheurs doivent dédupliquer et vérifier les résultats de l'IA avant de les signaler pour ne pas submerger les propriétaires du code.
+
+VI. CYCLE DE GESTION DES VULNÉRABILITÉS ASSISTÉ PAR L'IA.
+
+   A. Processus en sept étapes pour l'intégration de l'IA.
+
+      L'intégration commence par la sélection ou le développement de compétences agentiques et de harnais de test adaptés à l'environnement cible, le tout exécuté dans un environnement de test sécurisé et isolé.
+
+      Il faut ensuite utiliser des modèles d'IA réputés possédant des capacités de cybersécurité pour découvrir et classifier les vulnérabilités au sein de l'application ou de la base de code.
+
+      Cette découverte peut s'effectuer soit par le biais d'un harnais de sécurité spécialisé, soit via un agent de codage à usage général doté d'une compétence ou d'un plug-in de sécurité.
+
+      Une étape cruciale consiste à dédupliquer, trier et prioriser les découvertes en fonction de la sévérité, de la pertinence et de l'impact potentiel, avec la validation de la sévérité par des experts humains qualifiés.
+
+      Les chercheurs peuvent utiliser des exploits de preuve de concept assistés par l'IA dans un environnement contrôlé pour valider les découvertes et démontrer le risque réel.
+
+      Les problèmes confirmés doivent être signalés via le canal de CVD approprié, comme CERT-EU pour les entités de l'Union, avant de générer des conseils de remédiation et des correctifs pour examen par les propriétaires du code.
+
+   B. Modèle de cycle de vie continu.
+
+      Le cycle de gestion des vulnérabilités doit être répété de manière continue pour assurer une protection constante des systèmes et des services.
+
+      L'utilisation des résultats et des retours d'expérience permet d'améliorer les tests ultérieurs et d'optimiser l'efficacité globale du processus.
+
+      Il est nécessaire d'évaluer régulièrement la pertinence des nouveaux modèles d'IA à mesure qu'ils deviennent disponibles sur le marché.
+
+      Le suivi de l'utilisation des tokens et des coûts opérationnels est indispensable pour évaluer l'efficacité et la scalabilité de l'ensemble du cycle.
+
+   C. Optimisation de la remédiation et des correctifs.
+
+      L'IA peut être utilisée pour générer des conseils de remédiation et des correctifs pour les vulnérabilités validées, afin de faciliter le travail des propriétaires du code.
+
+      Toutefois, les propriétaires du code doivent impérativement examiner et valider les correctifs proposés avant de les appliquer pour éviter l'introduction de nouveaux défauts.
+
+      L'expérience montre que les harnais de sécurité spécialisés, comme Vigilo, peuvent générer automatiquement des correctifs sur une branche séparée pour examen.
+
+      L'objectif final est de réduire les tâches répétitives et d'améliorer l'efficacité tout en préservant le jugement indispensable des experts humains.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la capacité de l'IA à identifier des vulnérabilités avec sa capacité à en évaluer la gravité réelle. L'absence de contexte sur le déploiement en production peut amener les modèles à surestimer l'impact ou la sévérité des problèmes détectés.
+
+      L'utilisation de l'IA ne doit pas être perçue comme un remplacement du jugement humain mais comme un outil d'accélération. Une validation par des experts qualifiés reste indispensable pour confirmer les résultats et éviter les erreurs de priorité.
+
+      Il existe une distinction importante entre les agents de codage généralistes et les harnais de sécurité spécialisés comme Vigilo. Les premiers sont plus rapides et moins coûteux, tandis que le second offre des analyses plus approfondies et des évaluations de sévérité plus précises.
+
+      L'automatisation complète du processus de correction est risquée car elle peut introduire de nouveaux défauts. Les correctifs générés par l'IA doivent impérativement être examinés par les mainteneurs du code avant toute application.
+
+      La mise en place de tests assistés par l'IA nécessite un environnement de test sécurisé et isolé. Les outils modernes peuvent exécuter des commandes ou appeler des services distants, ce qui impose une segmentation réseau stricte.
+
+EXEMPLES CITÉS.
+
+      L'expérience menée par ENISA et CERT-EU a porté sur l'analyse de vingt-sept bases de code, dont vingt-cinq étaient déjà en open-source. Les modèles utilisés ont identifié deux cent vingt problèmes potentiels au total.
+
+      Sur les quatre-vingt-huit résultats évalués par les propriétaires du code, un taux de vrais positifs de quatre-vingt-quinze pour cent a été confirmé. Cette analyse a permis l'attribution de quatre nouveaux identifiants CVE.
+
+      Le coût financier estimé pour l'ensemble des scans s'élevait à environ EUR six mille six cent quarante-huit virgule quatre-vingt-dix. Le coût moyen par dix mille lignes de code a été évalué à environ EUR cent trente-deux virgule vingt-sept.
+
+      L'étude a utilisé des modèles de pointe tels que OpenAI GPT-5.5 Cyber, GPT-5.6 Cyber, GPT-6 Astra et Anthropic Mythos cinq. Ces modèles ont été testés via différents harnais comme Vigilo ou l'agent OpenCode.

@@ -1,0 +1,275 @@
+SYNTHÈSE DU RAPPORT deux mille vingt-six SUR L'ÉTAT DE LA CYBERSÉCURITÉ DANS L'UNION EUROPÉENNE.
+
+LEXIQUE COMPLET.
+
+      L'ENISA désigne l'agence de l'Union européenne chargée de la cybersécurité qui adopte le rapport biennal sur l'état de la cybersécurité dans l'Union.
+
+      La directive NIS2 désigne la directive (EU) 2022/2555 qui mandate la production de rapports sur l'état de la cybersécurité selon l'Art. dix-huit.
+
+      Le sigle EU-CSI désigne l'EU-Cybersecurity Index qui sert de cadre pour l'évaluation agrégée du niveau de maturité des capacités et des ressources en cybersécurité à travers l'Union.
+
+      Le CERT-EU désigne le service de cybersécurité pour les institutions, organismes, bureaux et agences de l'Union qui aide à prévenir, détecter et répondre aux incidents.
+
+      Le sigle CSIRT désigne une équipe de réponse aux incidents de sécurité informatique qui constitue le principal acteur technique lors d'un incident.
+
+      Le sigle EU-CyCLONe désigne le réseau de liaison pour les crises cyber de l'Union qui soutient la gestion coordonnée des incidents de cybersécurité à grande échelle au niveau opérationnel.
+
+      Le sigle CRA désigne le Cyber Resilience Act qui impose aux fabricants de produits avec des éléments numériques de respecter des exigences essentielles de cybersécurité lors de leur conception et déploiement.
+
+      Le sigle NIS CG désigne le NIS Cooperation Group qui est composé de représentants des États membres, de l'ENISA et de la Commission européenne pour faciliter la coopération stratégique.
+
+      L'ECCC désigne le Centre européen de compétence en matière de cybersécurité qui soutient l'innovation et la politique industrielle en cybersécurité.
+
+      Le sigle DORA désigne le Digital Operational Resilience Act, règlement sur la résilience opérationnelle numérique du secteur financier, qui renforce la collaboration et le partage d'informations au sein du secteur des infrastructures de marché financier.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET CADRE LÉGAL.
+
+   A. Présentation du rapport et rôle de l'ENISA.
+
+      Le rapport sur l'état de la cybersécurité dans l'Union est un document biennal adopté par l'ENISA en coopération avec la Commission européenne et le NIS Cooperation Group.
+
+      Ce groupe de coopération est composé de représentants des États membres de l'UE, de l'ENISA et de la Commission européenne pour faciliter la coopération stratégique.
+
+      L'ENISA agit comme l'auteur principal et fournit des interprétations sur la situation actuelle tout en conservant ses droits de propriété intellectuelle sur la publication.
+
+      Le rapport sert de boussole conceptuelle pour aider les parties prenantes à naviguer dans les paysages évolutifs des menaces et des politiques de cybersécurité de l'UE.
+
+   B. Mandat de la directive NIS2 et objectifs.
+
+      Le rapport est mandaté par l'article dix-huit de la directive (EU) 2022/2555, également connue sous le nom de NIS2.
+
+      L'article dix-huit, paragraphe un, point a) exige une évaluation des risques de cybersécurité au niveau de l'Union en tenant compte du paysage des menaces.
+
+      L'article dix-huit, paragraphe un, point b) demande une évaluation du développement des capacités de cybersécurité dans les secteurs public et privé à travers l'Union.
+
+      L'article dix-huit, paragraphe un, point c) prévoit une évaluation du niveau général de sensibilisation et d'hygiène numérique parmi les citoyens et les entités, y compris les PME.
+
+      Le point d) prévoit l'évaluation des résultats des revues par les pairs.
+
+      L'article dix-huit, paragraphe un, point e) requiert une évaluation agrégée du niveau de maturité des capacités et des ressources de cybersécurité, incluant l'alignement des stratégies nationales.
+
+   C. Méthodologie de l'indice de cybersécurité de l'UE.
+
+      L'indice de cybersécurité de l'UE, ou EU-CSI, est utilisé pour soutenir l'évaluation agrégée du niveau de maturité des capacités et des ressources de cybersécurité.
+
+      Le cadre analyse la posture de cybersécurité de l'UE à travers plusieurs perspectives comme le développement des politiques et la capacité de résilience.
+
+      La version deux mille vingt-six de l'EU-CSI a été révisée pour prioriser la simplicité et améliorer la clarté et la cohésion du cadre ainsi que la qualité et la pertinence des indicateurs.
+
+      Le cadre présente désormais cinq niveaux de posture de cybersécurité pour faciliter la lecture des résultats. La phase de collecte des données a eu lieu à la fin de deux mille vingt-cinq.
+
+      L'indice permet de mesurer l'alignement des États membres sur des points précis comme la mise en œuvre des dispositions de signalement d'incidents.
+
+II. PAYSAGE DE LA CYBERSÉCURITÉ DE L'UNION.
+
+   A. Analyse des menaces et des objectifs des attaquants.
+
+      L'activité d'intrusion est restée importante et diversifiée durant les années deux mille vingt-cinq et deux mille vingt-six. Les développements géopolitiques, comme la guerre de la Russie contre l'Ukraine et les conflits au Moyen-Orient, continuent d'influencer la cyberactivité impactant l'UE.
+
+      L'activité motivée par l'idéologie représentait une part importante de l'activité observée en deux mille vingt-cinq avec cinquante-sept virgule trois pour cent des incidents, bien que ces incidents aient généralement un impact limité.
+
+      Les activités à motivation financière, notamment les ransomwares, restent les incidents les plus impactants pour la continuité des entreprises à court terme. Les modèles de ransomware-as-a-service et les services de courtiers d'accès ont diversifié les familles de logiciels malveillants.
+
+      Les groupes liés à des États poursuivent des campagnes de cyberespionnage ciblant l'administration publique et la collecte de renseignements stratégiques. Les hacktivistes dominent en volume d'attaques, principalement via des opérations de déni de service distribué (DDoS) à faible impact.
+
+      L'intelligence artificielle est devenue un élément majeur du paysage des menaces en agissant comme un multiplicateur de force. Elle accélère notamment la découverte et l'exploitation des vulnérabilités.
+
+   B. Évolution du paysage politique et des initiatives sectorielles.
+
+      Le paysage politique de l'UE est marqué par la mise en œuvre de législations clés et des efforts de simplification comme les amendements de la directive NIS2. Le contexte géopolitique et les évolutions technologiques ont également déclenché de nouvelles initiatives comme le Cybersecurity Act deux.
+
+      Dans le secteur de l'énergie, le Network Code on Cybersecurity de deux mille vingt-quatre est entré dans sa phase opérationnelle. Le secteur des télécommunications est guidé par l'EU 5G Cybersecurity Toolbox de deux mille vingt et la proposition de Digital Networks Act.
+
+      Le secteur des transports voit ses développements progresser dans l'aviation, le transport routier et le maritime. Ces évolutions sont soutenues par des cadres horizontaux tels que la Joint Communication on Military Mobility.
+
+      L'UE cherche à renforcer la souveraineté technologique face aux dépendances envers des fournisseurs étrangers. Le NIS Cooperation Group a adopté l'EU ICT Supply Chain Security Toolbox au début de deux mille vingt-six pour coordonner les évaluations de risques.
+
+   C. Résultats de l'indice de cybersécurité et maturité des États membres.
+
+      L'indice EU-CSI deux mille vingt-six montre une convergence entre les États membres, la plupart atteignant une posture de cybersécurité mature. Cela signale des progrès vers un niveau élevé et commun de cybersécurité au sein de l'Union.
+
+      La mise en œuvre des politiques nationales progresse, avec une majorité d'États membres affichant une posture mature dans la couverture des stratégies nationales de cybersécurité. La maturité est également élevée pour le signalement des incidents et les politiques de divulgation des vulnérabilités.
+
+      Il existe toutefois des écarts persistants, notamment concernant la divulgation coordonnée des vulnérabilités et la sécurité de la chaîne d'approvisionnement. La gestion des risques dans les secteurs critiques montre également des marges de progression.
+
+      La maturité des CSIRTs présente une image fragmentée avec des niveaux variant considérablement d'un pays à l'autre. L'indice affiche une moyenne de cinquante-quatre virgule soixante-seize pour la maturité des CSIRTs au niveau de l'UE.
+
+III. MISE EN ŒUVRE ET GESTION DES CRISES.
+
+   A. Défis de l'application de la directive NIS2.
+
+      Le processus de transposition de la directive NIS2 est substantiel et se poursuit actuellement au sein des États membres. Deux ans après l'échéance du dix-sept octobre deux mille vingt-quatre, elle n'est pas encore transposée par tous.
+
+      Les autorités nationales doivent gérer un ensemble plus large d'entités essentielles et importantes par rapport à la directive NIS1.
+
+      La variation des cadres de gestion des risques et de supervision entre les États membres impacte les entreprises opérant de manière transfrontalière.
+
+      La complexité est accentuée par l'existence de plusieurs actes de l'UE exigeant des signalements auprès de différentes autorités.
+
+      Certains domaines comme la divulgation coordonnée de vulnérabilités et la sécurité de la chaîne d'approvisionnement présentent des écarts entre l'intention stratégique et l'exécution réelle.
+
+   B. Capacités opérationnelles et gestion des crises à l'échelle de l'UE.
+
+      L'adoption de la recommandation du Conseil de deux mille vingt-cinq sur un modèle de gestion des cybercrises de l'UE marque un jalon institutionnel majeur.
+
+      Cette recommandation remplace la recommandation de la Commission de deux mille dix-sept afin de renforcer l'engagement européen face aux incidents de grande ampleur.
+
+      La maturité opérationnelle des acteurs impliqués est inégale, ce qui peut représenter un risque structurel pour les réponses de l'UE aux crises.
+
+      L'architecture du modèle repose sur une responsabilité partagée nécessitant une coordination verticale et horizontale entre les niveaux technique, opérationnel et politique.
+
+      L'EU-CyCLONe émerge comme un acteur central pour soutenir la gestion coordonnée des incidents à l'échelle opérationnelle.
+
+      Le modèle de gestion des crises de l'UE n'a pas encore été utilisé dans une situation réelle malgré des tests par des exercices structurés, notamment en novembre deux mille vingt-cinq et lors de Cyber Europe en juin deux mille vingt-six.
+
+   C. Rôle des réseaux CSIRTs et de la coopération public-privé.
+
+      Le réseau CSIRTs opère au niveau technique et constitue la principale plateforme pour l'échange d'informations sur les incidents.
+
+      L'indicateur de maturité des CSIRTs dans l'EU-CSI deux mille vingt-six montre une image fragmentée avec des niveaux de maturité variant considérablement selon les pays.
+
+      Le rôle du secteur privé est formellement reconnu car une grande partie des infrastructures numériques critiques est détenue par des entreprises privées.
+
+      Les entreprises privées sont souvent les premières à détecter les menaces et peuvent fournir des renseignements précieux sur les vulnérabilités.
+
+      Le modèle de deux mille vingt-cinq précise que les États membres doivent coordonner leurs actions avec le secteur privé, y compris les communautés open-source et les fabricants.
+
+      Une coopération civilo-militaire est également identifiée comme essentielle, notamment à travers des discussions sur la coopération entre l'UE et l'OTAN.
+
+IV. RÉSILIENCE DES INFRASTRUCTURES CRITIQUES ET DES CHAÎNES D'APPROVISIONNEMENT.
+
+   A. Maturité et vulnérabilités des secteurs critiques.
+
+      La maturité de la cybersécurité dans les secteurs critiques s'améliore progressivement grâce aux investissements stimulés par la législation et l'attention politique.
+
+      Le secteur bancaire et les infrastructures de marché financier ont vu leur maturité augmenter grâce aux dispositions du règlement (UE) 2022/2554, dit DORA, applicable depuis janvier deux mille vingt-cinq, qui renforcent la collaboration.
+
+      Certains secteurs comme la santé, le maritime, le ferroviaire, la gestion des services TIC, l'eau, l'administration publique et l'espace se trouvent dans une zone de risque.
+
+      Ces secteurs présentent une criticité élevée par rapport à leur niveau de préparation, avec des défis tels que le manque de talents et des budgets insuffisants.
+
+      Le secteur de la santé est particulièrement exposé en raison du traitement de données sensibles et de l'usage croissant de l'Internet des objets médicaux.
+
+      L'émergence de l'IA pourrait aggraver les différences de préparation en augmentant l'exposition des organisations moins préparées face à des menaces accélérées.
+
+   B. Gestion des risques liés aux dépendances et aux chaînes d'approvisionnement.
+
+      La posture de cybersécurité d'un pays dépend de plus en plus de la confiance et de la sécurité des biens et services sur le marché.
+
+      La gestion des risques de la chaîne d'approvisionnement est complexe, notamment en raison des dépendances transfrontalières et des risques stratégiques liés aux fournisseurs étrangers.
+
+      Le groupe de coopération NIS a adopté l'EU ICT Supply Chain Security Toolbox au début de l'année deux mille vingt-six pour coordonner les évaluations de risques.
+
+      Cette boîte à outils fournit un cadre non contraignant pour identifier et atténuer les risques techniques et non techniques selon une approche tous risques.
+
+      L'enquête NIS Investments de deux mille vingt-cinq montre que les compromissions de la chaîne d'approvisionnement sont la deuxième préoccupation majeure pour quarante-sept pour cent des organisations.
+
+      Malgré les mesures en place, trente-sept pour cent des entités identifient la gestion des risques de la chaîne d'approvisionnement comme l'exigence la plus difficile de la directive NIS2.
+
+   C. Sécurité dès la conception et gestion des vulnérabilités.
+
+      La sécurité des opérations et des chaînes d'approvisionnement repose sur la nécessité que les produits modernes soient sécurisés par conception et par défaut.
+
+      Le règlement CRA impose aux fabricants de produits dotés d'éléments numériques de respecter des exigences essentielles de cybersécurité lors de leur développement.
+
+      Les acteurs malveillants continuent d'exploiter des vulnérabilités connues non corrigées ainsi que des vulnérabilités de type zero-day.
+
+      L'IA de pointe accélère l'industrialisation de la découverte de vulnérabilités, réduisant le temps de détection de plusieurs jours à seulement quelques heures.
+
+      Une gestion efficace des vulnérabilités est cruciale pour réduire la fenêtre d'exposition entre la découverte, la notification et la remédiation.
+
+      Le recours à des correctifs automatisés par l'IA présente un nouveau risque de provoquer des interruptions de service accidentelles lors des mises à jour.
+
+V. RÉSILIENCE SOCIÉTALE ET DÉVELOPPEMENT DES COMPÉTENCES.
+
+   A. Sensibilisation et éducation des citoyens.
+
+      Malgré une hausse des compétences numériques, des lacunes persistent dans la sensibilisation à la cybersécurité et affectent une part importante de la population.
+
+      Le programme Digital Decade fixe un objectif d'au moins quatre-vingts pour cent d'adultes possédant des compétences numériques de base d'ici deux mille trente, alors qu'environ soixante pour cent des Européens les possèdent actuellement.
+
+      La sensibilisation à la protection de la vie privée reste modeste, puisque seulement un citoyen sur trois déclare lire les déclarations de politique de confidentialité avant de fournir des données personnelles.
+
+      L'intégration de la cybersécurité dans les programmes scolaires nationaux aux niveaux primaire et secondaire demeure limitée et inégale entre les États membres.
+
+      L'indice EU-CSI montre que la couverture des écoles secondaires a reculé, passant de dix-sept à treize États membres, ce qui nécessite une attention particulière.
+
+      La plupart des États membres ont défini des objectifs stratégiques pour la sensibilisation, mais tous n'ont pas pleinement mis en œuvre leurs plans d'action.
+
+   B. Pénurie de compétences et évolution du métier par l'IA.
+
+      Le fossé des compétences en cybersécurité s'est creusé, passant d'une pénurie de personnel à une véritable pénurie de compétences spécifiques.
+
+      Du côté de la demande, ce manque est alimenté par l'incapacité à trouver des candidats et par des contraintes budgétaires importantes.
+
+      L'intelligence artificielle redessine profondément la nature de la profession en réduisant les rôles nécessitant des analyses répétitives.
+
+      En revanche, la demande croît pour des postes d'experts capables de combiner une expertise en cybersécurité avec une maîtrise de l'IA.
+
+      Des approches diversifiées comme les attestations de compétences, les compétitions et les bootcamps apparaissent comme des moyens prometteurs pour répondre à cette pénurie.
+
+   C. Recherche et innovation dans l'écosystème européen.
+
+      La cybersécurité reste un domaine spécialisé porté par le milieu académique, les publications scientifiques étant majoritairement produites par les universités.
+
+      Il existe un décalage notable entre la recherche et le marché, ainsi qu'un temps nécessaire pour transformer les résultats de recherche en solutions prêtes pour le marché.
+
+      Les domaines de la recherche et de l'innovation sont portés par les développements technologiques, le contexte géopolitique et le cadre réglementaire.
+
+      L'intelligence artificielle et la cryptographie post-quantique sont des sujets de recherche et d'innovation qui conservent une pertinence continue.
+
+      Le centre ECCC et le réseau des centres de coordination nationaux soutiennent l'innovation et la politique industrielle pour renforcer l'autonomie stratégique de l'UE.
+
+VI. PERSPECTIVES ET CONCLUSIONS.
+
+   A. Évolution des menaces technologiques et géopolitiques.
+
+      Le paysage des menaces reste marqué par des développements géopolitiques comme la guerre d'agression de la Russie contre l'Ukraine et l'escalade des conflits au Moyen-Orient.
+
+      L'activité idéologique représentait cinquante-sept virgule trois pour cent des incidents observés en deux mille vingt-cinq, bien que ces actions entraînent généralement un impact limité.
+
+      Les activités à motivation financière, notamment les ransomwares, demeurent les incidents les plus impactants pour la continuité des entreprises à court terme.
+
+      L'intelligence artificielle est devenue un multiplicateur de force qui accélère la découverte et l'exploitation des vulnérabilités.
+
+      L'industrialisation de la découverte de vulnérabilités par l'IA de pointe pourrait réduire le temps de détection de plusieurs jours à seulement quelques heures.
+
+   B. Priorités stratégiques pour l'avenir de l'UE.
+
+      L'UE doit accélérer l'application de son cadre législatif, notamment en relevant les défis complexes liés à la mise en œuvre de la directive NIS2.
+
+      La gestion des risques systémiques et des dépendances dans les chaînes d'approvisionnement transfrontalières constitue un axe majeur de résilience.
+
+      Le renforcement de la capacité opérationnelle en cas de crise repose sur la coordination entre le réseau CSIRTs et l'EU-CyCLONe.
+
+      Le développement de la résilience sociétale nécessite une meilleure intégration de la cybersécurité dans les programmes éducatifs dès le primaire et le secondaire.
+
+      L'UE doit combler le fossé des compétences en cybersécurité en soutenant des approches comme les bootcamps ou les attestations de compétences.
+
+      La souveraineté technologique passera par la sécurisation des infrastructures critiques et la transition vers la cryptographie post-quantique.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'impact des cyberattaques avec leur volume car si l'activité idéologique est la plus fréquente, ce sont les activités à motivation financière qui impactent le plus la continuité des entreprises.
+
+      La maturité de la cybersécurité varie fortement selon les secteurs, certains étant dans une zone de risque où leur criticité pour la société est supérieure à leur niveau de préparation réel.
+
+      L'intelligence artificielle agit comme un multiplicateur de force qui accélère la découverte de vulnérabilités tout en créant un nouveau goulot d'étranglement pour la validation des correctifs automatisés.
+
+      La mise en œuvre de la directive NIS2 n'est pas uniforme car les différences de cadres nationaux de gestion des risques et de supervision compliquent la vie des entreprises opérant à travers les frontières de l'UE.
+
+      La gestion de la chaîne d'approvisionnement est un défi complexe qui dépasse le cadre technique pour inclure des risques stratégiques liés à la dépendance envers des fournisseurs étrangers.
+
+EXEMPLES CITÉS.
+
+      En deux mille vingt-cinq, l'activité idéologique représentait cinquante-sept virgule trois pour cent des incidents observés, tandis que les activités à motivation financière constituaient vingt-neuf virgule trois pour cent du total.
+
+      Le rapport mentionne que soixante-dix pour cent des organisations interrogées déclarent que la conformité est le principal moteur de leurs investissements en cybersécurité.
+
+      La revue par les pairs pilote de deux mille vingt-cinq a porté sur Chypre, avec la Grèce, le Luxembourg et l'Italie comme pairs examinateurs. Le cadre a été jugé mature. Une deuxième revue, consacrée à la Slovaquie, est menée en deux mille vingt-six.
+
+      Dans le secteur de l'ICT service management, quarante-trois pour cent des entités n'ont effectué aucune évaluation de cybersécurité en deux mille vingt-quatre.
+
+      L'article dix-huit de la directive (EU) 2022/2555, nommée NIS2, mandate la production de ce rapport biennal sur l'état de la cybersécurité dans l'Union.

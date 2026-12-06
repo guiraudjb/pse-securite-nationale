@@ -1997,6 +1997,12 @@
    "titre": "DGSI, Flash ingérence n° 123, cadeaux offerts par des acteurs étrangers (septembre 2026)",
    "pages": 7,
    "taille": 763080
+  },
+  {
+   "fichier": "source/DGSI-Flash-124.pdf",
+   "titre": "DGSI - Flash ingérence n° 124 (novembre 2026)",
+   "pages": 7,
+   "taille": 850725
   }
  ],
  "03-1370 Bitchat - Messagerie hors réseau en maillage Bluetooth, coupures d'internet et limites de sécurité": [
@@ -2262,6 +2268,22 @@
  "03-1480 Vol d'hafnium à Jarrie et souveraineté de la filière - doctrine et recommandations": [
   {
    "titre": "Note de synthèse — Souveraineté de la filière métallurgique de défense et vol d'hafnium à l'usine Framatome de Jarrie (30 octobre 2026)"
+  }
+ ],
+ "03-1490 ENISA - État de la cybersécurité dans l'Union européenne 2026": [
+  {
+   "fichier": "source/enisa-state-cybersecurity-2026.pdf",
+   "titre": "ENISA - État de la cybersécurité dans l'Union européenne 2026",
+   "pages": 74,
+   "taille": 10707812
+  }
+ ],
+ "03-1500 ENISA et CERT-EU - IA de pointe et revue de code (2026)": [
+  {
+   "fichier": "source/enisa-certeu-frontier-ai-code-review.pdf",
+   "titre": "ENISA et CERT-EU - IA de pointe et revue de code (2026)",
+   "pages": 15,
+   "taille": 714656
   }
  ]
 }

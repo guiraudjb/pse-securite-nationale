@@ -1,0 +1,53 @@
+TITRE : REACTIV Riddim
+
+[Intro]
+Octobre deux mille vingt-six, l'État est en alerte,
+L'ANSSI répond à l'appel, la cyberdéfense est ouverte.
+
+[Couplet 1]
+Le Premier ministre a commandé le premier septembre,
+Une capacité renforcée pour que la menace s'éteigne.
+REponse et ACTion Interministérielle face aux Violations de données,
+C'est REACTIV qui mobilise les moyens pour les ministères concernés.
+Depuis le trente septembre deux mille vingt-six, soixante-quatre nouvelles violations,
+Cinq concernent des ministères sous tutelle en pleine investigation.
+L'exfiltration de données personnelles est l'impact principal,
+Identités, mineurs, données sociales, l'attaque est brutale.
+
+[Refrain]
+REACTIV, pour protéger les données des citoyens,
+Renforcer la sécurité, c'est le plan des dirigeants.
+MFA et remédiation pour contrer les voleurs,
+L'ANSSI coordonne la réponse avec ardeur.
+
+[Couplet 2]
+L'absence de double authentification est une vulnérabilité,
+L'infostealer et l'IDOR sont des failles de réalité.
+À France Travail, soixante mille agents ont été revendiqués,
+Le huit octobre, leurs données ont été mises en vente sur les forums volés.
+À la Caisse d'allocations familiales, un million deux cent mille dossiers,
+Le neuf octobre, la plateforme vacaf.org a été compromise par les voleurs.
+L'Office français de la biodiversité a vu mille personnes exposées,
+Le quatre octobre, une vulnérabilité IDOR a tout déréglé.
+
+[Refrain]
+REACTIV, pour protéger les données des citoyens,
+Renforcer la sécurité, c'est le plan des dirigeants.
+MFA et remédiation pour contrer les voleurs,
+L'ANSSI coordonne la réponse avec ardeur.
+
+[Pont]
+L'ASP a vu trente mille cinq cents usagers impactés,
+Le portail DEFI a été compromis et immédiatement isolé.
+L'Éducation nationale a subi des incidents de juillet à septembre,
+Les académies de Nantes et Toulouse travaillent pour que la sécurité revienne.
+
+[Refrain final]
+REACTIV, pour protéger les données des citoyens,
+Renforcer la sécurité, c'est le plan des dirigeants.
+MFA et remédiation pour contrer les voleurs,
+L'ANSSI coordonne la réponse avec ardeur.
+
+[Outro]
+Soixante-dix pour cent d'avancement de la feuille de route,
+La sécurité numérique de l'État est la seule route.
