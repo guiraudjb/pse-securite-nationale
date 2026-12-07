@@ -738,6 +738,21 @@
         .lec-pistes button[aria-current="true"] { color: var(--primary); font-weight: 700; }
         .lec-pistes small { color: var(--secondary); margin-right: 6px; font-variant-numeric: tabular-nums; }
         #lec-message { color: var(--secondary); }
+        #lec-page { cursor: zoom-in; }
+        .lec-agrandir { position: absolute; right: 6px; bottom: 6px; background: rgba(0,0,0,0.55); color: #fff; border: 0; border-radius: var(--radius); padding: 6px 10px; font-size: 1.1em; cursor: pointer; font-family: inherit; }
+        .lec-page-cadre { position: relative; }
+        /* Plein écran de la page lue : zoom (pincer, double appui, boutons, Ctrl + molette), glisser pour tourner */
+        .lec-plein { position: fixed; inset: 0; z-index: 10000; background: #1b1b1b; display: flex; flex-direction: column; }
+        .lec-plein[hidden] { display: none; }
+        .lec-plein-zone { flex: 1; min-height: 0; overflow: auto; touch-action: pan-x pan-y; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; display: grid; }
+        .lec-plein-zone img { margin: auto; display: block; background: #fff; max-width: none; user-select: none; -webkit-user-drag: none; }
+        .lec-plein-zone.zoome { cursor: grab; }
+        .lec-plein-barre { flex: none; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; padding: 6px max(6px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left)); background: #000; color: #fff; font-size: 0.95em; }
+        .lec-plein-barre button { background: #333; color: #fff; border: 1px solid #555; border-radius: var(--radius); min-width: 44px; min-height: 40px; font-size: 1.15em; cursor: pointer; font-family: inherit; }
+        .lec-plein-barre button:disabled { opacity: 0.35; }
+        .lec-plein-barre label { display: flex; gap: 4px; align-items: center; }
+        #lec-plein-num { min-width: 5.5em; text-align: center; font-variant-numeric: tabular-nums; }
+        #lec-plein-taux { min-width: 4.2em; font-size: 0.9em; }
         @media (max-width: 900px) {
             .lec-corps { flex-direction: column; }
             .lec-cote { flex: 0 0 auto; }
@@ -1201,7 +1216,7 @@
             <div class="lec-corps">
                 <div class="lec-page-zone">
                     <button type="button" class="lec-nav" id="lec-prec" onclick="pageLectureManuelle(-1)" aria-label="Page précédente">‹</button>
-                    <div class="lec-page-cadre"><img id="lec-page" alt="" decoding="async"></div>
+                    <div class="lec-page-cadre"><img id="lec-page" alt="" decoding="async" onclick="ouvrirPleinEcranLecture()" title="Afficher la page en plein écran"><button type="button" class="lec-agrandir" onclick="ouvrirPleinEcranLecture()" aria-label="Afficher la page en plein écran" title="Plein écran (zoom possible)">⛶</button></div>
                     <button type="button" class="lec-nav" id="lec-suiv" onclick="pageLectureManuelle(1)" aria-label="Page suivante">›</button>
                 </div>
                 <div class="lec-cote">
@@ -1210,6 +1225,20 @@
                     <p id="lec-ligne" class="lec-ligne" title="Phrase en cours de lecture (texte lu par Amélie)"></p>
                     <span id="lec-message" role="status" aria-live="polite"></span>
                     <ol id="lec-pistes" class="lec-pistes" aria-label="Parties du chapitre"></ol>
+                </div>
+            </div>
+            <div id="lec-plein" class="lec-plein" hidden role="dialog" aria-modal="true" aria-label="Page du livre en plein écran">
+                <div id="lec-plein-zone" class="lec-plein-zone"><img id="lec-plein-img" alt="" draggable="false"></div>
+                <div class="lec-plein-barre">
+                    <button type="button" id="lec-plein-prec" onclick="pageLectureManuelle(-1)" aria-label="Page précédente">‹</button>
+                    <button type="button" id="lec-plein-jouer" onclick="basculerAudioLecture()" aria-label="Lecture ou pause">▶</button>
+                    <button type="button" id="lec-plein-suiv" onclick="pageLectureManuelle(1)" aria-label="Page suivante">›</button>
+                    <span id="lec-plein-num"></span>
+                    <button type="button" onclick="zoomLecture(1 / 1.4)" aria-label="Dézoomer">−</button>
+                    <button type="button" id="lec-plein-taux" onclick="zoomLecture(0)" aria-label="Page entière" title="Revenir à la page entière">100 %</button>
+                    <button type="button" onclick="zoomLecture(1.4)" aria-label="Zoomer">+</button>
+                    <label title="Tourner les pages pendant la lecture"><input type="checkbox" id="lec-plein-suivre" onchange="suivreLecture(this.checked)"> Auto</label>
+                    <button type="button" onclick="fermerPleinEcranLecture()" aria-label="Fermer le plein écran">✕</button>
                 </div>
             </div>
         </div>
@@ -1643,6 +1672,7 @@
     const lectureIndex = {}, lectureDonnees = {};
     let lecture = null, lectureEnchainement = false;
     function viderLecture() {
+        fermerPleinEcranLecture();
         lecture = null;
         document.getElementById('btn-lecture').style.display = 'none';
         const a = document.getElementById('lec-audio'); a.pause(); a.removeAttribute('src'); a.load();
@@ -1731,6 +1761,7 @@
         document.getElementById('lec-prec').disabled = p <= 1;
         document.getElementById('lec-suiv').disabled = p >= L.d.pages;
         document.getElementById('lec-depuis').disabled = !L.m.pages.some(([, pg]) => pg >= p) || p > L.m.pages[L.m.pages.length - 1][1];
+        majPleinEcranLecture();
     }
     function pageLectureManuelle(delta) {
         if(!lecture) return;
@@ -1739,6 +1770,7 @@
     }
     function suivreLecture(oui) {
         document.getElementById('lec-suivre').checked = oui;
+        document.getElementById('lec-plein-suivre').checked = oui;
         const a = document.getElementById('lec-audio');
         if(oui && lecture && lecture.m) afficherPageLecture(pageAuTemps(lecture.m, a.currentTime));
     }
@@ -1748,6 +1780,127 @@
         const a = document.getElementById('lec-audio');
         a.currentTime = e[0]; suivreLecture(true); a.play().catch(() => {});
     }
+    // --- LECTURE : page en plein écran, avec zoom ---
+    // z = 1 : page entière à l'écran ; jusqu'à ×6. Pincer, double appui, Ctrl + molette ou boutons ; à z = 1, glisser
+    // horizontalement tourne la page (suspend le suivi, comme les flèches). Le bouton Retour d'Android ferme le plein écran.
+    const lecZoom = { z: 1, ouvert: false };
+    function lecPleinOuvert() { return lecZoom.ouvert; }
+    function ouvrirPleinEcranLecture() {
+        if(!lecture || !lecture.d) return;
+        const o = document.getElementById('lec-plein');
+        if(o.parentNode !== document.body) document.body.appendChild(o);   // hors de l'onglet : aucun ancêtre transformé
+        o.hidden = false; lecZoom.ouvert = true; lecZoom.z = 1;
+        document.getElementById('lec-plein-suivre').checked = document.getElementById('lec-suivre').checked;
+        majPleinEcranLecture(); majBoutonAudioLecture();
+        try { history.pushState({ lecPlein: 1 }, ''); } catch(e) {}
+        const req = o.requestFullscreen || o.webkitRequestFullscreen;
+        if(req) { try { const p = req.call(o); if(p && p.catch) p.catch(() => {}); } catch(e) {} }
+        document.getElementById('lec-plein-zone').focus({ preventScroll: true });
+    }
+    function fermerPleinEcranLecture(depuisHistorique) {
+        if(!lecZoom.ouvert) return;
+        lecZoom.ouvert = false;
+        document.getElementById('lec-plein').hidden = true;
+        const fe = document.fullscreenElement || document.webkitFullscreenElement;
+        if(fe && fe.id === 'lec-plein') (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+        if(!depuisHistorique && history.state && history.state.lecPlein) history.back();
+    }
+    window.addEventListener('popstate', () => fermerPleinEcranLecture(true));
+    document.addEventListener('fullscreenchange', () => { if(!document.fullscreenElement && lecZoom.ouvert && document.getElementById('lec-plein').dataset.fs === '1') fermerPleinEcranLecture(); document.getElementById('lec-plein').dataset.fs = document.fullscreenElement && document.fullscreenElement.id === 'lec-plein' ? '1' : '0'; });
+    function majPleinEcranLecture() {
+        const L = lecture; if(!lecZoom.ouvert || !L || !L.d) return;
+        const img = document.getElementById('lec-plein-img'), src = document.getElementById('lec-page').src;
+        if(img.src !== src) { img.src = src; document.getElementById('lec-plein-zone').scrollTop = 0; }
+        img.alt = document.getElementById('lec-page').alt;
+        document.getElementById('lec-plein-num').textContent = L.page + ' / ' + L.d.pages;
+        document.getElementById('lec-plein-prec').disabled = L.page <= 1;
+        document.getElementById('lec-plein-suiv').disabled = L.page >= L.d.pages;
+        if(img.complete && img.naturalWidth) appliquerZoomLecture(); else img.onload = () => appliquerZoomLecture();
+    }
+    function largeurAjusteeLecture() {
+        const zone = document.getElementById('lec-plein-zone'), img = document.getElementById('lec-plein-img');
+        const r = (img.naturalWidth || 1100) / (img.naturalHeight || 1557);
+        return Math.max(50, Math.min(zone.clientWidth, zone.clientHeight * r));
+    }
+    function appliquerZoomLecture() {
+        const img = document.getElementById('lec-plein-img');
+        img.style.width = Math.round(largeurAjusteeLecture() * lecZoom.z) + 'px';
+        document.getElementById('lec-plein-taux').textContent = Math.round(lecZoom.z * 100) + ' %';
+        document.getElementById('lec-plein-zone').classList.toggle('zoome', lecZoom.z > 1.01);
+    }
+    // f : facteur (0 = page entière) ; cx, cy : point de l'écran qui reste fixe (défaut : centre de la zone)
+    function zoomLecture(f, cx, cy) {
+        const zone = document.getElementById('lec-plein-zone'), img = document.getElementById('lec-plein-img');
+        const nz = f === 0 ? 1 : Math.max(1, Math.min(6, lecZoom.z * f));
+        const rz = zone.getBoundingClientRect();
+        if(cx === undefined) { cx = rz.left + rz.width / 2; cy = rz.top + rz.height / 2; }
+        const ri = img.getBoundingClientRect();
+        const fx = ri.width ? (cx - ri.left) / ri.width : 0.5, fy = ri.height ? (cy - ri.top) / ri.height : 0.5;
+        lecZoom.z = nz; appliquerZoomLecture();
+        const ri2 = img.getBoundingClientRect();
+        zone.scrollLeft += (ri2.left + fx * ri2.width) - cx;
+        zone.scrollTop += (ri2.top + fy * ri2.height) - cy;
+    }
+    function basculerAudioLecture() {
+        const a = document.getElementById('lec-audio');
+        if(a.paused) a.play().catch(() => {}); else a.pause();
+    }
+    function majBoutonAudioLecture() {
+        const a = document.getElementById('lec-audio'), b = document.getElementById('lec-plein-jouer');
+        b.textContent = a.paused ? '▶' : '⏸'; b.setAttribute('aria-label', a.paused ? 'Lecture' : 'Pause');
+    }
+    (function initPleinEcranLecture() {
+        const zone = document.getElementById('lec-plein-zone'), a = document.getElementById('lec-audio');
+        a.addEventListener('play', majBoutonAudioLecture); a.addEventListener('pause', majBoutonAudioLecture);
+        window.addEventListener('resize', () => { if(lecZoom.ouvert) appliquerZoomLecture(); });
+        let pince = null, glisse = null, dernierAppui = 0, dernierTactile = 0;
+        const dist = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+        zone.addEventListener('touchstart', e => {
+            dernierTactile = Date.now();
+            if(e.touches.length === 2) {
+                pince = { d: dist(e.touches), z: lecZoom.z }; glisse = null;
+            } else if(e.touches.length === 1) {
+                const t = e.touches[0], now = Date.now();
+                if(now - dernierAppui < 300) {                       // double appui : ×2,5 <-> page entière
+                    e.preventDefault(); zoomLecture(lecZoom.z > 1.01 ? 0 : 2.5, t.clientX, t.clientY); dernierAppui = 0; glisse = null; return;
+                }
+                dernierAppui = now; glisse = { x: t.clientX, y: t.clientY };
+            }
+        }, { passive: false });
+        zone.addEventListener('touchmove', e => {
+            if(pince && e.touches.length === 2) {
+                e.preventDefault();
+                const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2, my = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+                zoomLecture(pince.z * dist(e.touches) / pince.d / lecZoom.z, mx, my);
+            }
+        }, { passive: false });
+        zone.addEventListener('touchend', e => {
+            if(e.touches.length < 2) pince = null;
+            if(glisse && e.changedTouches.length === 1 && lecZoom.z <= 1.01) {
+                const t = e.changedTouches[0], dx = t.clientX - glisse.x, dy = t.clientY - glisse.y;
+                if(Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) pageLectureManuelle(dx < 0 ? 1 : -1);
+            }
+            glisse = null;
+        });
+        zone.addEventListener('wheel', e => {
+            if(!e.ctrlKey) return;
+            e.preventDefault(); zoomLecture(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.clientX, e.clientY);
+        }, { passive: false });
+        zone.addEventListener('dblclick', e => { if(Date.now() - dernierTactile > 800) zoomLecture(lecZoom.z > 1.01 ? 0 : 2.5, e.clientX, e.clientY); });
+        let tire = null;                                         // souris : faire glisser la page zoomée
+        zone.addEventListener('pointerdown', e => { if(e.pointerType === 'mouse' && lecZoom.z > 1.01) { tire = { x: e.clientX, y: e.clientY, l: zone.scrollLeft, t: zone.scrollTop }; zone.setPointerCapture(e.pointerId); } });
+        zone.addEventListener('pointermove', e => { if(tire) { zone.scrollLeft = tire.l - (e.clientX - tire.x); zone.scrollTop = tire.t - (e.clientY - tire.y); } });
+        zone.addEventListener('pointerup', () => { tire = null; });
+        document.addEventListener('keydown', e => {                // clavier et télécommande quand le plein écran est ouvert
+            if(!lecZoom.ouvert) return;
+            const k = e.key, act = { ArrowLeft: () => pageLectureManuelle(-1), ArrowRight: () => pageLectureManuelle(1),
+                '+': () => zoomLecture(1.4), '=': () => zoomLecture(1.4), '-': () => zoomLecture(1 / 1.4), '0': () => zoomLecture(0),
+                ' ': basculerAudioLecture, Escape: () => fermerPleinEcranLecture() }[k];
+            if(k === 'ArrowUp' || k === 'ArrowDown') return;      // défilement natif de la page zoomée
+            e.stopPropagation();
+            if(act) { e.preventDefault(); act(); }
+        }, true);
+    })();
     (function initLecture() {
         const a = document.getElementById('lec-audio');
         a.addEventListener('timeupdate', () => {
