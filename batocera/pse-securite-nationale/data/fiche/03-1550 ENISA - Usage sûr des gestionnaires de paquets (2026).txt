@@ -1,0 +1,233 @@
+GUIDE DE RÉVISION SUR L'UTILISATION SÉCURISÉE DES GESTIONNAIRES DE PAQUETS.
+
+LEXIQUE COMPLET.
+
+      ENISA désigne l'Agence de l'Union européenne pour la cybersécurité, une agence dédiée à l'établissement d'un niveau élevé de cybersécurité commun en Europe depuis deux mille quatre.
+
+      Le sigle SBOM désigne la nomenclature logicielle (Software Bill of Materials), qui sert à documenter toutes les dépendances pour assurer le suivi de la sécurité et de la conformité.
+
+      Le sigle CVE désigne une vulnérabilité connue qui est répertoriée dans des bases de données comme la National Vulnerability Database.
+
+      Le sigle CVSS désigne un score de sévérité et un vecteur utilisés pour évaluer la gravité d'une vulnérabilité.
+
+      Le sigle EPSS désigne un score qui indique la probabilité d'exploitation d'une vulnérabilité.
+
+      Le sigle KEV désigne un catalogue de vulnérabilités connues exploitées par la CISA.
+
+      Le sigle VEX désigne un format d'échange d'exploitabilité des vulnérabilités utilisé par les fournisseurs de logiciels pour décrire si les vulnérabilités affectent un produit.
+
+      Le sigle CSAF désigne le Common Security Advisory Framework, un format lisible par machine pour la publication d'avis de vulnérabilité.
+
+      Le terme typosquatting désigne une attaque de distribution de paquets où un attaquant publie des paquets malveillants avec des noms similaires à des paquets légitimes.
+
+      Le terme dependency confusion désigne une attaque qui exploite les différences entre les répertoires internes et publics pour forcer l'installation d'une version malveillante d'un paquet.
+
+      Le terme slopsquatting désigne une attaque où des attaquants publient des paquets correspondant à des noms de paquets hallucinés par des outils de développement assistés par l'IA.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET FONCTIONNEMENT DES GESTIONNAIRES DE PAQUETS.
+
+   A. Contexte et périmètre de l'avis technique.
+
+      Le développement logiciel moderne s'appuie massivement sur des bibliothèques et des outils externes obtenus via des gestionnaires de paquets comme npm, pip ou Apache Maven.
+
+      Ces outils facilitent l'accès à de vastes répertoires de code tiers et open source, mais ils introduisent également des risques importants pour la chaîne d'approvisionnement.
+
+      Cet avis technique de l'ENISA, version un virgule un, datée de mars deux mille vingt-six, se concentre sur la sécurisation de l'utilisation de ces gestionnaires au sein du cycle de vie du développement.
+
+      Le document détaille les risques liés aux paquets tiers et présente des pratiques pour la sélection, l'intégration, la surveillance et la gestion des vulnérabilités.
+
+      Le périmètre est limité à la consommation de paquets et à la gestion des dépendances au niveau applicatif, excluant les gestionnaires de paquets de systèmes d'exploitation.
+
+   B. Éléments fondamentaux et flux de données.
+
+      Un paquet est un ensemble de code fournissant une fonctionnalité spécifique qui est téléchargé depuis un dépôt de paquets centralisé comme npmjs.com ou pypi.org.
+
+      Le gestionnaire de paquets agit comme un intermédiaire entre le développeur d'applications et le dépôt pour automatiser l'installation, la configuration et la mise à jour.
+
+      Le flux de données commence quand un développeur publie du code sur un dépôt, permettant ensuite à un consommateur de l'intégrer dans son propre projet.
+
+      L'utilisation d'un paquet comme express dans un projet Node.js illustre ce processus où l'installation déclenche le téléchargement de multiples modules complémentaires.
+
+      Un fichier de verrouillage, tel que package-lock.json, est essentiel car il enregistre les versions exactes de toutes les dépendances installées pour garantir la cohérence.
+
+   C. Concepts de dépendances et de reachabilité du code.
+
+      L'importation d'un paquet inclut non seulement le module direct mais aussi l'ensemble de ses dépendances directes et transitives qui forment un arbre de dépendances.
+
+      Par exemple, l'importation du paquet express peut entraîner l'installation d'environ vingt-sept dépendances directes et un total de soixante-huit paquets une fois les dépendances transitives résolues.
+
+      Il est crucial de distinguer le code installé sur le disque du code réellement atteignable ou exécutable lors de l'exécution de l'application.
+
+      La reachabilité signifie que l'application invoque explicitement certains composants, tandis que d'autres modules restent installés mais ne sont pas directement activés.
+
+      Une vulnérabilité située dans un module non exécuté réduit la probabilité d'exploitation, bien que des chemins inattendus puissent toujours exposer ces composants.
+
+II. ANALYSE DES RISQUES DE SÉCURITÉ.
+
+   A. Vulnérabilités inhérentes et paquets non maintenus.
+
+      Les paquets peuvent contenir des failles résultant de mauvaises pratiques de codage ou de conception, comme une validation d'entrée insuffisante ou des implémentations cryptographiques non sécurisées. Ces vulnérabilités, telles que les classes CWE-20, CWE-22, CWE-200 ou CWE-502, deviennent parties intégrantes de la surface d'attaque de l'application finale.
+
+      Le paquet node-serialize illustre ce risque avec une vulnérabilité critique de désérialisation de données non fiables répertoriée sous l'identifiant CVE-2017-5954. Ce problème est aggravé par le fait que le projet est désormais discontinué.
+
+      Les paquets abandonnés ou non maintenus, parfois appelés abandonware open-source, posent des risques importants car les vulnérabilités ne sont plus corrigées. L'incident TARmageddon, lié à la bibliothèque Rust tokio-tar, démontre comment des paquets non maintenus peuvent redevenir des vecteurs d'attaque plusieurs années après.
+
+      Le paquet crypto-js est cité comme exemple de bibliothèque largement utilisée qui est listée comme discontinuée sur sa page de dépôt malgré des millions de téléchargements hebdomadaires. L'absence d'activité des mainteneurs empêche la mise à jour des dépendances et la correction des failles.
+
+   B. Attaques de la chaîne d'approvisionnement.
+
+      Une attaque de la chaîne d'approvisionnement cible les fournisseurs ou leurs actifs pour ensuite attaquer les clients, qui sont les développeurs d'applications. Les attaquants peuvent compromettre des comptes de mainteneurs, injecter du code malveillant dans les pipelines de construction ou manipuler les canaux de distribution.
+
+      L'insertion de paquets malveillants consiste à publier de nouveaux modules contenant du code nuisible pour qu'ils soient inclus comme dépendances. Le paquet crypto-encrypt-ts est un exemple de paquet malveillant identifié par le registre npm pour cibler les portefeuilles de cryptomonnaies.
+
+      Les attaques peuvent aussi viser les outils de développement, comme l'a montré le malware GlassWorm découvert dans trois extensions Visual Studio Code. Ces extensions compromettent directement les machines des développeurs via leur environnement de développement intégré.
+
+      La compromission de paquets légitimes survient lorsque des attaquants obtiennent des droits de publication via le vol d'identifiants ou l'ingénierie sociale. L'incident event-stream a montré l'ajout d'un paquet malveillant nommé flatmap-stream par un nouveau mainteneur pour cibler une application de portefeuille de cryptomonnaies.
+
+      D'autres incidents récents ont vu des attaquants prendre le contrôle des comptes de mainteneurs pour publier des versions modifiées de paquets populaires. Les paquets ua-parser-js ont été compromis pour exécuter des charges utiles via des scripts de pré-installation et de post-installation.
+
+   C. Mécanismes de typosquatting et confusion de dépendances.
+
+      Le typosquatting est une attaque de distribution qui exploite les erreurs de saisie des développeurs en publiant des paquets aux noms très similaires aux originaux. Le paquet crossenv est un exemple de création intentionnelle d'un nom proche du paquet légitime cross-env pour induire les utilisateurs en erreur.
+
+      Cette méthode simple permet l'inclusion involontaire de code malveillant suite à une seule lettre mal tapée lors de l'installation. Les attaquants misent sur la confusion pour que le paquet malveillant soit téléchargé par erreur à la place du paquet prévu.
+
+      La confusion de namespace ou de dépendance exploite les différences de configuration entre les registres internes et publics. Dans les environnements utilisant les deux, le gestionnaire de paquets peut être trompé par un paquet public portant le même nom qu'un paquet privé mais avec un numéro de version beaucoup plus élevé.
+
+      L'attaque réussit grâce à des plages de versions permissives et un manque d'application des règles au sein du dépôt interne. Ce vecteur d'attaque a été démontré en pratique en deux mille vingt et un, montrant comment des paquets publiés de l'extérieur peuvent être installés de manière non intentionnelle.
+
+III. BONNES PRATIQUES DE SÉLECTION ET D'INTÉGRATION.
+
+   A. Critères de sélection de paquets de confiance.
+
+      La sélection doit privilégier l'utilisation de registres de paquets officiels et vérifiables qui proposent des métadonnées de provenance pour confirmer l'identité de l'éditeur.
+
+      Il est essentiel de consulter les bases de données de vulnérabilités comme l'EUVD, l'OSV.dev, Snyk ou la NVD avant d'adopter un nouveau paquet.
+
+      Les développeurs doivent choisir des paquets maintenus par des organisations ou des éditeurs réputés et vérifiés afin de garantir un support continu.
+
+      La popularité et l'activité de la communauté, telles que le nombre de commits ou les étoiles sur GitHub, servent d'indicateurs de fiabilité mais ne doivent pas être utilisées seules.
+
+      Une analyse des pratiques de construction permet de s'assurer que le paquet évite les comportements d'installation inutiles ou dangereux.
+
+   B. Méthodes d'intégration sécurisée et SBOM.
+
+      La création d'un SBOM est une étape fondamentale pour documenter toutes les dépendances et permettre un suivi futur de la conformité et de la sécurité.
+
+      Des outils comme syft ou @cyclonedx/cyclonedx-npm permettent de générer ces fichiers au format spdx-json ou via d'autres standards lors de la phase de construction.
+
+      Les pipelines CI/CD doivent intégrer des contrôles automatiques pour bloquer les builds contenant des composants présentant des vulnérabilités connues.
+
+      L'utilisation de commandes telles que npm audit avec un niveau de sévérité élevé permet de stopper le processus en cas de risque majeur.
+
+      L'intégration de scans comme grype sur un fichier SBOM aide à identifier les menaces de manière systématique dans le cycle de développement.
+
+   C. Contrôle de l'intégrité et des scripts d'installation.
+
+      L'intégrité des paquets doit être garantie par l'utilisation de fichiers de verrouillage comme package-lock.json ou yarn.lock qui enregistrent les versions exactes.
+
+      Le système doit vérifier les empreintes numériques telles que les hashs SHA-512 pour confirmer que les paquets installés correspondent aux versions approuvées.
+
+      Il est recommandé de restreindre les installations aux registres de paquets de confiance en configurant des fichiers comme .npmrc pour pointer vers un proxy ou un registre local.
+
+      L'exécution des scripts de pré-installation et de post-installation doit être inspectée ou désactivée via l'option ignore-scripts pour réduire la surface d'attaque.
+
+      Le verrouillage des versions permet d'éviter que des mises à jour non vérifiées n'introduisent de nouvelles vulnérabilités ou des attaques par confusion de dépendances.
+
+IV. SURVEILLANCE ET GESTION DES VULNÉRABILITÉS.
+
+   A. Stratégies de monitoring continu et alertes.
+
+      Le monitoring doit s'appuyer sur les données de la SBOM pour automatiser la corrélation des vulnérabilités et simplifier les flux de travail de surveillance.
+
+      Il est essentiel d'intégrer des commandes de scan de dépendances directement dans les étapes des pipelines CI/CD pour identifier les vulnérabilités existantes ou émergentes.
+
+      Les développeurs doivent s'abonner aux flux de vulnérabilités publics tels que l'EUVD, l'OSV.dev, le Snyk ou la NVD pour rester informés des nouveaux problèmes signalés.
+
+      L'utilisation d'outils comme GitHub Dependabot ou npm audit permet de surveiller et de notifier l'apparition de nouvelles vulnérabilités affectant les dépendances.
+
+      Des alertes spécifiques doivent être configurées pour les événements risqués comme les nouveaux CVE affectant les versions verrouillées ou les changements de propriété des mainteneurs.
+
+      La surveillance doit également porter sur les versions obsolètes et les publications dépréciées ou non maintenues afin de prévenir les risques liés aux packages abandonnés.
+
+   B. Processus d'évaluation et de priorisation des risques.
+
+      L'évaluation commence par la récupération de métriques précises telles que le score de sévérité et le vecteur CVSS via des bases comme l'OSV.dev ou le NVD.
+
+      Il convient d'utiliser le score EPSS pour évaluer la probabilité d'exploitation et vérifier si un CVE est listé dans le catalogue KEV de la CISA.
+
+      Une analyse de la portée et de la joignabilité doit être effectuée avec des outils comme CodeQL ou Semgrep pour confirmer si le code vulnérable est réellement utilisé.
+
+      Les développeurs peuvent utiliser les données VEX pour comprendre si une vulnérabilité affecte réellement un produit selon les descriptions des fournisseurs.
+
+      La priorisation doit se concentrer sur les vulnérabilités exploitables et joignables présentant une sévérité élevée ou des scores d'exploitation dépassant un seuil de risque défini.
+
+      Il est recommandé de donner la priorité aux vulnérabilités qui touchent les dépendances présentes dans les environnements de production.
+
+   C. Actions de remédiation et documentation.
+
+      La remédiation peut être effectuée par une mise à jour via npm update ou l'installation d'une version spécifique avec npm install.
+
+      En l'absence de correctif disponible, il est nécessaire d'utiliser des mesures d'atténuation temporaires comme des règles WAF ou des indicateurs de fonctionnalité.
+
+      Si aucune solution n'est possible, les développeurs doivent procéder au retrait, au retour à une version antérieure ou à l'isolement du package affecté.
+
+      Les vulnérabilités doivent être catégorisées comme exploitables, non exploitables ou atténuées par la configuration en utilisant les statuts VEX.
+
+      Toutes les actions entreprises doivent être enregistrées, la SBOM doit être mise à jour et les changements doivent être communiqués aux parties prenantes concernées.
+
+      La documentation inclut la mise à jour des notes de version et la notification des équipes DevSecOps, de la gestion des risques ou des autorités compétentes.
+
+V. PERSPECTIVES FUTURES ET ÉVOLUTIONS TECHNOLOGIQUES.
+
+   A. Automatisation via les pipelines CI/CD.
+
+      L'augmentation de la complexité des projets avec des centaines de dépendances rend les pratiques de sécurité manuelles inadaptées car elles ne peuvent pas passer à l'échelle.
+
+      L'automatisation via les plateformes de CI/CD comme GitHub Actions, GitLab CI ou Jenkins devient essentielle pour maintenir un flux de développement sécurisé.
+
+      Ces pipelines permettent d'intégrer des outils open-source tels que Syft ou CycloneDX CLI pour la génération de SBOM, ainsi que Grype ou OSV-Scanner pour le scan de vulnérabilités.
+
+      L'utilisation de commandes natives comme npm ci avec l'option ignore-scripts aide à contrôler l'intégrité des dépendances et les scripts d'installation.
+
+      L'adoption de formats de données lisibles par machine comme le CSAF permet d'automatiser l'ingestion et le traitement des avis de vulnérabilité.
+
+   B. Risques liés au développement assisté par IA et au vibe-coding.
+
+      L'usage d'outils de développement assistés par IA, notamment le vibe-coding où l'essentiel du code est délégué à l'IA avec peu ou pas de revue humaine, introduit de nouveaux risques.
+
+      Les décisions de sélection et d'intégration de packages peuvent être partiellement ou totalement déléguées à des modèles de langage, réduisant la visibilité sur le choix des dépendances.
+
+      Cette approche peut entraîner l'introduction de dépendances inutiles, obsolètes ou vulnérables dans les projets logiciels.
+
+      Un nouveau vecteur d'attaque nommé slopsquatting apparaît, où des attaquants publient des packages correspondant à des noms hallucinés par les outils d'IA.
+
+      Pour limiter ces risques, il est conseillé de maintenir une visibilité claire sur les packages intégrés par l'IA et d'automatiser les contrôles de sélection et d'intégration.
+
+      Il est également crucial de renforcer les processus d'évaluation et de mitigation des vulnérabilités puisque la détection devient plus critique quand l'examen initial est réduit.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre le code installé sur le disque avec le code réellement atteignable lors de l'exécution. Une vulnérabilité dans un module non utilisé par l'application réduit la probabilité d'une exploitation réelle.
+
+      L'importation d'un seul package entraîne systématiquement l'ajout de nombreuses dépendances directes et transitives. Cela augmente mécaniquement la surface d'attaque du projet sans que le développeur n'en ait conscience.
+
+      La popularité d'un package peut être un indicateur trompeur car elle peut être artificiellement gonflée. Il est donc risqué de se baser uniquement sur le nombre de téléchargements pour juger de la sécurité.
+
+      Le blocage des scripts d'installation peut améliorer la sécurité mais risque de casser certaines fonctionnalités. Cette mesure doit être évaluée selon le niveau de criticité de l'environnement.
+
+      L'utilisation de l'IA pour coder peut introduire le risque de slopsquatting via des noms de packages hallucinés. La délégation de la sélection des dépendances à un modèle de langage nécessite une surveillance accrue.
+
+EXEMPLES CITÉS.
+
+      L'importation du package express nécessite l'installation de vingt-sept dépendances directes pour un total de soixante-huit packages. Ce processus illustre comment une simple bibliothèque peut complexifier l'arbre de dépendances.
+
+      L'attaque de typosquatting est illustrée par le package crossenv qui imite le nom du légitime cross-env. Une seule lettre erronée suffit pour inclure du code malveillant par erreur.
+
+      L'incident de la bibliothèque tokio-tar en deux mille vingt-cinq montre les dangers des packages abandonnés. Le manque de maintenance transforme des composants anciens en vecteurs d'attaque.
+
+      Une vulnérabilité critique dans React nommée CVE-2025-55182 a affiché un score CVSS de dix virgule zéro. Les analyses ont estimé que plus de douze millions de sites web pourraient être affectés.
+
+      L'attaque de confusion de dépendances a été démontrée en deux mille vingt et un par l'expert Alex Birsan. Il a réussi à infiltrer des entreprises comme Apple et Microsoft en exploitant les registres publics et privés.

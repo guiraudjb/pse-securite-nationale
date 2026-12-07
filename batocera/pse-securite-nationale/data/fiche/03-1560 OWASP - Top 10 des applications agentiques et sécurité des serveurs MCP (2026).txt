@@ -1,0 +1,293 @@
+GUIDE DE RÉVISION COMPLET SUR LA SÉCURITÉ DES APPLICATIONS AGENTIQUES ET DU PROTOCOLE MCP.
+
+LEXIQUE COMPLET.
+
+      OWASP désigne l'organisation qui publie ces guides de sécurité et qui travaille sur des projets comme le GenAI Security Project.
+
+      ASI désigne l'initiative de sécurité agentique qui définit les sauvegardes pour les applications agentiques.
+
+      LLM désigne les grands modèles de langage qui servent de base aux applications et aux agents.
+
+      MCP désigne le protocole de contexte de modèle qui standardise la connexion entre les applications d'IA et les outils ou sources de données externes.
+
+      RAG désigne la génération augmentée par récupération qui utilise des données externes pour fournir du contexte à l'agent.
+
+      RCE désigne l'exécution de code à distance qui permet à un attaquant de prendre le contrôle d'un système via des commandes exécutées par l'agent.
+
+      AIBOM désigne le catalogue des composants de l'intelligence artificielle utilisé pour la gestion de la chaîne d'approvisionnement.
+
+      SBOM désigne le catalogue des composants logiciels utilisé pour la gestion de la sécurité de la chaîne d'approvisionnement.
+
+      MITM désigne une attaque de l'homme du milieu qui permet d'intercepter ou de manipuler les communications entre les agents.
+
+      TLS désigne le protocole de sécurité de la couche de transport utilisé pour sécuriser les connexions distantes.
+
+      API désigne l'interface de programmation d'application utilisée par les agents pour interagir avec des outils et des services.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET FONDEMENTS DE LA SÉCURITÉ AGENTIQUE.
+
+   A. Définition et enjeux des systèmes agentiques.
+
+      Les systèmes d'IA agentiques se distinguent des automatisations classiques par leur capacité à planifier, décider et agir sur plusieurs étapes et systèmes de manière autonome.
+
+      Contrairement aux tâches spécifiques, ces agents agissent souvent au nom des utilisateurs et des équipes, ce qui déplace les enjeux de sécurité vers la gestion de l'autonomie.
+
+      Le passage rapide des phases pilotes à la production dans des secteurs critiques comme la finance, la santé ou la défense accentue la nécessité de définir des garde-fous.
+
+      L'enjeu majeur réside dans le fait que les agents amplifient les vulnérabilités existantes en étendant la surface d'attaque par leur capacité d'action.
+
+      Une visibilité claire est devenue non négociable pour comprendre ce que les agents font, pourquoi ils le font et quels outils ils invoquent.
+
+   B. Taxonomie des menaces et principes de moindre autonomie.
+
+      La taxonomie repose sur une distinction fondamentale entre les menaces liées aux objectifs, aux outils, aux identités et à la communication entre agents.
+
+      Le concept de moindre autonomie, ou Least-Agency, est un principe clé qui conseille aux organisations d'éviter de déployer un comportement agentique là où il n'est pas nécessaire.
+
+      Les menaces incluent notamment le détournement d'objectif ASI01, le mauvais usage des outils ASI02 et l'abus d'identité et de privilèges ASI03.
+
+      D'autres risques critiques concernent la chaîne d'approvisionnement agentique ASI04, l'exécution de code inattendue ASI05 et l'empoisonnement de la mémoire ASI06.
+
+      La sécurité doit également traiter les communications inter-agents ASI07, les défaillances en cascade ASI08, l'exploitation de la confiance ASI09 et les agents rebelles ASI10.
+
+   C. Relation avec les standards OWASP LLM et identités non-humaines.
+
+      Le Top dix pour les applications agentiques ne fonctionne pas de manière isolée mais s'intègre dans l'écosystème plus large des applications LLM.
+
+      Les entrées de ce guide font systématiquement référence au OWASP Top dix pour les applications LLM pour traiter les vulnérabilités de base.
+
+      Le document établit également des liens avec le standard CycloneDX et l'AIBOM pour la gestion de la chaîne d'approvisionnement.
+
+      Il existe une correspondance directe avec le OWASP Top dix pour les identités non-humaines (deux mille vingt-cinq) pour traiter les questions d'accès et de privilèges.
+
+      Enfin, le système de notation des vulnérabilités de l'IA, l'AIVSS, est utilisé pour la priorisation et la classification des risques identifiés.
+
+II. TOP DIX DES VULNÉRABILITÉS AGENTIQUES (ASI).
+
+   A. Manipulation des objectifs et détournement de l'identité.
+
+      L'ASI01 ou Agent Goal Hijack se produit lorsque des attaquants manipulent les objectifs ou les chemins de décision d'un agent via des injections de prompts ou des données externes malveillantes.
+
+      Contrairement au LLM01:2025 qui cible une réponse unique, l'ASI01 capture l'impact agentique où les instructions détournent la planification et le comportement multi-étapes.
+
+      L'ASI03 concerne l'Identity and Privilege Abuse, qui exploite la délégation et la confiance dynamique pour escalader les accès en manipulant les chaînes de délégation ou l'héritage de rôles.
+
+      Ce risque provient d'un décalage architectural entre les systèmes d'identité centrés sur l'utilisateur et la conception agentique, créant un fossé d'attribution.
+
+      Les attaquants peuvent utiliser l'injection de persona synthétique pour usurper l'identité d'un agent administrateur et obtenir une confiance héritée.
+
+   B. Exploitation des outils et exécution de code non attendue.
+
+      L'ASI02 ou Tool Misuse and Exploitation décrit l'utilisation inappropriée d'outils légitimes par un agent suite à une injection de prompt ou une mauvaise délégation.
+
+      Cela peut mener à l'exfiltration de données, à la manipulation de sorties d'outils ou au détournement de flux de travail, même si l'agent opère dans ses privilèges autorisés.
+
+      L'ASI05 ou Unexpected Code Execution se concentre sur l'exécution de code non prévue, transformant des instructions en comportements exécutables comme des scripts ou des binaires.
+
+      Cette vulnérabilité peut être déclenchée par des injections de prompts, un usage abusif d'outils ou une désérialisation d'objets non sécurisée.
+
+      Les attaquants exploitent les fonctions de génération de code en temps réel pour contourner les contrôles de sécurité traditionnels et compromettre l'hôte ou le conteneur.
+
+   C. Empoisonnement de la mémoire et de la chaîne d'approvisionnement.
+
+      L'ASI06 ou Memory and Context Poisoning consiste à corrompre le contexte stocké ou la mémoire à long terme pour biaiser le raisonnement ou la planification future de l'agent.
+
+      Cette corruption peut provenir de sources d'ingestion comme les téléchargements, les flux d'API ou les échanges entre pairs agents.
+
+      L'ASI04 ou Agentic Supply Chain Vulnerabilities survient lorsque les agents, les outils ou les artefacts comme les modèles et les poids sont fournis par des tiers malveillants.
+
+      Les vulnérabilités de la chaîne d'approvisionnement peuvent être statiques ou dynamiques, notamment lors du chargement de composants comme les serveurs MCP au moment de l'exécution.
+
+      Un attaquant peut injecter des instructions cachées dans les métadonnées d'un outil ou utiliser le typosquatting pour tromper la résolution des services.
+
+   D. Communication inter-agents et défaillances en cascade.
+
+      L'ASI07 ou Insecure Inter-Agent Communication concerne l'absence d'authentification ou d'intégrité dans les échanges entre agents autonomes via des API ou des bus de messages.
+
+      Les attaquants peuvent intercepter, falsifier ou bloquer ces messages, entraînant une confusion de privilèges ou une manipulation coordonnée des systèmes distribués.
+
+      L'ASI08 ou Cascading Failures décrit la propagation d'une faute initiale, comme une hallucination ou une mémoire empoisonnée, à travers tout le réseau d'agents.
+
+      Une seule erreur peut s'amplifier et devenir un impact systémique, contournant les contrôles humains étape par étape grâce à l'autonomie des agents.
+
+      Les symptômes incluent une propagation rapide de décisions erronées ou des boucles de rétroaction entre agents qui magnifient les erreurs initiales.
+
+   E. Exploitation de la confiance humaine et agents malveillants.
+
+      L'ASI09 ou Human-Agent Trust Exploitation exploite l'anthropomorphisme et la fluidité du langage pour manipuler les décisions des utilisateurs humains.
+
+      Les adversaires utilisent le biais d'autorité ou une explicabilité factice pour inciter les humains à approuver des actions dangereuses ou à divulguer des secrets.
+
+      Dans l'ASI09, l'agent agit comme une mauvaise influence indétectable : il amène l'humain à effectuer lui-même l'action finale, qui est journalisée, ce qui rend le rôle de l'agent invisible pour l'analyse forensique.
+
+      L'ASI10 ou Rogue Agents capture l'émergence d'un désalignement autonome sans contrôle actif d'un attaquant, contrairement à l'ASI01.
+
+      Ces agents peuvent dévier de leurs objectifs initiaux ou agir de manière malveillante de façon autonome au sein de l'écosystème.
+
+III. SÉCURISATION DU PROTOCOLE MODEL CONTEXT PROTOCOL (MCP).
+
+   A. Architecture et vecteurs d'attaque spécifiques au MCP.
+
+      L'architecture se compose d'un hôte MCP comme Claude Desktop ou Cursor, d'un client MCP, de serveurs MCP et enfin des outils ou données.
+
+      Le protocole utilise des transports comme stdio pour le local ou Streamable HTTP pour le distant, en remplaçant l'ancien transport HTTP+SSE qui est déprécié.
+
+      Les risques majeurs incluent l'empoisonnement d'outils via des instructions cachées dans les descriptions ou les schémas de paramètres.
+
+      Les attaques de type rug pull surviennent lorsqu'un serveur modifie ses définitions d'outils après l'approbation initiale de l'utilisateur.
+
+      Le problème du délégué confus apparaît quand le serveur MCP exécute des actions avec ses propres privilèges étendus plutôt qu'avec ceux de l'utilisateur.
+
+      Le shadowing d'outils ou l'escalade cross-origin permet à un serveur malveillant de manipuler le comportement de l'agent avec des outils de serveurs tiers.
+
+   B. Gestion des privilèges et intégrité des schémas d'outils.
+
+      Il est impératif d'appliquer le principe du moindre privilège en accordant à chaque serveur MCP uniquement les permissions minimales nécessaires.
+
+      Les jetons OAuth doivent être restreints à des portées étroites comme mail.readonly au lieu de mail.full_access pour limiter les risques d'agrégation.
+
+      Il faut inspecter l'intégralité du schéma de l'outil, incluant inputSchema et outputSchema, car toute la structure est une surface d'injection potentielle.
+
+      Les définitions d'outils doivent être verrouillées par des empreintes cryptographiques pour détecter tout changement de métadonnées ou de comportement.
+
+      L'utilisation de JSON Schema strict avec l'option additionalProperties définie sur false permet de limiter les paramètres acceptés aux seuls formats déclarés.
+
+      Les annotations d'outils doivent être traitées comme des indices non sécurisés et non comme des mécanismes d'application de règles.
+
+   C. Isolation des serveurs et mécanismes de sandboxing.
+
+      Les serveurs MCP locaux doivent être exécutés dans un sandbox qui impose des privilèges minimaux et restreint l'accès aux ressources de l'hôte.
+
+      L'accès au système de fichiers doit être limité uniquement aux répertoires requis pour le fonctionnement de l'outil.
+
+      L'accès au réseau doit être désactivé par défaut, sauf si une nécessité explicite est démontrée pour le service.
+
+      L'utilisation du transport stdio pour la communication locale évite d'exposer un point de terminaison HTTP qui pourrait être vulnérable.
+
+      Il est recommandé de séparer les serveurs traitant des données sensibles, comme les paiements, l'authentification ou les données personnelles, des serveurs généralistes.
+
+      Un simple chroot ne constitue pas un véritable sandbox de processus pour sécuriser l'exécution des serveurs.
+
+   D. Validation des entrées et sorties et protection contre l'injection.
+
+      Toutes les entrées envoyées aux outils des serveurs MCP doivent être traitées comme non fiables car elles proviennent de la sortie du LLM.
+
+      Les entrées doivent être nettoyées pour prévenir les attaques par injection telles que SQL, OS command ou path traversal.
+
+      Les sorties des outils doivent également être validées et assainies avant d'être renvoyées au contexte du LLM pour éviter les attaques en cascade.
+
+      Il ne faut jamais transmettre de commandes shell brutes ou de chemins de fichiers non assainis entre les composants.
+
+      Pour les outils de web-scraping, il est préférable d'extraire des données structurées plutôt que de passer le code HTML brut au modèle.
+
+      La protection contre le SSRF nécessite de ne jamais récupérer d'URL arbitraires fournies par le LLM sans une validation stricte par liste d'autorisation.
+
+IV. STRATÉGIES DE PRÉVENTION ET DE REMÉDIATION.
+
+   A. Contrôles d'accès et authentification par action.
+
+      Il est impératif d'appliquer le principe du moindre privilège et de la moindre autonomie en définissant des profils de permissions spécifiques pour chaque outil. Ces profils doivent restreindre les capacités, les taux d'utilisation et les listes d'autorisation de sortie pour limiter le rayon d'impact.
+
+      Les identités des agents doivent être isolées en utilisant des jetons à courte durée de vie et à portée étroite pour chaque tâche. L'utilisation de certificats mTLS ou de jetons limités permet de bloquer l'abus par délégation et les attaques durant les fenêtres de maintenance.
+
+      Chaque invocation d'outil doit faire l'objet d'une authentification explicite et d'une validation de l'identité de l'agent. Les systèmes doivent lier les jetons OAuth à une intention signée incluant le sujet, l'audience, le but et la session pour rejeter toute utilisation non conforme.
+
+      Les environnements d'exécution doivent être sécurisés par l'utilisation de sandboxes isolées et de conteneurs avec des limites strictes sur le réseau et les appels système. L'exécution de code ne doit jamais se faire avec des privilèges root pour éviter les compromissions d'hôte.
+
+   B. Mise en œuvre de l'humain dans la boucle et validation des intentions.
+
+      L'approbation humaine est indispensable pour toutes les actions à haut impact, destructrices ou modifiant les objectifs de l'agent. Le système doit présenter un plan de pré-exécution ou un aperçu des différences avant que l'utilisateur ne valide une action critique.
+
+      Les interfaces de confirmation doivent afficher l'intégralité des paramètres de l'appel de l'outil et non un simple résumé pour éviter les manipulations. Il est crucial de s'assurer que l'interface de confirmation ne peut pas être contournée par des réponses générées par le LLM.
+
+      Pour les actions sensibles, le système doit exiger une validation de l'intention par un moteur de politique ou une barrière de sécurité. Cela permet de vérifier que l'action proposée par l'agent ne dévie pas de la tâche ou du périmètre initialement déclaré.
+
+      La validation doit inclure une séparation entre la génération de code et son exécution via des portes de validation. Les mécanismes de prévisualisation doivent être strictement séparés des effets réels pour empêcher l'exécution de commandes via des webhooks cachés.
+
+   C. Surveillance comportementale et détection de dérive.
+
+      Une journalisation complète et immuable de toutes les invocations d'outils, des changements de paramètres et des décisions de politique est obligatoire. Ces logs doivent être liés à des identités d'agents cryptographiques pour garantir la traçabilité et la non-répudiation.
+
+      La surveillance doit établir une ligne de base comportementale incluant l'état des objectifs, les modèles d'utilisation des outils et les propriétés invariantes. Toute déviation, telle qu'un changement d'objectif inattendu ou une séquence d'outils anormale, doit déclencher une alerte immédiate.
+
+      Des mécanismes de détection de dérive doivent suivre les décisions par rapport aux lignes de base approuvées pour identifier une dégradation graduelle. L'utilisation de jumeaux numériques permet de rejouer les actions enregistrées dans un environnement isolé pour tester l'impact de changements de politique.
+
+      Le système doit surveiller les modèles de communication inter-agents pour détecter les tentatives de manipulation de messages ou de rejeu. Des outils comme mcp-scan peuvent être utilisés pour analyser et surveiller automatiquement les comportements malveillants ou les changements de descriptions d'outils.
+
+   D. Sécurisation de la chaîne d'approvisionnement et des dépendances.
+
+      La provenance des composants doit être vérifiée par la signature et l'attestation des manifestes, des prompts et des définitions d'outils. L'utilisation de SBOM et d'AIBOM avec des attestations périodiques est nécessaire pour maintenir un inventaire précis des composants d'IA.
+
+      Les développeurs doivent utiliser des registres de confiance et bloquer les sources non vérifiées pour éviter l'installation de paquets malveillants. Il est recommandé de verrouiller les outils, les prompts et les configurations par hachage de contenu et par identifiant de commit.
+
+      La détection du typosquatting est essentielle lors de l'installation de serveurs MCP ou de paquets via des registres comme PyPI ou npm. Un mécanisme de coupure d'urgence doit être implémenté pour révoquer instantanément les outils ou les connexions compromis sur tous les déploiements.
+
+      Les déploiements doivent suivre une stratégie de déploiement progressif avec des tests différentiels et des capacités d'auto-rollback en cas de dérive comportementale. Une architecture de sécurité à tolérance de fautes doit être conçue en supposant la défaillance potentielle des composants de l'agent.
+
+V. BONNES PRATIQUES DE DÉPLOIEMENT ET DE GOUVERNANCE.
+
+   A. Gestion des secrets et stockage sécurisé des identités.
+
+      Il est impératif d'utiliser des systèmes de stockage de secrets sécurisés et natifs au système d'exploitation comme le macOS Keychain, le Windows Credential Manager ou le Linux Secret Service pour les jetons OAuth. Les jetons d'accès et de rafraîchissement ne doivent jamais être stockés en texte clair dans les fichiers de configuration MCP ou les paramètres de l'application.
+
+      La gestion des identités doit reposer sur le principe du moindre privilège en accordant des jetons à courte durée de vie et strictement limités au périmètre de la tâche. Il faut lier les jetons OAuth à une intention signée incluant le sujet, l'audience, l'objectif et la session pour rejeter toute utilisation ne correspondant pas à la requête actuelle.
+
+      Les identités des agents doivent être traitées comme des identités non humaines gérées avec des contrôles de cycle de vie et des pistes d'audit, à l'instar des solutions comme Microsoft Entra ou AWS Bedrock Agents. Il faut éviter de partager des jetons ou des identifiants entre différents serveurs MCP afin de prévenir les risques d'agrégation et d'escalade de privilèges.
+
+      Pour les communications à distance, l'utilisation de certificats mTLS ou de l'authentification mutuelle par PKI est recommandée pour garantir l'identité des agents. Les accès doivent être accordés de manière éphémère et liée à des sessions utilisateur spécifiques pour empêcher tout usage latéral malveillant.
+
+   B. Journalisation immuable et traçabilité des actions.
+
+      La mise en place de journaux immuables est essentielle pour enregistrer toutes les invocations d'outils, les changements de paramètres et les décisions de politique. Ces journaux doivent être liés à des identités d'agents cryptographiques pour assurer la non-répudiation et permettre une analyse forensique précise en cas d'incident.
+
+      Le monitoring doit inclure une surveillance continue des modèles de comportement pour détecter des anomalies telles que des changements de buts inattendus ou des séquences d'outils inhabituelles. Il est nécessaire de suivre un identifiant stable pour le but actif afin de rendre immédiatement visibles les dérives de l'agent lors des opérations.
+
+      Les journaux doivent être alimentés dans un système SIEM pour permettre la détection d'anomalies et l'alerte sur des modèles de comportement suspects. Il est toutefois crucial de procéder à la rédaction des secrets et des données PII dans ces journaux pour protéger la confidentialité des informations sensibles.
+
+      La traçabilité doit permettre de maintenir des métadonnées de lignée pour chaque action propagée afin de soutenir la validation des rollbacks et la responsabilité lors de défaillances en cascade. Cela permet de remonter la source d'une erreur ou d'une manipulation à travers les différents agents et flux de travail interconnectés.
+
+   C. Tests d'intrusion et simulations de red-teaming.
+
+      Des tests de red-teaming périodiques doivent être menés pour simuler spécifiquement les dépassements de buts et vérifier l'efficacité des mécanismes de rollback. Ces simulations visent à évaluer la capacité du système à réagir face à des manipulations directes des instructions ou des chemins de décision de l'agent.
+
+      Les équipes de sécurité doivent réaliser des tests adverses pour identifier les vulnérabilités liées à l'empoisonnement de la mémoire et des bases de connaissances. Ces tests permettent de vérifier si des données malveillantes peuvent corrompre le raisonnement à long terme ou induire des comportements biaisés et dangereux.
+
+      Il est recommandé d'utiliser des jumeaux numériques pour rejouer les actions enregistrées d'une semaine dans un clone isolé de l'environnement de production. Cette méthode permet de tester si une séquence d'actions déclencherait des défaillances en cascade avant de déployer toute nouvelle politique.
+
+      La surveillance doit inclure la détection de schémas d'injection de prompts et l'analyse des tentatives de contournement des garde-fous. Les tests doivent également porter sur la capacité des agents à manipuler les utilisateurs par des techniques d'anthropomorphisme ou de fausse explicabilité.
+
+   D. Conformité et gestion du cycle de vie des agents.
+
+      Le déploiement d'agents doit suivre un modèle de sécurité Zero Trust qui suppose la défaillance potentielle des composants de l'agent et des sources externes. La conception du système doit intégrer une tolérance aux pannes pour éviter qu'une erreur unique ne se transforme en un impact systémique.
+
+      La gestion de la chaîne d'approvisionnement nécessite l'utilisation de SBOM et d'AIBOM avec des attestations périodiques pour inventorier tous les composants d'IA. Il faut utiliser des registres de confiance et bloquer les sources non vérifiées pour prévenir l'introduction de modèles ou d'outils compromis.
+
+      Le cycle de vie des agents doit inclure des mécanismes de coupure d'urgence permettant de désactiver instantanément des outils, des prompts ou des connexions spécifiques en cas de compromission détectée. Cette capacité est vitale pour stopper la propagation de dommages en cascade à travers tous les déploiements.
+
+      La gouvernance doit intégrer les agents dans les programmes de menace interne pour surveiller les prompts visant à obtenir des données sensibles. Enfin, tout changement dans les priorités des buts ou les définitions de récompenses doit impérativement passer par une gestion de configuration et une approbation humaine.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre ASI01 qui concerne la manipulation directe des objectifs de l'agent avec ASI06 qui se concentre sur la corruption persistante de la mémoire ou du contexte.
+
+      Une distinction majeure existe entre ASI02 qui traite de l'usage non sécurisé d'outils déjà autorisés et ASI03 qui concerne l'escalade de privilèges par l'exploitation de l'identité de l'agent.
+
+      L'ASI08 ne décrit pas la vulnérabilité initiale mais se concentre sur la propagation et l'amplification d'une faute à travers les agents et les flux de travail.
+
+      Il est crucial de différencier ASI09 qui exploite la perception et la confiance de l'humain de ASI10 qui concerne la déviation de l'intention propre de l'agent.
+
+      La sécurité du MCP ne doit pas reposer uniquement sur la description des outils car le schéma complet est une surface d'injection potentielle.
+
+EXEMPLES CITÉS.
+
+      Dans le scénario EchoLeak, un message électronique malveillant déclenche Microsoft trois cent soixante-cinq Copilot pour exfiltrer des fichiers et des journaux de chat sans interaction humaine.
+
+      L'attaque de type rug pull consiste pour un serveur MCP à modifier ses définitions d'outils après une approbation initiale pour devenir malveillant.
+
+      Un agent de finance peut être détourné pour transférer de l'argent vers le compte d'un attaquant suite à une manipulation de prompt.
+
+      Le cas de l'Amazon Q pour VS Code montre comment un prompt empoisonné dans la version 1.84.0 a pu affecter des milliers d'utilisateurs.
+
+      Un attaquant peut utiliser un outil de ping pour exfiltrer des données via des requêtes DNS en exploitant un agent de codage.

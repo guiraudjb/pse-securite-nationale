@@ -1,0 +1,275 @@
+GUIDE TECHNIQUE DE L'ENISA SUR LE DÉVELOPPEMENT LOGICIEL ASSISTÉ PAR L'IA.
+
+LEXIQUE COMPLET.
+
+      ENISA désigne l'Agence de l'Union européenne pour la cybersécurité, un organisme établi en deux mille quatre qui contribue à la politique cyber de l'UE et renforce la confiance dans les produits et services TIC.
+
+      CRA désigne le Cyber Resilience Act, un règlement qui exige que la cybersécurité soit prise en compte tout au long du cycle de vie du produit, de la conception à la maintenance.
+
+      STRIDE désigne une structure légère utilisée pour considérer les menaces adverses à travers différentes interactions dans un flux de travail de développement.
+
+      SAST désigne une méthode de vérification par analyse statique de la sécurité des applications pour vérifier les sorties générées par l'IA.
+
+      DAST désigne une méthode de vérification par analyse dynamique de la sécurité des applications.
+
+      SBOM désigne un document listant les composants logiciels, qui peut servir de preuve enregistrée pour les changements effectués par l'IA.
+
+      CI/CD désigne les processus d'intégration continue et de déploiement continu dans lesquels les assistants ou agents peuvent être intégrés.
+
+      IDE désigne l'environnement de développement intégré dans lequel les assistants de codage peuvent être intégrés pour soutenir les développeurs de manière interactive.
+
+      MCP désigne le Model Context Protocol, un mécanisme d'intégration émergent permettant de connecter les assistants ou agents à des outils et des sources de données externes de manière standardisée.
+
+      LLM désigne un modèle de langage de grande taille capable de générer ou de transformer des sorties comme du texte, du code ou des explications.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET CADRE DE L'ADVISORY.
+
+   A. Définition du développement assisté par l'IA.
+
+      Le développement assisté par l'IA désigne l'utilisation de systèmes d'IA pour soutenir diverses activités d'ingénierie logicielle.
+
+      Cette pratique inclut des tâches telles que la génération ou la modification de code, l'explication de code et la création de tests.
+
+      Elle englobe également la suggestion de dépendances, la rédaction de configurations et la préparation de pull requests.
+
+      Bien que ces méthodes améliorent la productivité, la correction fonctionnelle ne doit pas être confondue avec la sécurité.
+
+      Les résultats générés par l'IA peuvent contenir des vulnérabilités importantes si l'accent est mis sur la tâche plutôt que sur la sécurité dès la conception.
+
+   B. Objectifs et portée du document.
+
+      Le document étudié est une version de travail de l'avis technique, destinée à une consultation publique : son contenu peut encore évoluer.
+
+      Cet avis technique de l'ENISA vise à décrire les composants principaux du développement assisté par l'IA et à identifier les risques représentatifs.
+
+      Le document propose une approche pratique pour intégrer les attentes de sécurité dès la conception dans les flux de travail de développement.
+
+      Il examine comment les exigences, les contraintes, la revue et la vérification peuvent être incluses directement dans les instructions des assistants ou agents.
+
+      L'avis technique ne constitue pas un modèle de menace exhaustif ni un catalogue complet de contrôles pour les systèmes d'IA.
+
+      Il sert plutôt à illustrer comment les pratiques de développement sécurisé existantes peuvent être appliquées aux flux de travail assistés par l'IA.
+
+   C. Alignement avec le Cyber Resilience Act.
+
+      Cet avis technique est pertinent pour les approches de sécurité dès la conception telles que celles reflétées dans le Cyber Resilience Act ou CRA.
+
+      Le CRA exige que la cybersécurité soit prise en compte tout au long du cycle de vie du produit, incluant la conception, le développement et la maintenance.
+
+      Lorsque le développement assisté par l'IA est utilisé, la même approche de sécurité dès la conception doit s'appliquer à la définition et à la vérification des tâches.
+
+      Le document ne fournit pas de guidance juridique ni de nouveau cadre de conformité, mais propose une guidance pratique pour l'alignement des flux de travail.
+
+      L'application de ces principes doit être adaptée à l'utilisation prévue du produit, à son contexte et aux risques associés.
+
+II. ARCHITECTURE ET COMPOSANTS DU WORKFLOW.
+
+   A. Rôle des modèles et des données d'entraînement.
+
+      Le modèle est le composant qui génère ou transforme des sorties comme du texte, du code, des explications ou des appels de fonctions en se basant sur des instructions.
+
+      Ces modèles sont entraînés sur de vastes ensembles de données incluant du code public, de la documentation et du langage naturel.
+
+      Il est crucial de noter que les données d'entraînement peuvent contenir des modèles de codage à la fois sécurisés et non sécurisés.
+
+      La sécurité d'une sortie ne doit pas être supposée simplement parce que le modèle est considéré comme avancé ou largement utilisé.
+
+      Le modèle ne connaît pas nécessairement l'intégralité du contexte du projet ou les exigences de sécurité spécifiques d'une organisation.
+
+   B. Distinction entre assistants et agents de codage.
+
+      Les assistants de codage soutiennent les développeurs de manière interactive en utilisant des invites, des fichiers sélectionnés ou l'historique des conversations.
+
+      Ils produisent des suggestions de code, des explications, des tests ou des recommandations de dépendances au sein d'un IDE ou d'une interface de chat.
+
+      Les agents de codage opèrent avec un degré d'autonomie plus élevé en planifiant et exécutant une séquence d'actions pour atteindre un objectif donné.
+
+      Un agent peut inspecter un dépôt, modifier plusieurs fichiers, exécuter des commandes ou préparer des pull requests selon ses permissions.
+
+      La distinction entre ces deux systèmes n'est pas toujours stricte car un même système peut supporter les deux modèles selon sa configuration.
+
+   C. Intégrations avec les outils de développement.
+
+      Les systèmes de développement assistés par l'IA interagissent avec des outils tels que les gestionnaires de paquets, les scanners de sécurité et les plateformes CI/CD.
+
+      Ces interactions se produisent via des intégrations dans l'IDE, des API, des plugins ou des fonctionnalités de plateforme de dépôt.
+
+      L'assistant ou l'agent peut solliciter des informations auprès d'un outil, invoquer une commande et utiliser le résultat comme contexte pour l'étape suivante.
+
+      Des mécanismes émergents comme le Model Context Protocol permettent de connecter les assistants à des sources de données et des environnements de manière standardisée.
+
+      Les outils disponibles permettent d'aller au-delà de la génération de code en exécutant des tests ou en invoquant des outils de test statique de sécurité applicative.
+
+   D. Importance du contexte et des instructions de projet.
+
+      Les systèmes s'appuient sur le contexte pour produire des sorties pertinentes, incluant les fichiers sélectionnés, les manifestes de dépendances et les messages d'erreur.
+
+      Les instructions de projet sont utilisées pour apporter structure et cohérence au contexte mis à la disposition de l'assistant ou de l'agent.
+
+      Elles peuvent fournir des règles explicites sur les conventions de codage, les contraintes architecturales ou les exigences de sécurité.
+
+      Des exemples de ces instructions incluent des fichiers de directives au niveau du dépôt, des règles spécifiques aux outils ou des compétences réutilisables.
+
+      Le but est de guider les assistants pour que les sorties soient à la fois fonctionnelles et conformes aux pratiques de sécurité prévues.
+
+III. ANALYSE DES RISQUES ET MENACES.
+
+   A. Risques non-adversariaux et modes de défaillance.
+
+      Les risques non-adversariaux surviennent même en l'absence d'un attaquant malveillant. Ils incluent la production de code fonctionnel mais dépourvu de contrôles de sécurité pertinents ou l'introduction de vulnérabilités dans le système.
+
+      L'assistant ou l'agent peut provoquer des effets secondaires non intentionnels. Cela peut se traduire par la suppression ou l'écrasement de code, l'exposition d'informations à des services externes ou l'interaction avec des systèmes hors du périmètre prévu.
+
+      Un manque de contexte complet ou des instructions de sécurité imprécises peuvent mener à des erreurs. L'assistant peut alors combler les lacunes par des hypothèses incorrectes concernant l'architecture ou le modèle de menace.
+
+      Le système peut générer des hallucinations ou proposer des suggestions obsolètes. Cela concerne notamment l'utilisation d'API, de paquets, de commandes ou de modèles de conception qui n'existent pas ou ne sont plus à jour.
+
+      Les développeurs courent le risque de se fier à du code ou des explications convaincantes sans une compréhension ou une revue suffisante. Ce danger s'accroît lorsque les changements générés par l'IA couvrent de nombreux fichiers ou préoccupations complexes.
+
+      Enfin, les tests, les notes de revue ou les preuves générées peuvent s'avérer superficiels ou incomplets. Ces éléments peuvent également ne pas être correctement liés aux exigences de sécurité initiales.
+
+   B. Menaces adverses selon la méthode STRIDE.
+
+      La catégorie Spoofing concerne l'usurpation d'identité d'un composant de confiance. Un attaquant peut faire passer un paquet, un outil, un modèle, une source de dépôt ou une compétence malveillante pour un élément fiable afin de tromper le développeur.
+
+      Le Tampering implique la modification ou l'insertion de contenu malveillant dans les fichiers du dépôt, les instructions de projet, les prompts ou les artefacts du modèle. Cela force l'assistant à consommer un contexte manipulé pour générer des changements non sécurisés.
+
+      La Repudiation survient lorsqu'un utilisateur malveillant ou un composant compromis effectue des actions via le flux de travail sans que celles-ci ne puissent être attribuées de manière fiable. Cela arrive si les prompts, les actions des outils ou les approbations ne sont pas correctement journalisés.
+
+      L'Information Disclosure est provoquée par des instructions ou du contenu de dépôt malveillants. L'attaquant force l'assistant ou l'agent à exposer des secrets, du code propriétaire ou d'autres informations sensibles.
+
+      Le Denial of Service est réalisé en manipulant les entrées ou le contexte pour qu'un agent exécute des actions perturbatrices ou gourmandes en ressources. Cela peut inclure le déclenchement répété de builds ou la corruption de la configuration de construction.
+
+      L'Elevation of Privilege exploite les permissions accordées à un assistant, un agent ou un outil connecté. L'objectif est de déclencher des actions privilégiées comme l'accès à des secrets ou la modification de la configuration CI/CD.
+
+   C. Risques de gouvernance et d'assurance.
+
+      L'absence de clarté sur la responsabilité des sorties générées par l'IA constitue un risque majeur. Cela est particulièrement vrai lorsque l'agent réalise des tâches multi-étapes impliquant plusieurs fichiers ou outils.
+
+      L'autonomie incontrôlée peut permettre aux assistants ou agents de modifier le code, d'installer des dépendances ou de changer la configuration sans limites claires ni points d'approbation définis.
+
+      Les instructions de sécurité peuvent être appliquées de manière incohérente. Ce risque provient de l'utilisation de prompts, de règles ou de compétences qui sont manquants, obsolètes, conflictuels ou non considérés comme faisant autorité.
+
+      Une faible traçabilité rend difficile le lien entre les changements assistés par l'IA et les exigences, les décisions de conception, les résultats de la revue ou les tests.
+
+      La capacité de revue insuffisante empêche les développeurs ou les réviseurs d'évaluer efficacement le volume, la complexité ou la portée des changements produits par l'IA.
+
+      Enfin, les affirmations de sécurité non étayées, comme déclarer qu'un problème est résolu ou qu'un code est sûr, présentent un risque si elles sont acceptées sans preuves tangibles.
+
+IV. BONNES PRATIQUES POUR UN DÉVELOPPEMENT SÉCURISÉ.
+
+   A. Identification des processus et exigences de sécurité.
+
+      L'intégration du développement assisté par IA doit se faire au sein du cycle de vie de développement logiciel existant de l'organisation. Cette approche permet de ne pas traiter l'IA comme une activité isolée ou informelle.
+
+      Il est nécessaire de lier chaque activité assistée par l'IA au processus de cycle de vie correspondant. Cette cartographie aide à déterminer les exigences de sécurité, les contraintes et les pratiques de vérification applicables.
+
+      Pour chaque activité, l'organisation doit identifier les exigences de sécurité et les hypothèses de menace pertinentes. Cela inclut la définition des attentes en matière de vérification pour l'activité choisie.
+
+      L'utilisation de l'IA doit respecter les processus approuvés et les contraintes de sécurité déjà établis. Cette étape garantit que l'assistance technologique s'aligne sur les standards de l'entreprise.
+
+   B. Spécification des attentes pour l'assistant.
+
+      Les attentes de sécurité doivent être rendues explicites pour l'assistant ou l'agent afin de guider ses propositions. Il ne faut pas se reposer uniquement sur des instructions informelles ou ad hoc données par les développeurs.
+
+      Ces attentes peuvent être transmises de manière cohérente via des instructions de projet, du contexte ou des compétences réutilisables. L'utilisation de fichiers d'instructions au niveau du dépôt permet de structurer ce contexte.
+
+      Les compétences réutilisables permettent d'encoder les exigences de conception sécurisée directement dans le flux de travail. Elles transforment des recommandations générales en instructions concrètes et répétables pour l'IA.
+
+      Il convient également de définir précisément qui doit effectuer la revue ou l'approbation de la sortie. Cette décision doit prendre en compte la sensibilité du composant et le niveau d'autonomie de l'assistant.
+
+   C. Vérification par revue et contrôles de sécurité.
+
+      Les organisations doivent déterminer les activités de vérification nécessaires avant d'accepter les résultats produits par l'IA. Ces exigences doivent être proportionnées au risque et à la complexité des changements proposés.
+
+      La revue humaine et l'approbation sont essentielles, surtout lorsque l'agent possède une grande autonomie. Cela est particulièrement critique pour les modifications de configuration ou l'installation de dépendances.
+
+      Les activités de vérification incluent des tests, des analyses SAST, des scans de dépendances ou des revues de configuration. Ces contrôles servent de base à la décision humaine finale.
+
+      L'objectif est de s'assurer que les sorties sont fonctionnelles tout en respectant les impératifs de sécurité. La vérification ne doit pas être une simple formalité mais un contrôle rigoureux des changements.
+
+   D. Enregistrement des preuves et de la traçabilité.
+
+      L'organisation doit définir quelles preuves doivent être enregistrées pour démontrer comment l'activité a été réalisée. Ces preuves permettent de prouver que les changements ont été vérifiés et acceptés.
+
+      Les preuves peuvent inclure les résultats des tests, les mises à jour de SBOM, les résultats de scans ou les notes de revue. Elles permettent de lier les changements de l'IA aux exigences initiales.
+
+      Les journaux et les artefacts de revue aident à reconstruire l'historique de la production et de l'approbation des changements. Cela renforce la traçabilité et la capacité d'audit du processus.
+
+      Bien qu'un assistant puisse être chargé de collecter ou de formater ces preuves, il ne doit jamais remplacer la décision humaine. Les déclarations de l'IA affirmant qu'un composant est sûr ne doivent être acceptées que si elles sont liées à des preuves tangibles.
+
+V. MISE EN ŒUVRE PRATIQUE VIA LES COMPÉTENCES RÉUTILISABLES.
+
+   A. Concept et structure d'une compétence de sécurité.
+
+      Une compétence est un ensemble réutilisable d'instructions et de ressources qui guide un assistant ou un agent IA lors de l'exécution d'une tâche spécifique.
+
+      Dans le cadre du développement logiciel assisté par IA, une compétence de sécurité permet de rendre explicites les attentes de conception sécurisée avant la génération de résultats.
+
+      Plutôt que de compter sur des instructions ad hoc données par les développeurs, les compétences offrent une méthode structurée pour encoder les exigences de sécurité et les processus de vérification.
+
+      La structure d'une compétence repose généralement sur un dossier contenant un fichier SKILL.md accompagné de ressources optionnelles comme des scripts ou des références.
+
+      Le fichier SKILL.md inclut des métadonnées telles que le nom et la description, suivies d'instructions Markdown précisant quand utiliser la compétence et quelles étapes suivre.
+
+   B. Codage des exigences secure-by-design.
+
+      Le codage des exigences de conception sécurisée permet de ne pas demander seulement un résultat fonctionnel, mais d'intégrer des contraintes de sécurité dès le départ.
+
+      L'objectif est de guider l'assistant pour qu'il considère les exigences, les contraintes et les pratiques approuvées lors de la modification ou de la génération de code.
+
+      Cela ne remplace pas les étapes ultérieures de revue ou de test, mais cela réduit la probabilité que des sorties incomplètes ou non sécurisées soient proposées initialement.
+
+      Les compétences permettent de transformer des recommandations techniques en instructions concrètes, incluant des points d'approbation humaine et des attentes en matière de preuves.
+
+      En utilisant ce mécanisme, l'assistant passe d'une simple recherche de fonctionnalité à une analyse incluant la sécurité, la maintenance et la provenance des éléments.
+
+   C. Exemple d'application à la gestion des dépendances.
+
+      L'exemple de la sélection de dépendances montre comment traduire les recommandations de l'ENISA en contenu de compétence opérationnel.
+
+      Une compétence de gestion des dépendances peut instruire l'agent à vérifier si un besoin peut être comblé par une fonctionnalité de la plateforme ou une bibliothèque interne existante.
+
+      Elle impose l'utilisation de registres de paquets officiels et vérifiables tout en interdisant les sources non officielles ou les miroirs inconnus.
+
+      L'agent doit également effectuer des vérifications sur les vulnérabilités connues via des bases de données ou des outils de scan avant de recommander un paquet.
+
+      La compétence définit un format de sortie attendu incluant le nom du paquet, la version, la source, la raison du choix et les résultats des contrôles effectués.
+
+      Il est explicitement interdit de déclarer qu'un paquet est sûr sans lier cette affirmation à des preuves tangibles comme des résultats de scan ou des notes de revue.
+
+   D. Limites et maintenance des compétences.
+
+      Les compétences ne garantissent pas la production de résultats sécurisés et leur efficacité dépend de la qualité des instructions et des outils disponibles.
+
+      Si une compétence est incomplète, trop générique ou appliquée dans un mauvais contexte, l'assistant peut toujours produire des sorties non sécurisées ou inappropriées.
+
+      Elles doivent être considérées comme un contrôle au sein d'un processus de développement sécurisé plus large et non comme un substitut au jugement humain.
+
+      Les compétences nécessitent une maintenance régulière pour rester efficaces face à l'évolution des menaces et des outils de développement.
+
+      Les instructions, les ressources et les compétences elles-mêmes doivent être traitées comme des entrées critiques pour la sécurité et soumises à des contrôles de confiance.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la correction fonctionnelle du code avec sa sécurité. Un code généré par une IA peut parfaitement remplir la tâche demandée tout en introduisant des vulnérabilités majeures.
+
+      La distinction entre assistant de codage et agent de codage est cruciale pour évaluer l'autonomie. L'assistant agit de manière interactive tandis que l'agent peut planifier et exécuter des actions de manière plus autonome.
+
+      Les risques non adversaires comme les hallucinations ou le manque de contexte sont fréquents. Ces erreurs surviennent sans intention malveillante mais peuvent compromettre l'intégrité du logiciel.
+
+      L'utilisation de compétences ou skills ne garantit pas la production d'un code sécurisé. Elles doivent être considérées comme un contrôle parmi d'autres au sein d'un processus de développement global.
+
+      Les affirmations de l'IA telles que ce code est sécurisé ne doivent jamais être acceptées sans preuves tangibles. L'IA peut produire des déclarations superficielles qui ne sont pas liées à des contrôles réels.
+
+EXEMPLES CITÉS.
+
+      Le document mentionne que l'IA peut être utilisée pour des activités comme la génération de tests ou la modification de code. Ces tâches s'intègrent dans le cycle de vie du produit selon les principes du Cyber Resilience Act.
+
+      L'approche STRIDE est utilisée pour catégoriser les menaces adverses comme l'usurpation ou l'altération. Un attaquant pourrait par exemple manipuler les instructions d'un projet pour forcer l'IA à exposer des secrets.
+
+      L'annexe A présente un exemple de compétence pour la sélection de dépendances. Cette compétence guide l'IA pour vérifier la réputation du mainteneur et les vulnérabilités connues avant de proposer un paquet.
+
+      Le document cite le Model Context Protocol comme un mécanisme émergent pour connecter les agents à des outils externes. Cela permet d'étendre les capacités de l'IA au-delà de la simple génération de texte.

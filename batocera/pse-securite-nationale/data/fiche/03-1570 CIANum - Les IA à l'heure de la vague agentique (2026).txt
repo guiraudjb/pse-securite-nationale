@@ -1,0 +1,237 @@
+COMPRENDRE L'INTELLIGENCE ARTIFICIELLE AGENTIQUE : DÉFINITIONS, FONCTIONNEMENT, ENJEUX ET IMPACTS.
+
+LEXIQUE COMPLET.
+
+      L'IA agentique désigne l'utilisation de systèmes informatiques capables de prendre des décisions ou de réaliser des actions en s'appuyant sur des modèles d'intelligence artificielle.
+
+      Le sigle RPA désigne la Robotic Process Automation, qui correspond à des agents d'automatisation simple exécutant des règles prédéfinies et des flux de travail fixes.
+
+      Le sigle KYC désigne le processus Know Your Customer, utilisé dans les flux de travail agentiques pour l'identification du client bancaire.
+
+      Le sigle NIST désigne le National Institute of standards and technology, un organisme américain ayant documenté les nouveaux risques de sécurité liés aux suites agentiques.
+
+      Le sigle RIA désigne le règlement européen sur l'intelligence artificielle, un texte adopté et entré en vigueur en deux mille vingt-quatre, appliqué par étapes depuis deux mille vingt-cinq, pour réguler les usages de l'IA.
+
+      Le sigle DSA désigne le règlement sur les services numériques, qui peut s'appliquer si une IA agentique est utilisée au sein d'une plateforme pour la modération de contenus.
+
+      Le sigle DMA désigne le règlement sur les marchés numériques, qui peut imposer des obligations d'interopérabilité si l'IA est développée par un contrôleur d'accès.
+
+      Le sigle ADEME désigne l'Agence de la transition écologique, dont les analyses prospectives de deux mille vingt-six prévoient une hausse de la consommation des centres de données par l'IA.
+
+      Le CIANum est l'organisme auteur de cette note qui inaugure une série de travaux sur les enjeux autour de l'IA agentique.
+
+      L'inference-as-a-service désigne un nouveau segment de marché où les fournisseurs cloud proposent des capacités de calcul scalables pour traiter les requêtes des modèles d'IA.
+
+COURS DÉTAILLÉ.
+
+I. DÉFINITION ET CONCEPT DE L'IA AGENTIQUE.
+
+   A. Définition d'un agent IA et capacité d'action.
+
+      Un agent IA est un programme informatique capable de prendre des décisions ou de réaliser des actions, y compris de les coordonner entre elles, en s'appuyant sur des modèles d'intelligence artificielle.
+
+      Lorsqu'il est intégré à une suite logicielle, on parle de logiciel agentique et l'agent est alors doté d'une capacité d'action propre.
+
+      Ce système peut décomposer un processus, analyser son environnement, proposer une solution et la comparer avec d'autres options.
+
+      Il possède la faculté de prendre des décisions ou d'enchaîner des flux d'opérations, que ce soit avec ou sans validation humaine.
+
+      L'exemple de la réservation d'un voyage illustre ce concept, car l'IA peut consulter un agenda, étudier les transports, comparer les prix et payer en ligne.
+
+   B. Évolution historique de Shakey à l'IA générative.
+
+      L'idée d'accoler le terme agentique aux systèmes informatiques n'est pas nouvelle puisque le robot Shakey a été développé dans les années mille neuf cent soixante par le Stanford Research Institute.
+
+      Soutenu par la DARPA, Shakey fut considéré comme le premier robot mobile autonome doté d'une intelligence artificielle rudimentaire.
+
+      Ce robot préfigurait les agents modernes en combinant la vision par ordinateur, la planification automatique via le système STRIPS, le traitement du langage naturel et la navigation autonome.
+
+      Le qualificatif agentique est ensuite resté en sommeil jusqu'au milieu de l'année deux mille vingt-quatre.
+
+      Andrew Ng a remis ce terme au goût du jour après l'explosion des modèles d'IA génératives survenue à la fin de l'année deux mille vingt-deux.
+
+   C. Distinction entre agents IA et IA agentique.
+
+      Bien que le terme Agents IA se soit imposé dans le débat public, il est préférable de privilégier celui d'IA agentique.
+
+      Cette distinction permet d'éviter de réduire la discussion à une opposition binaire entre l'automatisation et le contrôle humain.
+
+      L'intervention de systèmes agentiques n'exclut pas les interventions humaines, car l'IA agentique bénéficie souvent de validations intermédiaires par des experts.
+
+      Le degré d'autonomie de ces systèmes est variable, puisqu'il s'étend de la simple assistance à l'automatisation de bout en bout.
+
+II. LES CINQ DEGRÉS D'AUTONOMIE DES SYSTÈMES AGENTIQUES.
+
+   A. Automatisation simple et intelligente.
+
+      Le premier degré concerne les agents d'automatisation simple qui se basent sur la reproduction de règles prédéfinies et des flux de travail fixes.
+
+      On peut citer comme exemples les technologies RPA qui servent à la saisie de données de factures ou encore un régulateur de vitesse.
+
+      Le deuxième degré correspond à l'automatisation intelligente capable d'extraire des données ou d'analyser des documents.
+
+      Des technologies comme la reconnaissance optique de caractères pour les reçus ou le freinage d'urgence des véhicules illustrent ce niveau.
+
+   B. Flux de travail agentiques et semi-autonomes.
+
+      Le troisième degré regroupe les flux de travail agentiques où des agents d'IA génératives enchaînent les étapes en alternant automatisation et validation humaine.
+
+      Un exemple concret est le processus de KYC où une IA collecte l'identité d'un client bancaire avant qu'un humain ne valide la décision de crédit.
+
+      Le quatrième degré est constitué des flux d'agents semi-autonomes qui sont capables de devenir proactifs et sensibles au contexte.
+
+      Ces systèmes peuvent préparer et prendre des décisions qui restent soumises à une validation humaine comme un agent d'organisation hospitalière.
+
+   C. Flux d'agents entièrement autonomes.
+
+      Le cinquième degré représente les flux d'agents entièrement autonomes qui sont auto-dirigés et apprennent en continu.
+
+      Ces agents s'exécutent de bout en bout sans aucune orientation ni validation humaine de la part de l'utilisateur.
+
+      Ce niveau nécessite techniquement l'apprentissage perpétuel et la capacité de décider de ses propres objectifs.
+
+      Le document mentionne l'exemple d'une entreprise agentique qui pourrait construire des prototypes et recruter des travailleurs de manière autonome.
+
+      Ce degré de fonctionnement n'est pas atteint aujourd'hui et fait encore l'objet de travaux de recherche.
+
+III. ARCHITECTURE ET FONCTIONNEMENT TECHNIQUE.
+
+   A. Les quatre couches du système (applicative, orchestration, logique, évaluation).
+
+      La couche applicative constitue l'interface d'interaction avec l'utilisateur, comme un chatbot utilisant des capacités conversationnelles. Elle peut solliciter des bases de données ou des sources externes pour intégrer le contexte, par exemple un assistant de boîte mail.
+
+      La couche d'orchestration assure le séquençage des actions pour accomplir une tâche en sollicitant divers micro-services logiciels. Elle représente le cœur des suites agentiques et l'enjeu économique central du déploiement des plateformes.
+
+      La couche logique de raisonnement agit comme un guide intelligent possédant des scénarios types pour atteindre un objectif. Elle calcule le coût de chaque alternative afin de choisir la meilleure option selon les objectifs fixés.
+
+      La couche d'évaluation vérifie la qualité du résultat et permet de le corriger via des mécanismes automatisés, supervisés ou améliorés. L'IA peut ainsi apprendre des retours de l'utilisateur par l'apprentissage par renforcement pour optimiser ses actions futures.
+
+   B. Les cinq accélérations technologiques majeures.
+
+      L'émergence de modèles d'IA générative de raisonnement depuis septembre deux mille vingt-quatre permet d'élaborer des raisonnements itératifs et complexes. Ces modèles peuvent décomposer un processus de décision et générer des données synthétiques.
+
+      La science de l'ingénierie des modèles ou post-entraînement s'est développée entre deux mille vingt-trois et deux mille vingt-six. Elle privilégie l'affinement comme le fine-tuning ou l'optimisation par les retours d'annotateurs humains plutôt que la simple croissance de la taille des modèles.
+
+      L'allongement des fenêtres de contexte et de la mémoire permet aux systèmes de mieux relier les idées et de s'adapter à des échéances complexes. C'est dans ce domaine que les architectures agentiques progressent le plus actuellement.
+
+      L'innovation logicielle considérable en deux mille vingt-cinq inclut de nouvelles méthodes de dialogue comme le prompting et des fonctionnalités d'appels de fonction. Elle propose aussi des boîtes à outils pour connecter plusieurs IA et favoriser l'interopérabilité.
+
+      La mise à disposition de capacités de calcul scalables par les fournisseurs cloud soutient la croissance des usages. Cette évolution permet aux organisations d'accéder à une puissance de calcul adaptée sans investissement matériel propre.
+
+   C. Le rôle de l'infrastructure cloud et de l'inférence.
+
+      L'inférence correspond à la phase où un modèle d'IA traite une requête pour produire un résultat comme une décision ou une analyse. Les nouveaux services cloud permettent un accès virtualisé à cette puissance de calcul.
+
+      Un nouveau segment de marché appelé inference-as-a-service, ou GPU-as-a-service, a émergé pour répondre aux besoins croissants. Ce modèle permet de gérer la puissance de calcul nécessaire sans posséder de matériel dédié.
+
+      On observe une baisse drastique des coûts d'inférence mesurés par jeton ou token. Selon les données du think tank EPOCH AI, ce coût moyen a été divisé par quatre-vingt-dix en dix-huit mois.
+
+      Cette réduction rapide des coûts constitue le carburant principal de la croissance des logiciels agentiques. Les investissements dans les centres de données sont massifs mais se déprécient rapidement en trois à cinq ans.
+
+IV. LIMITES TECHNIQUES ET RISQUES DE SÉCURITÉ.
+
+   A. Effets de cascade et complexité systémique.
+
+      Les logiciels agentiques mobilisent plusieurs opérations consécutives qui peuvent engendrer des effets de cascade. Dans ce cadre, les erreurs de raisonnement ont tendance à se cumuler, à se multiplier et à s'aggraver mutuellement.
+
+      La complexité systémique constitue un autre défi majeur pour ces technologies. À mesure que le nombre et la diversité des agents en interaction augmentent, la probabilité de voir apparaître des comportements imprévus s'accroît.
+
+   B. Désalignement sémantique et dérive de l'orchestration.
+
+      La dérive de l'orchestration désigne un phénomène où les agents sont connectés sans cadre commun ni logique de coordination claire. Cela peut rendre les processus de travail totalement imprévisibles.
+
+      Le désalignement sémantique survient lorsque deux agents interprètent différemment une même consigne. Cette divergence peut conduire à des décisions contradictoires ou à la répétition inutile des mêmes actions.
+
+      Il est donc essentiel de tester régulièrement ces logiciels pour vérifier leur performance. Ces désalignements sont d'ailleurs considérés comme très fréquents dans le fonctionnement des systèmes agentiques.
+
+   C. Vulnérabilités et sécurité des données.
+
+      Les suites agentiques peuvent exposer des données sensibles ou être exploitées par des acteurs malintentionnés. L'organisme américain NIST a d'ailleurs documenté ces nouveaux risques de sécurité.
+
+      La vulnérabilité des IA agentiques est accentuée par leur capacité à interagir avec d'autres logiciels ou infrastructures. Elles peuvent ainsi devenir des cibles privilégiées pour des cyberattaques ou des manipulations malveillantes.
+
+      L'utilisation de ces systèmes peut également mener à des usages détournés. La sécurité des données reste un enjeu critique pour l'intégrité des processus automatisés.
+
+V. ENJEUX ÉTHIQUES, JURIDIQUES ET ENVIRONNEMENTAUX.
+
+   A. Responsabilité, biais et protection des données.
+
+      La protection des données personnelles est un enjeu majeur car les agents accèdent et analysent des volumes considérables d'informations. Meredith Whittaker affirme qu'aucune solution technique ne permet actuellement de concilier l'autonomie des agents et la protection effective des données.
+
+      La question de la responsabilité en cas d'erreur ou de décision dommageable reste complexe. Il faut déterminer si la responsabilité incombe au développeur du modèle, à l'éditeur du logiciel, à l'utilisateur qui le déploie ou à l'agent lui-même.
+
+      Les risques de biais algorithmiques et de discrimination automatique sont fréquents puisque les agents apprennent à partir de données réelles contenant des biais. Programmer une IA nécessite un arbitrage constant entre la réduction de ces biais et la reproduction de la réalité vécue.
+
+   B. Cadre réglementaire européen (AI Act, DSA, DMA).
+
+      Le règlement européen sur l'intelligence artificielle régule les usages selon les risques, allant des systèmes à risque minimal aux systèmes à risque inacceptable qui sont interdits dans l'UE. Les systèmes à haut risque, comme dans la santé ou la justice, sont soumis à des obligations renforcées de documentation et de supervision humaine.
+
+      En cas de non-conformité au règlement sur l'intelligence artificielle, les sanctions peuvent atteindre trente-cinq millions d'euros ou sept pour cent du chiffre d'affaires annuel mondial pour les pratiques interdites ; la note du CIANum indique par erreur trente millions. Les modèles d'IA à usage général présentant des risques systémiques sont également soumis à des obligations d'évaluation renforcées.
+
+      Les IA agentiques peuvent aussi être soumises au règlement sur les services numériques (DSA) pour la modération des contenus ou au règlement sur les marchés numériques (DMA) concernant l'interopérabilité. Ces textes s'appliquent selon que l'IA est utilisée sur une plateforme ou développée par un contrôleur d'accès.
+
+   C. Impact sur l'empreinte environnementale.
+
+      L'émergence des agents IA risque de provoquer une rupture d'échelle concernant l'empreinte environnementale de la technologie. La charge de calcul permanente sur les serveurs pourrait multiplier la consommation de façon exponentielle.
+
+      Selon les analyses prospectives de l'ADEME de deux mille vingt-six, la généralisation de ces agents autonomes pourrait transformer la consommation énergétique. L'IA pourrait passer de vingt pour cent à près de quarante-neuf pour cent de la consommation totale des centres de données d'ici la fin de l'année.
+
+VI. IMPACTS SUR LE MONDE DU TRAVAIL.
+
+   A. Redéfinition des métiers et concept d'augmentation.
+
+      L'IA agentique permet d'automatiser des tâches qui ne l'étaient pas jusqu'à présent, ce qui entraîne un potentiel bouleversement de l'organisation du travail.
+
+      On observe l'émergence de concepts tels que le médecin augmenté, le soignant augmenté ou encore l'ingénieur augmenté.
+
+      Ce discours sur l'augmentation ne permet toutefois pas de penser de façon exhaustive la redéfinition complète des professions à laquelle l'IA agentique peut conduire.
+
+      L'irruption de ces modèles devrait inviter à repenser l'exercice des tâches répétitives et à redessiner les contours mêmes d'un métier.
+
+      L'objectif pourrait être d'extraire les travailleurs des travaux les plus aliénants, pénibles ou peu émancipateurs, comme le souhaitait Oscar Wilde en mille huit cent quatre-vingt-onze.
+
+   B. Risques de remplacement et de destruction d'emplois.
+
+      L'adoption de l'IA agentique peut servir de prétexte aux entreprises pour justifier des licenciements économiques sous couvert de réductions massives d'emplois.
+
+      L'économiste Erik Brynjolfsson a montré l'écart existant entre le potentiel des IA agentiques et la réalité des activités pour lesquelles les salariés se projettent.
+
+      Daron Acemoglu souligne la lenteur de la pénétration de l'IA lorsque la part des tâches automatisées est inférieure à vingt pour cent d'un métier.
+
+      Ces modèles peuvent favoriser un marché du travail plus inclusif pour le handicap ou, au contraire, plus excluant pour l'entrée des jeunes dans le droit ou le conseil.
+
+      L'IA agentique peut entraîner des conséquences majeures en termes de création et de destruction d'emplois ainsi que sur la qualité du travail.
+
+   C. Rôle du dialogue social et de la formation.
+
+      Les décisions actuelles concernant l'accompagnement du changement et la formation seront les déterminants de l'impact de l'IA agentique sur l'emploi demain.
+
+      Il est essentiel que le dialogue social et la négociation collective jouent leur rôle pour anticiper, prévenir et évaluer les transformations en cours.
+
+      L'intégration de l'IA pourrait transformer la reconnaissance des compétences techniques et des soft skills ainsi que les modalités de coopération.
+
+      Les entreprises doivent décider si l'IA servira à l'amélioration des conditions de travail ou si elle entraînera une intensification du travail.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'automatisation classique avec l'IA agentique, car cette dernière permet de décomposer des processus et de prendre des décisions avec un degré d'autonomie variable.
+
+      Le terme IA agentique est préférable à celui d'agents IA pour éviter de créer une opposition binaire entre l'automatisation et le contrôle humain.
+
+      L'IA agentique ne représente pas une rupture technologique unique mais résulte de la combinaison de cinq accélérations comme le perfectionnement des modèles de raisonnement ou l'innovation logicielle.
+
+      Il existe une nuance importante entre le travail prescrit par une fiche de poste et le travail réel qui inclut des interactions humaines indispensables.
+
+      L'adoption de l'IA agentique peut être freinée si la part des tâches automatisées reste inférieure à vingt pour cent d'un métier.
+
+EXEMPLES CITÉS.
+
+      Le robot Shakey développé par le Stanford Research Institute dans les années mille neuf cent soixante préfigurait les agents modernes par sa capacité de perception et de raisonnement.
+
+      Un agent peut gérer la réservation d'un voyage en consultant un agenda, en comparant les prix et en payant en ligne.
+
+      Le coût moyen de l'inférence par jeton a été divisé par quatre-vingt-dix en dix-huit mois selon les données d'EPOCH AI.
+
+      Le règlement européen sur l'IA prévoit des sanctions pouvant atteindre trente-cinq millions d'euros ou sept pour cent du chiffre d'affaires annuel mondial pour les pratiques interdites.
+
+      L'utilisation de ChatGPT en janvier deux mille vingt-trois équivalait à l'émission annuelle de mille deux cent soixante-quatre foyers français.

@@ -1,0 +1,271 @@
+GUIDE DE SÉCURISATION ET ANALYSE DES RISQUES LIÉS AUX SYSTÈMES D'IA AGENTIQUE.
+
+LEXIQUE COMPLET.
+
+      Le sigle IA désigne l'intelligence artificielle, technologie dont les systèmes agentiques peuvent être déployés ou configurés.
+
+      Le sigle RSSI désigne le responsable de la sécurité des systèmes d'information, acteur clé pour la validation des déploiements.
+
+      Le sigle RIA désigne le Règlement sur l'intelligence artificielle, mentionné notamment à l'article six pour les systèmes d'IA à haut risque.
+
+      Le sigle CERT-FR désigne l'organisme émetteur de l'alerte sur les vulnérabilités des produits d'automatisation par IA agentique.
+
+      Le sigle SSI désigne la sécurité des systèmes d'information, domaine de compétence de l'ANSSI.
+
+      Le terme agentique désigne un système d'IA capable d'exécuter des commandes, de contrôler un navigateur ou de gérer des fichiers de manière autonome.
+
+      Le terme injection de prompt désigne une vulnérabilité intrinsèque aux LLM permettant de détourner l'agent de sa mission initiale.
+
+      Le terme Shadow IT désigne l'utilisation de solutions informatiques non validées par les équipes IT et le RSSI au sein d'une organisation.
+
+      Le terme sandbox désigne un environnement d'exécution isolé et durci destiné à limiter l'impact des actions d'un agent.
+
+      Le terme UEBA désigne l'analyse du comportement des utilisateurs et des entités pour détecter des changements d'objectif ou des enchaînements d'actions inhabituels.
+
+      Le terme LLM désigne les grands modèles de langage qui présentent des faiblesses face aux attaques par injection.
+
+      Le terme contrôle déterministe désigne un mécanisme de filtrage indépendant de l'agent qui doit encadrer les décisions non déterministes du modèle.
+
+COURS DÉTAILLÉ.
+
+I. PRINCIPES FONDAMENTAUX ET GESTION DES RISQUES.
+
+   A. Définition de la cible et enjeux de la sécurisation.
+
+      Ce document s'adresse aux organisations qui déploient, configurent ou intègrent un système agentique, y compris des produits sur étagère dont elles maîtrisent la configuration et les connecteurs.
+
+      La cible inclut les architectes, RSSI, exploitants et développeurs possédant une compréhension significative des architectures de systèmes agentiques.
+
+      La sécurisation repose sur le cloisonnement du système, la maîtrise des accès et l'utilisation de contrôles déterministes que les traitements agentiques ne doivent pas pouvoir outrepasser.
+
+      L'enjeu majeur est d'encadrer les décisions non déterministes des modèles qui peuvent sortir du périmètre prévu, car une action autorisée peut être dommageable si l'agent se trompe ou est manipulé.
+
+      L'utilisation d'assistants personnels autonomes comme OpenClaw ou Claude Cowork sur les postes de travail augmente les risques de Shadow IT et de perte de maîtrise du SI.
+
+   B. Analyse de risque dès la conception.
+
+      Une analyse de risque doit être réalisée dès la conception du système agentique en tenant compte du choix du modèle et de son environnement d'exécution.
+
+      Cette analyse doit être actualisée après toute évolution et permettre d'associer à chaque risque des mesures de sécurité relevant de l'autorisation, du confinement, du cloisonnement et de la portée.
+
+      Le cahier des charges doit impérativement intégrer des exigences de sécurité issues des mesures de l'analyse de risque pour tout achat de produit ou service composant le système.
+
+      Il est nécessaire d'évaluer régulièrement la pertinence et les résultats de la mission au regard de l'analyse de risque, au minimum tous les ans ou à chaque modification significative.
+
+      Les risques identifiés incluent la compromission du poste via des vulnérabilités, la fuite de données sensibles vers des ressources externes et le partage de secrets d'authentification.
+
+   C. Mesures de sécurité et responsabilité humaine.
+
+      Chaque mesure de sécurité identifiée lors de l'analyse de risque doit se voir assigner un responsable humain.
+
+      Il est impératif de soumettre à une approbation humaine les actions critiques, notamment dans les systèmes d'IA à haut risque au sens de l'article six du RIA.
+
+      L'approbateur humain doit recevoir l'action exacte, son objectif et ses effets attendus, et ne doit autoriser que l'action spécifiquement approuvée.
+
+      Les accès aux données sensibles, les modifications d'identité ou de droits et les déploiements en production doivent systématiquement faire l'objet d'une approbation humaine.
+
+      Le système doit prévoir un arrêt d'urgence avec révocation des accès, déclenchable par un mécanisme de supervision en cas de traitements anormaux.
+
+      La mise en œuvre des accès et des capacités validées doit être progressive, en n'élargissant l'autonomie qu'après avoir vérifié l'efficacité des mesures de sécurité.
+
+II. LIMITATION DE L'AUTONOMIE ET CONTRÔLE DES ACTIONS.
+
+   A. Définition de la mission et inventaire des capacités.
+
+      La mission du système agentique doit être définie et documentée dès sa conception. Cette documentation doit être revue au minimum tous les ans ou lors de chaque ajout ou modification significative.
+
+      Il est nécessaire d'évaluer régulièrement la pertinence des résultats obtenus par rapport à la mission initiale et à l'analyse de risque.
+
+      L'organisation doit réaliser un inventaire complet des accès, des ressources et des capacités du système agentique.
+
+      Cet inventaire doit être justifié par le strict besoin métier et faire l'objet de contrôles de configuration externes au modèle.
+
+      Les capacités validées doivent être mises en œuvre de manière progressive pour vérifier l'efficacité des mesures de sécurité.
+
+   B. Classification des actions et approbation humaine obligatoire.
+
+      Les actions possibles doivent être classées selon leur finalité dans l'une des trois catégories suivantes : exécution autonome, approbation humaine obligatoire ou action interdite.
+
+      Il convient de définir des critères de criticité et de documenter l'impact métier en cas de dysfonctionnement du système.
+
+      L'approbation humaine est obligatoire pour les actions critiques, notamment les accès à des données sensibles, les modifications d'identité ou de droits et les déploiements en production.
+
+      Cette règle s'applique particulièrement aux systèmes d'IA à haut risque au sens de l'article six du RIA.
+
+      Le mécanisme d'approbation doit rester hors de la portée du système agentique pour éviter tout contournement.
+
+      L'approbateur humain doit recevoir l'action exacte, son objectif ainsi que les effets attendus avant de n'exécuter que l'action approuvée.
+
+   C. Limitation des appels et gestion des secrets.
+
+      Le nombre d'appels successifs entre les agents doit être limité et des alertes doivent être déclenchées en cas de fréquences anormales.
+
+      Les secrets doivent être maintenus hors du contexte du modèle, des mémoires et des journaux du système.
+
+      La gestion des secrets doit être déléguée à un coffre fort ou un proxy pour accorder à l'agent des jetons d'accès à durée de validité courte.
+
+      Ces jetons doivent être strictement limités aux droits nécessaires à l'exécution de la tâche.
+
+III. ARCHITECTURE SÉCURISÉE ET CLOISONNEMENT DES ENVIRONNEMENTS.
+
+   A. Séparation des environnements de développement et de production.
+
+      Il est impératif de dédier des identités, des secrets et des connecteurs spécifiques pour chaque environnement de développement, d'évaluation et de production.
+
+      Si l'analyse de risque le justifie, l'organisation doit aller jusqu'à dédier des ressources physiques distinctes à ces différents environnements.
+
+      L'usage de ces outils d'automatisation par IA agentique doit être strictement limité à des environnements de tests isolés appelés bacs-à-sable.
+
+      Ces environnements de test ne doivent contenir absolument aucune donnée sensible comme des données de production, des secrets, des données personnelles ou des données bancaires.
+
+   B. Isolation des espaces mémoire et des connecteurs.
+
+      L'organisation doit définir des espaces mémoire par organisation cliente et par environnement de travail.
+
+      Il convient de distinguer clairement les mémoires individuelles des mémoires partagées en identifiant précisément les utilisateurs ou les agents ayant accès à celles-ci.
+
+      L'environnement d'exécution des agents, de leurs outils et de leurs connecteurs doit être placé dans un environnement dédié, isolé, durci et revu régulièrement.
+
+      Ce cloisonnement vise à restreindre l'accès aux données accessibles à l'hôte et à limiter l'impact d'une éventuelle compromission.
+
+      Les secrets doivent être maintenus hors du contexte du modèle, des mémoires et des journaux en déléguant leur gestion à un coffre fort ou un proxy.
+
+      L'agent ne doit recevoir que des jetons d'accès à durée de validité courte et limités aux droits strictement nécessaires.
+
+   C. Contrôle des flux de communication externes.
+
+      Toutes les communications externes doivent impérativement transiter par des interfaces maîtrisées.
+
+      Ces flux doivent être authentifiés, chiffrés et filtrés selon la destination, le protocole et le type de données utilisés.
+
+      Il faut considérer que toute donnée transmise à un modèle hébergé peut être accessible à son fournisseur.
+
+      Les canaux de communication doivent être encadrés par des listes blanches pour limiter les interlocuteurs et les messageries autorisés.
+
+IV. MÉCANISMES DE CONTRÔLE DÉTERMINISTE ET DE PROTECTION.
+
+   A. Mise en œuvre de filtres indépendants de l'agent.
+
+      Il est nécessaire de placer un mécanisme de filtrage déterministe et indépendant de l'agent en amont de chaque outil ou ressource. Ce dispositif doit être conçu de manière à ne pas permettre de contournement ou de modification par l'agent lui-même.
+
+      Le système doit prévoir un mécanisme de retour en arrière pour corriger les actions effectuées. Les communications externes doivent impérativement transiter par des interfaces maîtrisées qui authentifient, chiffrent et filtrent les flux par destination, protocole et type de données.
+
+      La sécurité repose sur le cloisonnement du système et la maîtrise des contrôles déterministes que les traitements agentiques ne doivent pas pouvoir outrepasser. Ces contrôles permettent de couvrir les comportements prévus à la conception tout en encadrant les décisions non déterministes des modèles.
+
+      L'exécution des actions doit se faire dans un environnement isolé appelé sandbox. Les outils et connecteurs doivent être confinés dans un environnement dédié, durci et revu régulièrement pour restreindre l'accès aux données de l'hôte.
+
+   B. Vérification des droits et des règles métier.
+
+      Le système doit authentifier le demandeur et vérifier automatiquement ses droits selon une politique inaltérable par le modèle. Par défaut, toute action doit être refusée si elle ne respecte pas ces critères.
+
+      Il est crucial de vérifier qu'un enchaînement d'actions autorisées individuellement ne produit pas un effet interdit par les règles métier ou de sécurité. Les agents ne doivent bénéficier d'aucune confiance ni d'aucun privilège implicites.
+
+      Les actions critiques, notamment dans les systèmes d'IA à haut risque au sens de l'article six du RIA, doivent être soumises à une approbation humaine obligatoire. Cela concerne les accès à des données sensibles, les modifications d'identité ou de droits et les déploiements en production.
+
+      L'approbateur humain doit recevoir l'action exacte, son objectif et ses effets attendus pour ne valider que l'action approuvée. Il faut également limiter le nombre d'appels successifs entre agents et alerter sur les fréquences anormales.
+
+   C. Gestion de l'intégrité des journaux et des données.
+
+      Les journaux du système agentique doivent être maintenus hors de portée des modifications de l'agent pour garantir leur intégrité. Cela permet de reconstituer la séquence complète comprenant la demande, l'autorisation, l'action et le résultat en cas d'incident.
+
+      La gestion des secrets doit se faire hors du contexte du modèle, des mémoires et des journaux. Il est recommandé de déléguer cette gestion à un coffre fort ou un proxy en accordant à l'agent des jetons d'accès à durée de validité courte.
+
+      Les entrées et sorties du système agentique doivent être considérées comme non fiables car un message peut détourner l'agent de sa mission. Il faut donc filtrer ces flux et prévoir des mécanismes de suppression, d'oubli et de mise en quarantaine.
+
+      Après une restauration du système, il est indispensable de vérifier qu'une action déjà exécutée avec un effet externe n'est pas rejouée. Le maintien d'un inventaire précis de tous les composants logiciels et des prompts système est essentiel pour la maîtrise du système.
+
+V. MAINTIEN DE LA MAÎTRISE ET SUPERVISION DU SYSTÈME.
+
+   A. Gestion de l'inventaire et des composants.
+
+      L'organisation doit maintenir un inventaire complet du système agentique incluant tous les composants logiciels, les prompts système et les dépendances.
+
+      Il est nécessaire de versionner systématiquement les composants développés en interne pour assurer une traçabilité totale.
+
+      Une vérification régulière doit être effectuée à partir de cet inventaire pour contrôler la provenance, l'intégrité et les vulnérabilités connues de chaque composant.
+
+      Le référentiel des responsables des politiques, des alertes et du système agentique doit être tenu à jour.
+
+      Ce référentiel de responsabilité doit être mis à jour après chaque changement ou incident, et au minimum une fois par an selon sa criticité.
+
+   B. Tests de sécurité et détection des dérives.
+
+      Le système doit être testé avant son déploiement puis de manière régulière pour éprouver sa sécurité et détecter d'éventuelles dérives.
+
+      Les mécanismes de restauration doivent être testés pour garantir la capacité de retrouver un état maîtrisé.
+
+      Il faut vérifier qu'après une restauration, une action déjà exécutée avec un effet externe n'est pas rejouée par le système.
+
+      Les tests doivent permettre de s'assurer que l'agent ne peut pas contourner les règles d'autorisation initiales pour étendre ses capacités de manière autonome.
+
+   C. Supervision continue et analyse comportementale.
+
+      La supervision en production consiste à comparer les actions de l'agent à la mission documentée et aux outils autorisés.
+
+      Cette surveillance vise à détecter les changements d'objectif ainsi que les enchaînements d'actions inhabituels via des mécanismes de type UEBA.
+
+      Les journaux du système agentique doivent être maintenus hors de portée des modifications de l'agent pour garantir leur intégrité.
+
+      Cette conservation des journaux permet de reconstituer la séquence complète comprenant la demande, l'autorisation, l'action et le résultat en cas d'incident.
+
+VI. ALERTE SUR LES RISQUES DES ASSISTANTS PERSONNELS AUTONOMES.
+
+   A. Vulnérabilités des outils de type OpenClaw et Claude Cowork.
+
+      Les assistants personnels autonomes comme OpenClaw et Claude Cowork connaissent une adoption soutenue depuis le début de l'année deux mille vingt-six.
+
+      Contrairement aux assistants classiques, ces outils peuvent exécuter des commandes, contrôler le navigateur, lire ou écrire des fichiers, gérer le calendrier et les courriels.
+
+      L'utilisation de ces solutions élargit la chaîne d'approvisionnement logicielle et augmente la surface d'attaque via le chargement dynamique de greffons.
+
+      Ces greffons peuvent être exécutés comme du code de confiance avec les mêmes privilèges que l'application d'origine.
+
+      Les outils sont pour la plupart en version beta, ce qui accroît l'instabilité et les faiblesses de sécurité.
+
+   B. Risques de compromission des postes de travail et mobiles.
+
+      L'orchestration d'outils au niveau du système d'exploitation augmente le risque de compromission par exécution de commandes non autorisées ou exfiltration de données.
+
+      Les vulnérabilités intrinsèques des LLM aux injections de prompt peuvent permettre le détournement de messages ou de commandes.
+
+      L'accès aux applications bureautiques comme la messagerie, l'agenda ou les outils RH expose les données sensibles à des fuites vers des ressources externes.
+
+      Le partage de secrets d'authentification tels que les logins et mots de passe avec l'agent IA présente un risque majeur de fuite.
+
+      L'usage de ces assistants sur les postes Windows, Linux ou mobiles peut entraîner des actions destructrices sur l'intégrité ou la disponibilité des données métier.
+
+   C. Recommandations de déploiement et mesures de durcissement.
+
+      L'usage de ces outils doit être proscrit sur les postes de travail et strictement limité à des environnements de tests isolés sans données sensibles.
+
+      Tout déploiement doit faire l'objet d'une validation préalable par les équipes DSI et RSSI avec une acceptation des risques résiduels.
+
+      Le durcissement de la configuration est le principal levier de sécurisation pour limiter l'impact des injections de prompt.
+
+      Une validation humaine doit être obligatoire pour toute commande système ou action ayant un effet de bord.
+
+      L'exécution des processus doit se faire dans un environnement isolé de type sandbox avec des accès limités au strict nécessaire.
+
+      Des listes blanches doivent encadrer les canaux de communication et l'activation de l'agent doit être restreinte, par exemple via une mention explicite comme @agent.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre les assistants conversationnels classiques avec les assistants personnels autonomes qui peuvent exécuter des commandes et contrôler des outils.
+
+      Une confusion courante consiste à croire que la formulation défensive des prompts suffit à sécuriser le système alors que les injections de prompt peuvent la contourner.
+
+      La nuance importante réside dans le fait que même des actions individuellement autorisées peuvent produire un effet interdit par les règles métier ou de sécurité.
+
+      Il faut distinguer les mémoires individuelles des mémoires partagées pour éviter les fuites de données entre les utilisateurs ou les agents.
+
+      L'autonomie de l'agent ne doit jamais être élargie sans avoir préalablement vérifié l'efficacité des mesures de sécurité et des procédures de gestion d'incidents.
+
+EXEMPLES CITÉS.
+
+      OpenClaw, Claude Cowork et d'autres solutions en sources ouvertes sont cités comme des exemples d'assistants personnels autonomes à haut risque.
+
+      Le document mentionne que les systèmes d'IA à haut risque au sens de l'article six du RIA nécessitent une approbation humaine pour les actions critiques.
+
+      Un agent IA peut être utilisé pour orchestrer des outils capables d'exécuter des actions au niveau du système d'exploitation comme la lecture de fichiers ou l'envoi de courriels.
+
+      Le bulletin d'actualité du CERT-FR daté du treize avril deux mille vingt-six recommande de limiter l'usage de ces outils à des environnements de tests isolés sans données sensibles.

@@ -2285,5 +2285,61 @@
    "pages": 15,
    "taille": 714656
   }
+ ],
+ "03-1510 ANSSI et CERT-FR - Sécuriser un système d'IA agentique et proscrire les agents autonomes sur les postes (2026)": [
+  {
+   "fichier": "source/anssi-essentiels-ia-agentique-v1.0.pdf",
+   "titre": "03-1510 ANSSI et CERT-FR - Sécuriser un système d'IA agentique et proscrire les agents autonomes sur les postes (2026)",
+   "pages": 2,
+   "taille": 118396
+  }
+ ],
+ "03-1520 Five Eyes - Adopter avec prudence les services d'IA agentique (2026)": [
+  {
+   "fichier": "source/five-eyes-careful-adoption-agentic-ai.pdf",
+   "titre": "03-1520 Five Eyes - Adopter avec prudence les services d'IA agentique (2026)",
+   "pages": 35,
+   "taille": 980561
+  }
+ ],
+ "03-1530 ANSSI et BSI - Assistants de programmation fondés sur l'IA (2024)": [
+  {
+   "fichier": "source/bsi-ai-coding.pdf",
+   "titre": "03-1530 ANSSI et BSI - Assistants de programmation fondés sur l'IA (2024)",
+   "pages": 16,
+   "taille": 876329
+  }
+ ],
+ "03-1540 ENISA - Développement logiciel assisté par IA, avis technique (2026)": [
+  {
+   "fichier": "source/enisa-ai-assisted-dev-draft.pdf",
+   "titre": "03-1540 ENISA - Développement logiciel assisté par IA, avis technique (2026)",
+   "pages": 24,
+   "taille": 924073
+  }
+ ],
+ "03-1550 ENISA - Usage sûr des gestionnaires de paquets (2026)": [
+  {
+   "fichier": "source/enisa-package-managers-2026.pdf",
+   "titre": "03-1550 ENISA - Usage sûr des gestionnaires de paquets (2026)",
+   "pages": 28,
+   "taille": 1492177
+  }
+ ],
+ "03-1560 OWASP - Top 10 des applications agentiques et sécurité des serveurs MCP (2026)": [
+  {
+   "fichier": "source/owasp-top10-agentic-2026.pdf",
+   "titre": "03-1560 OWASP - Top 10 des applications agentiques et sécurité des serveurs MCP (2026)",
+   "pages": 57,
+   "taille": 1274186
+  }
+ ],
+ "03-1570 CIANum - Les IA à l'heure de la vague agentique (2026)": [
+  {
+   "fichier": "source/cianum-ia-agentique.pdf",
+   "titre": "03-1570 CIANum - Les IA à l'heure de la vague agentique (2026)",
+   "pages": 12,
+   "taille": 483054
+  }
  ]
 }

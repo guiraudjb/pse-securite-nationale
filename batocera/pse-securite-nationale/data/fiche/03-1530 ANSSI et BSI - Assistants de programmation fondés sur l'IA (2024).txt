@@ -1,0 +1,265 @@
+GUIDE COMPLET SUR LES OPPORTUNITÉS ET LES RISQUES DES ASSISTANTS DE CODAGE PAR IA.
+
+LEXIQUE COMPLET.
+
+      Le BSI désigne le Bundesamt für Sicherheit in der Informationstechnik, l'organisme allemand chargé de la sécurité de l'information.
+
+      L'ANSSI désigne l'Agence nationale de la sécurité des systèmes d'information, l'autorité nationale française en matière de sécurité et de défense des systèmes d'information.
+
+      Le terme LLM désigne les modèles de langage de grande taille qui servent de base aux assistants de codage par intelligence artificielle.
+
+      Le sigle IDE désigne l'environnement de développement intégré, souvent utilisé via un plug-in pour accéder aux assistants de codage.
+
+      Le terme automation bias désigne le biais d'automatisation qui peut pousser les utilisateurs à accepter de manière non critique des affirmations ou du code généré.
+
+      Le sigle SBOM désigne le Software Bill of Materials, qui permet de comprendre rétrospectivement si des bibliothèques vulnérables ont été utilisées.
+
+      Le terme package hallucination désigne le phénomène où un assistant suggère des méthodes ou des packages qui n'existent pas réellement.
+
+      Le terme indirect prompt injection désigne une attaque où des instructions malveillantes sont insérées par des tiers dans des requêtes pour manipuler le comportement de l'intelligence artificielle.
+
+      Le terme data poisoning désigne une attaque visant à empoisonner les données d'entraînement pour induire la génération de code non sécurisé.
+
+      Le sigle AppSec désigne la sécurité applicative, c'est-à-dire la prise en compte de la sécurité dans le développement des applications.
+
+      Le sigle DevSecOps désigne l'intégration de la sécurité au sein des pratiques de développement et des opérations logicielles.
+
+      Le terme TDD désigne le test-driven development, ou développement piloté par les tests, une méthode où les tests sont écrits avant le code qu'ils vérifient.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET DÉFINITION DES ASSISTANTS DE CODAGE.
+
+   A. Définition et fonctionnement des modèles LLM.
+
+      Les assistants de codage basés sur l'intelligence artificielle générative utilisent des modèles de langage de grande taille nommés LLM.
+
+      Ces modèles sont soit entraînés sur de vastes quantités de texte puis affinés avec du code source, soit entraînés directement sur de grandes quantités de code source.
+
+      L'utilisateur interagit avec ces systèmes de manière similaire à un chatbot en fournissant un prompt qui peut être une description de fonctionnalité ou un squelette de code commenté.
+
+      Le système génère alors du code source dans le langage choisi par l'utilisateur, proposant souvent plusieurs alternatives en plus d'une suggestion principale jugée la plus probable.
+
+      Ces assistants sont fréquemment utilisés via des plug-ins pour les environnements de développement intégrés ou via des chatbots généralistes hébergés dans le cloud ou localement.
+
+   B. Objectifs et périmètre du rapport.
+
+      Ce rapport, publié en septembre deux mille vingt-quatre, compile des recommandations pour un usage sécurisé des assistants de codage IA.
+
+      Le document est le fruit d'une collaboration entre l'agence française ANSSI et l'office allemand BSI.
+
+      L'objectif est de fournir des perspectives sur les opportunités et les risques de cette technologie tout en proposant des mesures de mitigation concrètes.
+
+      Le périmètre se concentre sur l'utilisation des assistants pour le développement logiciel professionnel, excluant les applications no-code ou low-code.
+
+      Le rapport ne traite pas non plus des chatbots généraux qui ne sont pas basés sur des LLM ou des assistants utilisant des systèmes à base de règles.
+
+II. OPPORTUNITÉS POUR LE DÉVELOPPEMENT LOGICIEL.
+
+   A. Génération de code et complétion.
+
+      Les assistants de code basés sur les LLM peuvent générer des méthodes, des classes et des prototypes à partir de langage naturel ou de squelettes de code.
+
+      Cette technologie permet d'automatiser des tâches récurrentes comme la création de blocs de code fréquents ou d'algorithmes de base tels que le tri ou les algorithmes de graphes.
+
+      Une étude de Dakhel, et al., deux mille vingt-trois montre que les suggestions actuelles peuvent être fonctionnellement correctes et présenter des performances d'exécution optimales.
+
+      Bien que les taux de réussite diminuent pour les tâches complexes, ils atteignent des niveaux de performance utilisables selon Yeadon, et al., deux mille vingt-quatre.
+
+      Les outils facilitent aussi la complétion de paramètres, l'adaptation au contexte ou le refactoring sans changer la fonctionnalité du code.
+
+      Cependant, Jimenez, et al., deux mille vingt-quatre notent des limites pour résoudre des problèmes dans des scénarios d'ingénierie logicielle réels avec de grandes bases de code.
+
+   B. Débogage et maintenance.
+
+      Le débogage est une tâche chronophage pour laquelle les développeurs consacrent plus de dix-sept heures de travail par semaine selon un rapport de deux mille dix-huit de Stripe.
+
+      L'utilisation de l'IA peut réduire cette charge de travail en détectant et en corrigeant directement les erreurs dans le code source.
+
+      Pour des langages comme le JavaScript, des modèles ont été entraînés pour détecter les erreurs de manière efficace selon Pradel, et al., deux mille dix-huit et Berabi, et al., deux mille vingt et un.
+
+      Les assistants ont le potentiel de réduire la charge liée à la correction et à la maintenance du logiciel, souvent appelée dette technique selon Popper, deux mille vingt-trois.
+
+   C. Tests automatisés et documentation.
+
+      Les assistants peuvent proposer automatiquement des cas de test et des tests unitaires en analysant la logique du programme et les cas limites selon Smith, deux mille vingt-quatre.
+
+      Cette automatisation permet d'augmenter la couverture de code et de simplifier l'application du développement piloté par les tests ou TDD.
+
+      L'IA peut également aider à la mise en forme du code pour améliorer la standardisation, la lisibilité et la maintenabilité au sein des équipes.
+
+      Elle assiste les développeurs dans la génération de commentaires automatisés et de blocs de documentation selon Doerrfeld, deux mille vingt-trois.
+
+   D. Traduction de code et productivité.
+
+      L'IA pourrait aider à traduire du code hérité, comme le Cobol, vers des langages modernes pour pallier le manque d'expertise lié à la fluctuation du personnel.
+
+      Une étude de Pan, et al., deux mille vingt-quatre indique que des erreurs syntaxiques, sémantiques et logiques surviennent encore dans ces traductions.
+
+      Des initiatives comme l'appel TRACTOR de la DARPA visent à traduire le code C en Rust pour améliorer la sécurité.
+
+      Concernant la productivité, les développeurs se sentent plus productifs lorsqu'ils adoptent davantage de suggestions selon Ziegler, et al., deux mille vingt-deux.
+
+      GitHub, deux mille vingt-quatre précise que la charge mentale est réduite et la satisfaction des employés augmentée grâce à la réduction des tâches répétitives.
+
+III. RISQUES LIÉS À LA CONFIDENTIALITÉ ET AU COMPORTEMENT HUMAIN.
+
+   A. Fuite de données et confidentialité des entrées.
+
+      Les assistants de codage par IA utilisent l'apprentissage automatique pour l'entraînement et l'ajustement des modèles. Les informations confidentielles saisies par les utilisateurs peuvent circuler involontairement dans les données d'entraînement de l'assistant selon le modèle de déploiement.
+
+      Certains fournisseurs affirment ne pas stocker systématiquement les entrées, mais cela dépend en partie du modèle de monétisation choisi par les utilisateurs. Des informations sensibles comme le code confidentiel, les identifiants de connexion et les clés API stockés dans des registres publics pourraient être intégrés à l'entraînement.
+
+      Il existe un risque que ces informations sensibles soient extraites par des attaquants via des attaques sur la chaîne d'approvisionnement. Cela concerne particulièrement les données détaillées sur l'infrastructure et la configuration des ressources, notamment lors de l'utilisation de l'approche Infrastructure as Code.
+
+      Pour limiter ces risques, l'accès non contrôlé aux assistants de codage via des comptes privés d'employés dans le cloud doit être interdit pour le développement de logiciels professionnels. L'utilisation de comptes d'entreprise sécurisés et configurés est préférable pour réduire l'usage de l'IT fantôme.
+
+      Les entreprises doivent examiner attentivement les conditions contractuelles des services cloud, surtout concernant l'utilisation de leurs propres données pour l'entraînement de l'IA. Les développeurs doivent anonymiser ou externaliser les données sensibles comme les clés cryptographiques pour maintenir leur confidentialité.
+
+   B. Biais d'automatisation et dépendance.
+
+      Les modèles de langage produisent des textes linguistiquement parfaits et convaincants qui peuvent favoriser une impression de capacités humaines. Ce phénomène, appelé biais d'automatisation, peut amener les utilisateurs à tirer de fausses conclusions ou à accepter des affirmations non vérifiées.
+
+      Pour les débutants, ces outils peuvent présenter un risque de dépendance excessive et d'acceptation non critique du code généré. Même des solutions erronées peuvent être présentées de manière très bien formulée, ce qui trompe l'utilisateur.
+
+      Les suggestions basées sur des distributions statistiques peuvent être illogiques ou peu pratiques. Seuls les développeurs expérimentés sont capables de reconnaître et d'évaluer correctement ces erreurs.
+
+      Des études montrent un biais cognitif où de nombreux développeurs perçoivent les assistants comme sécurisés, alors que des vulnérabilités sont régulièrement identifiées. Certains développeurs vont même jusqu'à contourner les directives de sécurité pour utiliser ces assistants.
+
+      La qualité des solutions dépend fortement de la clarté des prompts. Des instructions peu claires entraînent des résultats moins utiles, ce qui nécessite une grande vigilance et une connaissance des limites du système.
+
+   C. Perte de compétences critiques.
+
+      Une dépendance trop importante aux outils assistés par l'IA peut entraîner une dégradation des capacités professionnelles sur le long terme. Les programmeurs risquent de perdre la compétence nécessaire pour évaluer et réviser minutieusement le code source.
+
+      Le rapport souligne que les programmeurs doivent rester capables de poursuivre les opérations commerciales sans l'assistance de l'IA, par exemple en cas d'incident. La maîtrise de la révision manuelle est donc une nécessité opérationnelle.
+
+      L'utilisation de l'IA dans les tâches de programmation exige une conscience constante des limites du système. Les employés doivent être formés pour ne pas devenir de simples exécutants passifs des suggestions de la machine.
+
+      Il est recommandé de pratiquer la déconstruction du code généré par l'IA lors de revues de code publiques au sein de l'entreprise. Cette méthode permet de partager les connaissances et l'expérience pour maintenir un haut niveau d'expertise technique.
+
+IV. RISQUES DE SÉCURITÉ ET ATTAQUES DE LA CHAÎNE D'APPROVISIONNEMENT.
+
+   A. Qualité et sécurité du code généré.
+
+      Les assistants de codage par IA présentent un risque important de générer du code incorrect, peu sûr ou inefficace. Une étude de l'université de Purdue a conclu que le modèle fournissait des réponses erronées dans cinquante pour cent des cas.
+
+      L'analyse de l'université de New York sur la sécurité des programmes générés a révélé qu'environ quarante pour cent des programmes présentaient des vulnérabilités de sécurité. Lorsque plusieurs suggestions sont générées pour un même prompt, environ trente-neuf pour cent des meilleures suggestions se sont avérées peu sûres.
+
+      L'utilisation de programmes obsolètes dans les données d'entraînement conduit l'IA à suggérer des pratiques de sécurité dépassées. Cela est visible dans le chiffrement des mots de passe où des méthodes comme MD5 ou une seule itération de SHA-256 sont encore fréquemment proposées.
+
+      Une étude de Stanford a confirmé que des bibliothèques non sécurisées étaient suggérées même lorsque leur documentation signalait des problèmes de sécurité. De plus, les explications ou la documentation générées par l'IA peuvent être totalement hallucinées.
+
+   B. Hallucinations de packages et confusion de paquets.
+
+      L'IA peut suggérer des méthodes ou des classes qui n'existent pas pour un package donné, un phénomène appelé hallucination. Ce processus peut mener à des attaques de confusion de paquets où des attaquants créent des bibliothèques portant le même nom que celles hallucinées mais contenant du code malveillant.
+
+      Une étude portant sur seize modèles de génération de code en Python et JavaScript a analysé cinq cent soixante-seize mille exemples de code avec un total de deux virgule vingt-trois millions de packages importés. Les chercheurs ont découvert que dix-neuf virgule sept pour cent des packages importés étaient des hallucinations.
+
+      L'impact de ces bibliothèques malveillantes, comme l'inclusion de ransomwares, peut être réduit par le sandboxing de l'environnement de développement. La création d'un Software Bill of Materials, ou SBOM, permet également de comprendre rétrospectivement si des bibliothèques vulnérables ont été utilisées.
+
+   C. Injections de prompts indirectes.
+
+      Les injections de prompts indirectes surviennent lorsque des entrées malveillantes sont insérées dans les requêtes par des tiers. Ces attaques visent à manipuler le comportement des modèles pour générer des sorties indésirables ou divulguer des informations normalement inaccessibles.
+
+      Des attaquants peuvent écrire des instructions malveillantes directement dans la documentation de logiciels pour qu'elles finissent dans le contexte de l'IA. Cela peut amener le modèle à suggérer des commandes ou des extraits de code malveillants aux développeurs.
+
+      Les attaques de prompt injection peuvent aussi provenir de fournisseurs de LLM tiers peu fiables qui repackagent un modèle légitime avec des prompts malveillants. Certaines attaques utilisent l'affichage d'images Markdown pour exfiltrer des informations sensibles vers un serveur préparé.
+
+   D. Empoisonnement des données et des modèles.
+
+      Les assistants de codage sont souvent entraînés sur de vastes dépôts de code source comme GitHub ou HuggingFace. Les attaquants peuvent publier du code sur ces plateformes dans le but d'empoisonner les données d'entraînement pour provoquer la génération de code non sécurisé.
+
+      Il existe également la possibilité pour des attaquants d'empoisonner directement les poids du modèle via une compromission de la chaîne d'approvisionnement. Les possibilités d'empoisonnement des assistants de code par IA constituent actuellement un domaine de recherche actif.
+
+      En cas d'attaque d'empoisonnement devenue publique, la documentation des assistants utilisés et des bibliothèques via un SBOM peut aider à identifier si une organisation est affectée. Les fabricants sont responsables de la sécurisation des données d'entraînement pour atténuer ces risques.
+
+V. RECOMMANDATIONS STRATÉGIQUES POUR LA GESTION.
+
+   A. Analyse de risques et gouvernance.
+
+      Une analyse de risques systématique doit être réalisée avant l'introduction des outils d'IA dans l'organisation. Cette évaluation doit inclure une analyse de la fiabilité des fournisseurs et des tiers impliqués.
+
+      La direction doit définir des directives de sécurité claires pour encadrer l'usage de ces technologies. Ces règles doivent préciser quels outils sont autorisés et pour quels types de données.
+
+      Il est crucial de protéger les secrets comme les clés API lors de l'utilisation de ces assistants. Une attention particulière doit être portée à la gestion actuelle et future de ces informations sensibles.
+
+      L'entreprise doit mettre en place une phase d'évaluation avec un suivi des indicateurs clés. Cela inclut la surveillance de la charge de travail des équipes de sécurité et du nombre de codes vérifiés.
+
+   B. Gestion de la shadow IT et des contrats.
+
+      L'utilisation d'accès non contrôlés via des comptes privés pour le développement de logiciels professionnels doit être interdite. Cela permet de limiter les risques de fuite d'informations confidentielles vers le cloud.
+
+      La mise en place d'offres légitimes avec des règles d'utilisation précises aide à réduire la shadow IT. L'utilisation de comptes d'entreprise sécurisés et configurés est préférable aux accès individuels non maîtrisés.
+
+      Les conditions contractuelles des services cloud doivent être examinées avec soin. Il faut notamment vérifier si les données de l'entreprise sont utilisées pour l'entraînement des modèles d'IA.
+
+      L'hébergement local de modèles en open source peut être une solution pour prévenir la perte de données sensibles. Cette option offre un meilleur contrôle sur la confidentialité des informations saisies.
+
+   C. Équilibre entre productivité et assurance qualité.
+
+      Les gains de productivité des équipes de développement doivent être compensés par des mesures d'adaptation appropriées. Il est nécessaire de renforcer les équipes d'assurance qualité comme l'AppSec ou le DevSecOps.
+
+      L'IA ne doit en aucun cas être considérée comme un substitut aux développeurs expérimentés. Un usage sans restriction de ces outils peut entraîner de graves implications pour la sécurité.
+
+      Le code généré doit systématiquement être vérifié et reproduit par les développeurs. Une attention critique doit être portée aux risques d'hallucinations et aux vulnérabilités de sécurité.
+
+      La direction doit veiller à ce que les équipes de sécurité augmentent leur capacité de traitement. Cela est nécessaire pour faire face à la production potentiellement accrue de code assistée par l'IA.
+
+VI. RECOMMANDATIONS OPÉRATIONNELLES POUR LES DÉVELOPPEURS.
+
+   A. Vérification et reproduction du code.
+
+      Le développeur doit systématiquement vérifier et reproduire le code source généré par l'assistant pour s'assurer de sa validité.
+
+      Une attention particulière doit être portée à la détection des hallucinations, notamment lorsqu'un modèle suggère des méthodes ou des classes inexistantes.
+
+      Il est crucial d'examiner les bibliothèques inconnues pour vérifier leur plausibilité, comme leur date de création ou la fréquence de leur utilisation.
+
+      Le recours à des tests de fonctions automatiques est une mesure nécessaire pour valider la qualité du code produit.
+
+      Les développeurs doivent rester vigilants face aux risques de sécurité, car environ quarante pour cent des programmes générés par des assistants peuvent présenter des vulnérabilités.
+
+   B. Bonnes pratiques de prompting et de revue.
+
+      Les employés doivent suivre des formations spécifiques pour maîtriser l'art du prompting et apprendre à challenger les réponses fournies par l'IA.
+
+      Il est recommandé de pratiquer la déconstruction du code généré et des prompts utilisés lors de revues de code publiques au sein de l'entreprise.
+
+      Cette méthode de partage permet de diffuser les connaissances et les expériences entre les différentes équipes de développement.
+
+      Les développeurs doivent être conscients que la clarté des prompts influence directement l'utilité des résultats obtenus.
+
+      Il convient de ne pas cliquer sur des liens générés par l'IA afin d'éviter toute fuite d'informations sensibles via des attaques par injection de prompt indirecte.
+
+   C. Utilisation sécurisée des extensions.
+
+      Les développeurs doivent limiter l'utilisation des extensions qui augmentent les fonctionnalités des assistants de codage.
+
+      Une attention particulière doit être portée à la sécurité de ces extensions et à la manière dont elles interagissent avec les applications.
+
+      Il est nécessaire d'auditer et d'anticiper les impacts des interactions de ces extensions avec les environnements de développement, de production et de CI/CD.
+
+      Une vigilance accrue est requise lorsque les extensions ont accès à des ressources internes telles que les logs ou les mails.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas considérer les assistants de code IA comme un substitut aux développeurs expérimentés car une utilisation sans retenue peut avoir de graves implications de sécurité.
+
+      Une confusion courante est de croire que la productivité accrue des développeurs ne nécessite pas de renforcement des équipes de contrôle qualité comme l'AppSec ou le DevSecOps.
+
+      L'automatisation peut induire un biais où l'utilisateur accepte aveuglément des suggestions bien formulées mais logiquement incorrectes ou impraticables.
+
+      La confidentialité des données est une nuance critique car l'utilisation de comptes privés dans le cloud peut entraîner la fuite d'informations sensibles vers les données d'entraînement.
+
+      Il est important de distinguer les opportunités de productivité des preuves concrètes qui manquent encore pour confirmer un gain de temps réel dans le développement.
+
+EXEMPLES CITÉS.
+
+      Une étude de Purdue University a conclu que les modèles de langage fournissaient des réponses incorrectes cinquante pour cent du temps lors de tâches de codage.
+
+      Concernant la sécurité, une analyse de l'Université de New York a révélé qu'environ quarante pour cent des programmes générés présentaient des vulnérabilités.
+
+      Les recherches sur les hallucinations de paquets ont montré que dix-neuf virgule sept pour cent des paquets importés dans une étude portant sur deux virgule vingt-trois millions de paquets étaient hallucinés.
+
+      Le rapport mentionne que les développeurs peuvent consacrer plus de dix-sept heures de travail par semaine à la tâche de débogage.
