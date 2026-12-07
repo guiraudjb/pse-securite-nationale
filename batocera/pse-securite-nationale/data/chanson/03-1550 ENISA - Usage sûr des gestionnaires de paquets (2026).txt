@@ -1,0 +1,53 @@
+TITRE : Sécurité des Paquets Riddim
+
+[Intro]
+Écoute le son de l'ENISA pour ta protection,
+Garde ton code propre dans la bonne direction.
+
+[Couplet 1]
+Le développement moderne utilise des outils tiers,
+Comme npm ou pip pour ne jamais s'ennuyer.
+Mais attention aux dépendances et à l'arbre qui grandit,
+Vingt-sept dépendances directes pour express sont inscrites ici.
+Soixante-huit paquets au total pour un seul module,
+La surface d'attaque devient vite une cellule.
+Distingue bien le code sur le disque du code exécuté,
+La reachabilité est la clé pour ne pas être piégé.
+
+[Refrain]
+Vérifie ton SBOM et tes fichiers de verrouillage,
+Contre les vulnérabilités, garde toujours le courage.
+Sécurise la chaîne, ne laisse pas entrer le mal,
+Un gestionnaire de paquets, c'est un flux vital.
+
+[Couplet 2]
+Le typosquatting joue sur une simple lettre mal tapée,
+Comme crossenv pour cross-env, l'erreur est consommée.
+La confusion de dépendances piège les registres privés,
+Alex Birsan a prouvé cela en deux mille vingt et un, bien ancré.
+Le slopsquatting arrive avec l'IA et le vibe-coding,
+Des noms hallucinés créent un nouveau risque de flooding.
+Les paquets non maintenus comme tokio-tar sont dangereux,
+L'abandonware open-source nous rend tous malheureux.
+
+[Refrain]
+Vérifie ton SBOM et tes fichiers de verrouillage,
+Contre les vulnérabilités, garde toujours le courage.
+Sécurise la chaîne, ne laisse pas entrer le mal,
+Un gestionnaire de paquets, c'est un flux vital.
+
+[Pont]
+Utilise le score EPSS et le catalogue KEV,
+Avec le CVSS, l'évaluation est un jeu.
+Le format VEX dit si le produit est affecté,
+Et le CSAF permet aux machines de tout communiquer.
+
+[Refrain final]
+Vérifie ton SBOM et tes fichiers de verrouillage,
+Contre les vulnérabilités, garde toujours le courage.
+Sécurise la chaîne, ne laisse pas entrer le mal,
+Un gestionnaire de paquets, c'est un flux vital.
+
+[Outro]
+Mars deux mille vingt-six, l'avis technique est là,
+Reste vigilant, ne fais pas de faux pas.

@@ -1,0 +1,53 @@
+TITRE : Sécurité par l'IA Riddim
+
+[Intro]
+Écoute l'ENISA, l'agence de l'Union européenne,
+Pour la cybersécurité, on change de dimension.
+
+[Couplet 1]
+Depuis deux mille quatre, elle renforce la confiance,
+Dans les produits TIC, avec grande vigilance.
+Le Cyber Resilience Act, le fameux CRA,
+Exige la sécurité dès la conception, voilà.
+Le développement assisté par l'IA est là,
+Génère du code, des tests, mais attention au combat.
+La correction fonctionnelle n'est pas la sécurité,
+Méfie-toi des sorties sans la vraie véracité.
+
+[Refrain]
+Ne crois pas l'IA quand elle dit que c'est sûr,
+Vérifie les preuves pour construire le futur.
+L'assistant ou l'agent, garde toujours le contrôle,
+La sécurité dès la conception est notre seule école.
+
+[Couplet 2]
+L'assistant est interactif dans ton IDE,
+L'agent est autonome, il planifie et s'exécute, c'est vrai.
+Avec STRIDE, on analyse les menaces adverses,
+Spoofing ou Tampering, pour que rien ne nous traverse.
+Information Disclosure ou Elevation of Privilege,
+Les risques de gouvernance nous obligent à être exige.
+Utilise le Model Context Protocol pour connecter,
+Les outils et les données sans jamais s'égarer.
+
+[Refrain]
+Ne crois pas l'IA quand elle dit que c'est sûr,
+Vérifie les preuves pour construire le futur.
+L'assistant ou l'agent, garde toujours le contrôle,
+La sécurité dès la conception est notre seule école.
+
+[Pont]
+Crée des compétences, des skills pour guider,
+Le fichier SKILL.md pour bien les encadrer.
+L'analyse SAST et DAST pour chaque composant,
+Et le SBOM pour le suivi, c'est indispensable, vraiment.
+
+[Refrain final]
+Ne crois pas l'IA quand elle dit que c'est sûr,
+Vérifie les preuves pour construire le futur.
+L'assistant ou l'agent, garde toujours le contrôle,
+La sécurité dès la conception est notre seule école.
+
+[Outro]
+L'IA propose mais l'humain doit décider,
+Pour un logiciel sûr, il faut tout vérifier.

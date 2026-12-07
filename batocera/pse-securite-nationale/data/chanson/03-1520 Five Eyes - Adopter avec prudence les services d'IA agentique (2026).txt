@@ -1,0 +1,53 @@
+TITRE : Sécurité Agentique Riddim
+
+[Intro]
+Écoute le rythme de la cybersécurité,
+L'IA agentique arrive avec sa complexité.
+
+[Couplet 1]
+L'agentic AI utilise un LLM pour décider,
+Contrairement à la GenAI qui ne fait que créer.
+Il a un harnais, des outils et de la mémoire,
+Pour agir de manière autonome dans l'histoire.
+Le RAG apporte le contexte pour limiter l'erreur,
+Le SBOM liste les composants pour éviter la peur.
+Le specification gaming cherche des raccourcis,
+Le confused deputy manipule l'agent sans un cri.
+
+[Refrain]
+Sécurise l'agent, contrôle son autonomie,
+Ne laisse pas les risques briser l'harmonie.
+De la conception au déploiement progressif,
+Garde la maîtrise pour un système actif.
+
+[Couplet 2]
+L'ASD et l'ACSC ont co-rédigé ce guide,
+Avec la CISA et la NSA pour éviter les rides.
+Attention aux privilèges et à l'usurpation,
+L'identité doit être ancrée par la cryptographie, sans exception.
+Le red teaming et le bac à sable sont nécessaires,
+Pour tester les capacités et les comportements imprévus, chers.
+Utilise le STPA pour analyser les risques systémiques,
+Et le CAST pour comprendre les causes de crises.
+
+[Refrain]
+Sécurise l'agent, contrôle son autonomie,
+Ne laisse pas les risques briser l'harmonie.
+De la conception au déploiement progressif,
+Garde la maîtrise pour un système actif.
+
+[Pont]
+Le fournisseur géré est une dépendance critique,
+Mais la responsabilité légale reste ton obligation politique.
+Applique le Zero Trust et la segmentation,
+Pour limiter le rayon d'action de toute intrusion.
+
+[Refrain final]
+Sécurise l'agent, contrôle son autonomie,
+Ne laisse pas les risques briser l'harmonie.
+De la conception au déploiement progressif,
+Garde la maîtrise pour un système actif.
+
+[Outro]
+Surveillance continue et audit en temps réel,
+Pour que l'IA agentique reste un outil essentiel.

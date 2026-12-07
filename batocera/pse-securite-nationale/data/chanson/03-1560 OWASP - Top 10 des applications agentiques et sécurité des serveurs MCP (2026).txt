@@ -1,0 +1,53 @@
+TITRE : Sécurité Agentique Riddim
+
+[Intro]
+Écoute le rythme de la protection,
+Pour les agents et le protocole MCP.
+
+[Couplet 1]
+L'OWASP guide nos pas vers la clarté,
+L'ASI définit la sécurité agentique avec autorité.
+Les systèmes agissent de manière autonome et réelle,
+Mais l'autonomie demande une surveillance constante et vigilante.
+Le principe de moindre autonomie est notre loi,
+Pour éviter que les risques ne s'imposent à toi.
+De la finance à la santé, les enjeux sont cruciaux,
+Pour éviter que les vulnérabilités ne deviennent des fléaux.
+
+[Refrain]
+Gardons le contrôle, protégeons l'intention,
+Contre l'ASI, agissons avec précision.
+De l'objectif détourné à la mémoire empoisonnée,
+La sécurité des agents doit être bien assurée.
+
+[Couplet 2]
+L'ASI zéro un détourne les buts et les plans,
+L'ASI zéro deux utilise mal les outils des agents.
+L'ASI zéro trois abuse de l'identité et des droits,
+Tandis que l'ASI zéro cinq exécute du code sans loi.
+L'ASI zéro quatre touche la chaîne d'approvisionnement,
+L'ASI zéro six empoisonne le contexte et le moment.
+L'ASI zéro sept fragilise la communication entre pairs,
+L'ASI zéro huit crée des défaillances en cascade et en fer.
+
+[Refrain]
+Gardons le contrôle, protégeons l'intention,
+Contre l'ASI, agissons avec précision.
+De l'objectif détourné à la mémoire empoisonnée,
+La sécurité des agents doit être bien assurée.
+
+[Pont]
+Le MCP utilise des serveurs et des clients,
+Dans un sandbox pour éviter les accidents.
+Vérifie les schémas et les jetons OAuth,
+Pour que l'attaque rug pull ne devienne pas un choc.
+
+[Refrain final]
+Gardons le contrôle, protégeons l'intention,
+Contre l'ASI, agissons avec précision.
+De l'objectif détourné à la mémoire empoisonnée,
+La sécurité des agents doit être bien assurée.
+
+[Outro]
+Utilise le SBOM et l'AIBOM pour la traçabilité,
+Reggae de la sécurité pour toute l'humanité.

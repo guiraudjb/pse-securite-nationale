@@ -1,0 +1,53 @@
+TITRE : Code et Vigilance Riddim
+
+[Intro]
+ANSSI et BSI chantent la vérité,
+Pour un développement en toute sécurité.
+
+[Couplet 1]
+Septembre deux mille vingt-quatre est la date du rapport,
+Les LLM aident le code sans aucun effort.
+Génération de méthodes et de prototypes variés,
+Mais attention au biais d'automatisation, mon ami.
+Dix-sept heures par semaine pour le débogage selon Stripe,
+L'IA réduit la dette technique, c'est un nouveau type.
+TDD et documentation deviennent plus simples et clairs,
+Mais les erreurs de logique peuvent nous mettre en enfer.
+
+[Refrain]
+Vérifie le code, ne sois pas passif,
+L'IA est un outil, pas un moteur actif.
+Garde tes secrets, protège tes données,
+Pour que la sécurité soit toujours préservée.
+
+[Couplet 2]
+Purdue dit que cinquante pour cent des réponses sont fausses,
+L'Université de New York voit des failles qui s'essoufflent.
+Quarante pour cent des programmes ont des vulnérabilités,
+Et trente-neuf pour cent des suggestions manquent de sûreté.
+Dix-neuf virgule sept pour cent de paquets sont des hallucinations,
+Une confusion de paquets crée de graves tensions.
+L'injection de prompt indirecte peut tout manipuler,
+Et l'empoisonnement des données peut nous faire trébucher.
+
+[Refrain]
+Vérifie le code, ne sois pas passif,
+L'IA est un outil, pas un moteur actif.
+Garde tes secrets, protège tes données,
+Pour que la sécurité soit toujours préservée.
+
+[Pont]
+Utilise un SBOM pour voir les bibliothèques,
+Évite la shadow IT et les comptes privés de tes réflexes.
+L'AppSec et le DevSecOps doivent être renforcés,
+Pour que la productivité ne soit jamais compromise ou gâchée.
+
+[Refrain final]
+Vérifie le code, ne sois pas passif,
+L'IA est un outil, pas un moteur actif.
+Garde tes secrets, protège tes données,
+Pour que la sécurité soit toujours préservée.
+
+[Outro]
+Anonymise tes clés, reste toujours vigilant,
+Le développeur expert est le seul vrai garant.

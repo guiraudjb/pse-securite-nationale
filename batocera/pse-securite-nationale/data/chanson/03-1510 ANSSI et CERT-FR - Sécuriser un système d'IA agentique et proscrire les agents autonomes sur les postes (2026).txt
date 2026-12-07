@@ -1,0 +1,53 @@
+TITRE : Sécurité Agentique Riddim
+
+[Intro]
+Écoute le son de la vigilance,
+Pour les systèmes d'IA et leur autonomie.
+
+[Couplet 1]
+L'agentique exécute et contrôle le navigateur,
+Mais l'injection de prompt est un vrai danger moteur.
+Le RSSI valide et le CERT-FR donne l'alerte,
+Le treize avril deux mille vingt-six, la menace est offerte.
+OpenClaw ou Claude Cowork sur ton poste de travail,
+C'est du Shadow IT qui crée un grand travail.
+L'analyse de risque dès la conception est la loi,
+Pour éviter que le système ne perde tout son droit.
+
+[Refrain]
+Contrôle déterministe pour ne pas dériver,
+L'approbation humaine doit toujours arriver.
+Cloisonnement et sandbox pour protéger le système,
+La sécurité est notre seul et unique emblème.
+
+[Couplet 2]
+Le RIA à l'article six définit le haut risque,
+L'autonomie sans contrôle devient un grand précipice.
+Les secrets restent hors du modèle et des mémoires,
+Un coffre fort ou un proxy guide leur trajectoire.
+Les jetons à courte durée limitent les accès,
+Pour que l'agent n'agisse pas avec trop d'excès.
+On sépare le développement de la production,
+Dans des bacs-à-sable sans aucune donnée de gestion.
+
+[Refrain]
+Contrôle déterministe pour ne pas dériver,
+L'approbation humaine doit toujours arriver.
+Cloisonnement et sandbox pour protéger le système,
+La sécurité est notre seul et unique emblème.
+
+[Pont]
+L'UEBA surveille les changements d'objectif,
+Pour que l'enchaînement d'actions reste prévisible et objectif.
+Les journaux sont protégés pour garder l'intégrité,
+Et l'arrêt d'urgence garantit la sécurité.
+
+[Refrain final]
+Contrôle déterministe pour ne pas dériver,
+L'approbation humaine doit toujours arriver.
+Cloisonnement et sandbox pour protéger le système,
+La sécurité est notre seul et unique emblème.
+
+[Outro]
+Vérifie tes composants et tes prompts système,
+Gardons la maîtrise dans ce nouveau paradigme.
