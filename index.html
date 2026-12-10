@@ -613,6 +613,19 @@
         .glo-export { padding: 10px 18px; border: none; border-radius: var(--radius); background: var(--primary); color: var(--bg-container); font-weight: 600; cursor: pointer; font-family: inherit; font-size: 1em; }
         .glo-export:disabled { opacity: 0.5; cursor: default; }
         .glo-aide { font-size: 0.75em; color: var(--secondary); }
+        /* Journal : modules par date d'ajout */
+        .jou-barre { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 1vh; }
+        #jou-filtre { flex: 1 1 240px; padding: 8px 10px; border: 1px solid var(--primary); border-radius: var(--radius); background: var(--bg-container); color: var(--text-main); font-family: inherit; font-size: 1em; }
+        #jou-depot, #jou-tri { padding: 7px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-container); color: var(--text-main); font-family: inherit; }
+        #jou-info { font-size: 0.8em; color: var(--secondary); margin: 0 0 1vh 0; }
+        .jou-mois { margin: 1.6vh 0 0.6vh; font-size: 1em; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 3px; text-transform: capitalize; }
+        .jou-jour { border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-container); padding: 6px 12px; margin-bottom: 8px; }
+        .jou-date { margin: 0 0 2px; font-size: 0.85em; color: var(--secondary); font-weight: 600; }
+        .jou-mod { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; width: 100%; background: none; border: none; padding: 3px 0; cursor: pointer; text-align: left; font-family: inherit; font-size: 0.9em; color: var(--text-main); }
+        .jou-mod:hover .jou-titre { color: var(--primary); text-decoration: underline; }
+        .jou-titre { flex: 1 1 300px; }
+        .jou-meta { font-size: 0.75em; color: var(--secondary); }
+        .jou-nouveau { font-size: 0.7em; font-weight: 700; color: var(--bg-container); background: var(--accent); border-radius: 3px; padding: 0 5px; }
         .lex-entree mark { background: var(--primary); color: var(--bg-container); border-radius: 2px; padding: 0 1px; }
         .ia-actions button.ia-gemini { background: var(--primary); color: var(--bg-container); font-weight: 600; }
         #ia-message { min-height: 1.4em; font-size: 0.8em; color: var(--accent); margin-top: 6px; }
@@ -973,6 +986,7 @@
             <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-ia" id="btn-ia" onclick="userSwitchTab('ia')" style="display:none" title="Entraînement avec un assistant IA (Google, ChatGPT, Claude, Gemini)">IA</button>
             <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-lexique" id="btn-lexique" onclick="userSwitchTab('lexique')" title="Rechercher un terme ou un sigle dans le lexique de toutes les fiches">LEXIQUE</button>
             <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-glossaire" id="btn-glossaire" onclick="userSwitchTab('glossaire')" title="Exporter les définitions du lexique en glossaire PDF (A4 paysage)">EXPORT GLOSSAIRE</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-journal" id="btn-journal" onclick="userSwitchTab('journal')" title="Journal des mises à jour : les modules classés par date d'ajout">JOURNAL</button>
         </div>
 
         <div id="tab-settings" class="tab-content active" role="tabpanel" aria-labelledby="btn-settings">
@@ -1293,6 +1307,21 @@
             </div>
         </div>
 
+        <div id="tab-journal" class="tab-content" role="tabpanel" aria-labelledby="btn-journal">
+            <div class="scrollable-content">
+                <div class="jou-barre">
+                    <input type="search" id="jou-filtre" placeholder="Filtrer (code, titre, organisme)" aria-label="Filtrer les modules du journal" oninput="afficherJournal()" autocomplete="off">
+                    <select id="jou-depot" aria-label="Limiter à un dépôt" onchange="afficherJournal()"><option value="">Tous les dépôts</option></select>
+                    <select id="jou-tri" aria-label="Classer par" onchange="afficherJournal()">
+                        <option value="ajout">Date d'ajout</option>
+                        <option value="maj">Dernière mise à jour</option>
+                    </select>
+                </div>
+                <p id="jou-info" role="status" aria-live="polite">Chargement du journal…</p>
+                <div id="jou-liste"></div>
+            </div>
+        </div>
+
         <div id="tab-tp" class="tab-content" role="tabpanel" aria-labelledby="btn-tp">
             <div style="text-align:center; color:var(--secondary);">
                 <span id="tp-progress">Exercice 1/10</span>
@@ -1470,6 +1499,7 @@
         if(newTab === 'fiche') updateFicheControls();
         if(newTab === 'lexique') ouvrirLexique();
         if(newTab === 'glossaire') ouvrirGlossaire();
+        if(newTab === 'journal') ouvrirJournal();
         if(newTab === 'sources') ouvrirSources();
         if(newTab === 'lecture') ouvrirLecture();
 
@@ -2718,7 +2748,7 @@
     if (lireStockage('biblioRepliee')) { document.body.classList.add('biblio-repliee'); document.getElementById('btn-biblio').setAttribute('aria-expanded', 'false'); }
 
     // Menu « Plus » du téléphone : onglets moins fréquents (masqués s'ils sont vides pour ce module)
-    const ONGLETS_PLUS = [['musique', 'Musique'], ['tp', 'TP'], ['sources', 'Sources'], ['lecture', 'Lecture'], ['ia', 'IA'], ['lexique', 'Lexique'], ['glossaire', 'Export glossaire']];
+    const ONGLETS_PLUS = [['musique', 'Musique'], ['tp', 'TP'], ['sources', 'Sources'], ['lecture', 'Lecture'], ['ia', 'IA'], ['lexique', 'Lexique'], ['glossaire', 'Export glossaire'], ['journal', 'Journal']];
     function basculerMenuPlus() {
         const m = document.getElementById('plus-sheet');
         if (!m.hidden) { fermerMenuPlus(); return; }
@@ -3035,6 +3065,66 @@
         };
         f.srcdoc = html;
     }
+    // --- JOURNAL ---
+    // Chaque dépôt publie data/journal.json (scripts/journal.py, d'après l'historique git) :
+    // date d'ajout et date de dernière mise à jour (fiche, quiz, flashcards) de chaque module.
+    let journal = null, journalEnCours = false;
+    const JOU_NOUVEAU = 15;   // jours pendant lesquels un module est signalé « nouveau »
+    function ouvrirJournal() {
+        if (journal || journalEnCours) { afficherJournal(); return; }
+        journalEnCours = true;
+        const t = '?t=' + Date.now(), sel = document.getElementById('jou-depot');
+        Promise.all(depotsCatalogue.map(d => fetch(d.url + 'journal.json' + t).then(r => r.ok ? r.json() : null).catch(() => null).then(j => ({d, j}))))
+            .then(res => {
+                const vus = new Set();
+                journal = [];
+                res.forEach(({d, j}) => {
+                    if (!j) return;
+                    if (depotsCatalogue.length > 1) { const o = document.createElement('option'); o.value = d.url; o.textContent = d.titre || d.nom; sel.add(o); }
+                    j.modules.forEach(m => {
+                        const f = m.m + '.csv';
+                        if (vus.has(f)) return;   // module commun à plusieurs dépôts : une seule ligne
+                        vus.add(f);
+                        journal.push({ f, titre: m.m, ajout: m.ajout, maj: m.maj, url: d.url, depot: d.titre || d.nom, k: normLex(m.m) });
+                    });
+                });
+                sel.style.display = sel.options.length > 2 ? '' : 'none';
+                journalEnCours = false;
+                afficherJournal();
+            });
+    }
+    function dateJournal(iso, mois) {
+        const [a, m, j] = iso.split('-').map(Number);
+        return new Date(a, m - 1, j).toLocaleDateString('fr-FR', mois ? { month: 'long', year: 'numeric' } : { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    }
+    function afficherJournal() {
+        const info = document.getElementById('jou-info'), zone = document.getElementById('jou-liste');
+        if (!journal) return;
+        if (!journal.length) { info.textContent = 'Journal indisponible.'; zone.innerHTML = ''; return; }
+        const q = normLex(document.getElementById('jou-filtre').value), depot = document.getElementById('jou-depot').value;
+        const cle = document.getElementById('jou-tri').value;
+        const mots = q ? q.split(' ') : [];
+        const liste = journal.filter(m => (!depot || m.url === depot) && mots.every(w => m.k.includes(w)))
+            .sort((a, b) => b[cle].localeCompare(a[cle]) || a.titre.localeCompare(b.titre, 'fr', { numeric: true }));
+        const limite = new Date(Date.now() - JOU_NOUVEAU * 864e5).toISOString().slice(0, 10);
+        const recents = liste.filter(m => m.ajout >= limite).length;
+        info.textContent = liste.length + ' module' + (liste.length > 1 ? 's' : '') + (recents ? ', dont ' + recents + ' ajouté' + (recents > 1 ? 's' : '') + ' ces ' + JOU_NOUVEAU + ' derniers jours' : '')
+            + '. Classés par ' + (cle === 'ajout' ? "date d'ajout" : 'date de dernière mise à jour') + ', les plus récents en tête. Cliquez sur un module pour ouvrir sa fiche.';
+        let h = '', mois = '', jour = '';
+        liste.forEach(m => {
+            const d = m[cle];
+            if (d.slice(0, 7) !== mois) { if (jour) h += '</div>'; jour = ''; mois = d.slice(0, 7); h += '<h3 class="jou-mois">' + htmlLex(dateJournal(d, true)) + '</h3>'; }
+            if (d !== jour) { if (jour) h += '</div>'; jour = d; h += '<div class="jou-jour"><p class="jou-date">' + htmlLex(dateJournal(d)) + '</p>'; }
+            const autre = cle === 'ajout' ? (m.maj > m.ajout ? 'mis à jour le ' + new Date(m.maj).toLocaleDateString('fr-FR') : '') : 'ajouté le ' + new Date(m.ajout).toLocaleDateString('fr-FR');
+            h += '<button type="button" class="jou-mod" data-f="' + htmlLex(m.f) + '" title="Ouvrir la fiche de ce module">'
+               + (m.ajout >= limite ? '<span class="jou-nouveau">NOUVEAU</span>' : '')
+               + '<span class="jou-titre">' + htmlLex(m.titre) + '</span>'
+               + '<span class="jou-meta">' + htmlLex([depotsCatalogue.length > 1 && !depot ? m.depot : '', autre].filter(Boolean).join(' · ')) + '</span></button>';
+        });
+        if (jour) h += '</div>';
+        zone.innerHTML = h;
+        zone.querySelectorAll('.jou-mod').forEach(b => b.onclick = () => ouvrirModuleLexique(b.dataset.f));
+    }
     function ouvrirModuleLexique(f) {
         if (!moduleRepo[f]) return;
         if (!allModules.includes(f)) filterModules('');
@@ -3214,7 +3304,7 @@
         settings: ['#btn-reprendre', '.mod-tile.selected', '.mod-tile', '#module-search'],
         quiz: ['#quiz-feedback.active .action-btn', '#quiz-end.active .action-btn', '#q-choices button'],
         flashcard: ['#flashcard-el'], infographie: ['#podcast-player', '.info-container'], fiche: ['#fiche-content'],
-        musique: ['#musique-player', '#musique-content'], tp: ['#tp-el'], lexique: ['#lex-recherche'], glossaire: ['#glo-depot', '#glo-export'], sources: ['#src-liste button', '#src-ouvrir']
+        musique: ['#musique-player', '#musique-content'], tp: ['#tp-el'], lexique: ['#lex-recherche'], glossaire: ['#glo-depot', '#glo-export'], journal: ['#jou-filtre'], sources: ['#src-liste button', '#src-ouvrir']
     };
 
     function tvVisible(el) {
