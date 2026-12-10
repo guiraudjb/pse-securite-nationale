@@ -1,0 +1,295 @@
+ANALYSE DE LA MATURITÉ CYBER DES COLLECTIVITÉS ET GUIDE DE PRÉVENTION POUR LES COMMUNES RURALES.
+
+LEXIQUE COMPLET.
+
+      L'AMF désigne l'Association des maires de France et des présidents d'intercommunalité.
+
+      Cybermalveillance.gouv.fr désigne la plateforme du Groupement d'Intérêt Public Action contre la cybermalveillance qui assiste les victimes et sensibilise aux risques numériques.
+
+      Le RGPD désigne le Règlement général sur la protection des données.
+
+      Le PRA désigne le Plan de reprise d'activité.
+
+      Le PCA désigne le Plan de continuité d'activité.
+
+      L'ANSSI désigne l'Agence nationale de sécurité des systèmes d'information.
+
+      L'ANCT désigne l'Agence nationale de la cohésion des territoires.
+
+      Le label ExpertCyber désigne une qualification permettant d'attester de l'expertise d'un prestataire en cybersécurité.
+
+      Le service 17Cyber désigne un dispositif d'assistance en ligne gratuit disponible vingt-quatre heures sur vingt-quatre et sept jours sur sept en cas d'incident.
+
+      L'hameçonnage désigne un leurre envoyé via un faux message, SMS ou appel téléphonique pour voler des informations personnelles ou professionnelles.
+
+      Le rançongiciel désigne une attaque par blocage de l'accès à des données pour réclamer le paiement d'une rançon.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET MÉTHODOLOGIE DE L'ÉTUDE deux mille vingt-six.
+
+   A. Objectifs de l'enquête et renouvellement municipal.
+
+      L'étude vise à évaluer les moyens et l'organisation informatiques des collectivités territoriales. Elle cherche également à mesurer la perception des cyberrisques et le niveau de préparation face aux incidents.
+
+      L'enquête identifie les freins à la sécurisation et les besoins prioritaires en matière d'accompagnement. Elle permet de comprendre les pratiques d'information et les recours aux différents interlocuteurs de la cybersécurité.
+
+      Cette quatrième vague intervient dans un contexte de renouvellement des équipes municipales suite aux élections de mars deux mille vingt-six. Les résultats permettent d'apprécier les perceptions en début de mandat.
+
+      Le renouvellement est marqué par le fait que soixante et onze pour cent des répondants déclarent une équipe municipale nouvelle ou différente de celle du mandat précédent. Près de vingt-neuf pour cent des répondants évoquent une équipe nouvellement élue pour un premier mandat.
+
+   B. Profil des répondants et échantillon représentatif.
+
+      L'enquête a été réalisée auprès d'un échantillon de deux mille huit cent trente élus et agents communaux en charge de l'informatique et de la sécurité. Les communes concernées ont moins de vingt-cinq mille habitants en France métropolitaine et dans les départements et régions d'Outre-Mer.
+
+      La structure de l'échantillon a fait l'objet d'un redressement a posteriori pour être représentative de la taille des communes françaises. Les communes de moins de trois cents habitants représentent trente-huit pour cent de l'échantillon redressé.
+
+      Les répondants affichent des profils variés selon l'organisation des collectivités. Les maires et leurs adjoints représentent quarante et un pour cent des répondants, tandis que le secrétariat de mairie constitue trente-deux pour cent de l'échantillon.
+
+      La taille des collectivités est un facteur structurant puisque soixante-douze pour cent des communes interrogées comptent moins de mille habitants. Les collectivités de plus de cinq mille habitants ne représentent que six pour cent de l'échantillon.
+
+   C. Méthodologie de l'étude OpinionWay.
+
+      L'étude a été conduite par OpinionWay pour Cybermalveillance.gouv.fr entre le vingt-six août et le vingt-neuf septembre deux mille vingt-six. Les interviews ont été réalisées via un questionnaire auto-administré en ligne sur système CAWI.
+
+      Le protocole respecte les procédures et les règles de la norme ISO vingt mille deux cent cinquante-deux. Les résultats doivent être interprétés en tenant compte des tests de significativité à quatre-vingt-quinze pour cent.
+
+      La marge d'incertitude pour l'échantillon de deux mille huit cent trente répondants se situe entre zéro virgule huit et un virgule huit points au plus. Le lien vers l'enquête a été diffusé par les membres collectivités de Cybermalveillance.gouv.fr.
+
+II. ÉTAT DES LIEUX DE LA PERCEPTION ET DE LA PROTECTION.
+
+   A. Évolution de la conscience des risques et de l'exposition.
+
+      La conscience des risques cyber progresse au sein des collectivités avec quarante-deux pour cent d'entre elles jugeant leur niveau d'exposition élevé en novembre deux mille vingt-six.
+
+      Cette perception de la forte exposition est en hausse de quatre points par rapport à l'année deux mille vingt-quatre.
+
+      La hausse de la perception du risque est particulièrement marquée chez les communes de trois cents à neuf cent quatre-vingt-dix-neuf habitants qui enregistrent une augmentation de dix points.
+
+      Les collectivités ayant déjà été victimes d'une attaque sont soixante-deux pour cent à considérer leur exposition comme élevée.
+
+      L'étude menée par OpinionWay montre que soixante-cinq pour cent des collectivités victimes d'une attaque en connaissent désormais la cause, l'hameçonnage étant la menace principale avec trente-huit pour cent.
+
+   B. Évaluation du niveau de protection par taille de commune.
+
+      Le niveau de protection perçu est très contrasté car trente-quatre pour cent des collectivités estiment que leur niveau de protection est faible.
+
+      Le sentiment d'être bien protégé augmente avec la taille de la commune, avec un taux de soixante-dix-sept pour cent de réponses positives pour les collectivités de plus de dix mille habitants.
+
+      À l'inverse, les communes de moins de mille habitants jugent plus souvent leur exposition élevée, avec une hausse de cinq points par rapport à deux mille vingt-quatre.
+
+      Les plus petites entités se perçoivent davantage en difficulté, avec quarante-six pour cent des communes de moins de trois cents habitants qui jugent leur protection bonne contre soixante-dix-sept pour cent pour les plus grandes.
+
+      Le décalage est important puisque cinquante-neuf pour cent des collectivités s'estiment insuffisamment préparées en cas d'attaque, contre cinquante-quatre pour cent en deux mille vingt-quatre.
+
+   C. Équipements de sécurité et dispositifs déployés.
+
+      La quasi-totalité des collectivités déclare avoir déployé au moins un dispositif de sécurité avec une moyenne de trois virgule sept équipements par collectivité.
+
+      Ce chiffre de trois virgule sept est en augmentation par rapport à la moyenne de trois virgule quatre enregistrée en deux mille vingt-quatre.
+
+      Les solutions les plus répandues restent l'antivirus avec quatre-vingt-cinq pour cent d'utilisation et les sauvegardes qui concernent quatre-vingt-un pour cent des répondants.
+
+      Les petites communes progressent sur des dispositifs plus avancés comme le gestionnaire de mots de passe utilisé par vingt-sept pour cent d'entre elles ou la double authentification qui atteint quinze pour cent.
+
+      Le nombre moyen de dispositifs de sécurité est de trois virgule cinq pour les communes de moins de mille habitants contre cinq virgule un pour les communes de plus de dix mille habitants.
+
+III. ANALYSE DES VULNÉRABILITÉS ET DES USAGES NUMÉRIQUES.
+
+   A. Typologie des menaces et causes des attaques.
+
+      Les principales menaces ayant touché les collectivités et les administrations en deux mille vingt-cinq sont le piratage de compte, l'hameçonnage et le rançongiciel.
+
+      Le piratage de compte consiste en la prise de contrôle d'un ou plusieurs comptes en ligne suite à un mot de passe trop simple ou un message frauduleux.
+
+      L'hameçonnage ou phishing est un leurre envoyé via un faux message, un SMS ou un appel téléphonique pour voler des informations personnelles ou professionnelles.
+
+      L'attaque de type rançongiciel ou ransomware vise à bloquer l'accès à des données pour réclamer le paiement d'une rançon.
+
+      Parmi les collectivités victimes d'une attaque, soixante-cinq pour cent en connaissent la cause, avec l'hameçonnage en tête à trente-huit pour cent suivi par la faille non corrigée à quinze pour cent.
+
+   B. Conséquences des incidents sur le service public.
+
+      Les cyberattaques entraînent une perturbation du fonctionnement de la collectivité, puisque plus d'un tiers des victimes citent une interruption de leurs activités et de leurs services.
+
+      Les atteintes aux données, qu'il s'agisse de vol ou de destruction, concernent près d'un quart des victimes d'incidents.
+
+      Une victime sur six déclare subir une perte financière suite à une attaque informatique.
+
+      Le risque cyber peut affecter directement la continuité du service public et l'image de la collectivité ou de ses élus : l'atteinte à l'image est une conséquence subie par onze pour cent des victimes.
+
+      La destruction ou le vol de données est la conséquence la plus redoutée, avec soixante-quinze pour cent des répondants qui l'expriment beaucoup.
+
+   C. Pratiques d'usages et porosité des équipements personnels.
+
+      Une grande porosité des usages est constatée avec soixante-cinq pour cent des collectivités qui reconnaissent avoir recours à leurs équipements personnels pour des besoins professionnels.
+
+      Le téléphone portable personnel est le support le plus fréquemment utilisé pour ces activités professionnelles avec un taux de quatre-vingt-treize pour cent.
+
+      L'utilisation de l'ordinateur personnel pour les activités de la collectivité concerne soixante-cinq pour cent des répondants, marquant une progression par rapport aux trente-neuf pour cent de deux mille vingt-quatre.
+
+      La messagerie internet personnelle est également utilisée par trente-deux pour cent des personnes pratiquant des usages mixtes.
+
+      Cette situation souligne l'importance des usages mixtes, particulièrement dans les petites collectivités, et pose la question de la séparation des environnements professionnels et privés.
+
+IV. FREINS ET CONTRAINTES À LA CYBERSÉCURITÉ.
+
+   A. Limites budgétaires et allocation des ressources.
+
+      La majorité des collectivités consacrent des moyens financiers très limités à l'informatique, puisque soixante-six pour cent d'entre elles allouent un budget annuel inférieur à cinq mille euros.
+
+      La part spécifiquement dédiée à la cybersécurité est extrêmement faible, avec soixante et onze pour cent des collectivités qui consacrent moins de mille euros à leur sécurité informatique.
+
+      Les décisions budgétaires ne semblent pas toujours dictées par la menace, car soixante-deux pour cent des répondants indiquent que la recrudescence des cyberattaques et des violations de données n'a pas influencé leurs arbitrages.
+
+      Seules seize pour cent des collectivités prévoient une hausse de leur budget de cybersécurité pour l'année prochaine, une tendance qui concerne surtout les communes de plus de cinq mille habitants.
+
+   B. Manque de connaissances et de ressources humaines.
+
+      Le manque de connaissances sur le sujet constitue le premier frein identifié par quarante-six pour cent des répondants pour atteindre un bon niveau de sécurité informatique, devant le manque de budget cité par quarante-deux pour cent.
+
+      Les collectivités font face à un manque de ressources humaines dédiées, un obstacle cité par trente-neuf pour cent des élus et agents interrogés.
+
+      Le manque de temps est également une contrainte majeure pour trente-quatre pour cent des collectivités, ce qui limite leur capacité à agir efficacement.
+
+      L'offre de solutions sur le marché est difficile à appréhender, puisque soixante-huit pour cent des collectivités admettent ne pas savoir si les outils disponibles sont adaptés à leurs besoins spécifiques.
+
+      Bien que les prestataires informatiques soient les interlocuteurs privilégiés pour près des deux tiers des répondants, quatre-vingt-trois pour cent de ceux qui y ont recours ignorent si leur prestataire est qualifié.
+
+   C. Difficultés de préparation et absence de procédures.
+
+      La préparation face aux incidents est jugée insuffisante par cinquante-neuf pour cent des collectivités, un chiffre en augmentation par rapport aux cinquante-quatre pour cent enregistrés en deux mille vingt-quatre.
+
+      Parmi les collectivités qui s'estiment insuffisamment préparées, soixante-seize pour cent ne disposent pas d'une procédure de réaction ou déclarent ne pas savoir s'il en existe une.
+
+      Dans ce groupe, quarante-quatre pour cent affirment ne pas avoir de procédure de réaction et trente-deux pour cent ne savent pas s'il en existe une.
+
+      Le renouvellement des équipes municipales en mars deux mille vingt-six, avec soixante et onze pour cent de nouveaux effectifs, peut accentuer la difficulté de gestion des risques et la connaissance des dispositifs en place.
+
+V. BESOINS D'ACCOMPAGNEMENT ET DE SENSIBILISATION.
+
+   A. État de la sensibilisation des élus et des agents.
+
+      La sensibilisation des élus et des agents est une réalité pour soixante et onze pour cent des répondants ayant bénéficié d'une action au cours des douze derniers mois.
+
+      Cependant, cette sensibilisation reste majoritairement ponctuelle puisque quarante pour cent des collectivités déclarent n'avoir reçu qu'une seule formation.
+
+      Le taux de sensibilisation est en recul par rapport à deux mille vingt-quatre qui affichait quarante-trois pour cent de sensibilisation ponctuelle.
+
+      Une proportion de vingt-neuf pour cent des répondants n'a bénéficié d'aucune action de sensibilisation au cours de l'année écoulée.
+
+      Les collectivités les plus importantes et celles qui se jugent bien préparées déclarent plus fréquemment avoir été sensibilisées.
+
+   B. Attentes prioritaires en matière de solutions et d'aide.
+
+      Les besoins exprimés par les collectivités sont variés et les attentes en matière de solutions techniques et d'équipements de sécurité arrivent en tête avec cinquante-cinq pour cent des demandes.
+
+      La sensibilisation des agents et des élus constitue une autre attente majeure pour cinquante-deux pour cent des répondants.
+
+      L'aide financière est également une priorité pour quarante-sept pour cent des collectivités interrogées.
+
+      Les demandes pour obtenir des diagnostics, des audits ou des conseils représentent une part importante des besoins exprimés.
+
+      Les besoins varient selon la taille des communes, les moins de trois cents habitants demandant prioritairement des outils de sécurisation.
+
+   C. Difficultés d'évaluation des offres du marché.
+
+      Près de sept collectivités sur dix ne se sentent pas en mesure d'évaluer si les solutions de cybersécurité disponibles sur le marché sont adaptées à leurs besoins.
+
+      Parmi les répondants qui estiment que les offres ne sont pas adaptées, soixante-deux pour cent pointent les coûts de mise en œuvre comme un obstacle.
+
+      Le manque de compréhension des offres est également un problème puisque quarante-cinq pour cent des avis défavorables mentionnent un vocabulaire trop technique.
+
+      Les coûts d'exploitation sont également mis en cause par treize pour cent des collectivités qui jugent les solutions inadaptées.
+
+      Enfin, cinquante et un pour cent des répondants estiment que les solutions ne sont pas adaptées en termes de compétences et de ressources humaines à affecter.
+
+VI. INTERLOCUTEURS ET GESTION DE LA SÉCURITÉ.
+
+   A. Rôle central des prestataires informatiques.
+
+      Les prestataires informatiques constituent les interlocuteurs privilégiés pour près des deux tiers des collectivités interrogées dans l'étude de novembre deux mille vingt-six.
+
+      Cette position dominante place ces acteurs au cœur du dispositif de soutien et d'information des communes face aux risques numériques.
+
+      Le recours à ces professionnels est essentiel pour les collectivités qui cherchent à s'informer ou à obtenir de l'aide sur le sujet de la sécurité informatique.
+
+      Toutefois, une part des répondants, soit dix pour cent, déclare ne se tourner vers aucun interlocuteur pour gérer ces enjeux.
+
+   B. Manque de visibilité sur les qualifications et labels.
+
+      Parmi les collectivités qui ont recours à un prestataire ou à une structure de mutualisation, quatre-vingt-trois pour cent ne savent pas si ce dernier est qualifié.
+
+      Seulement sept pour cent des répondants déclarent que leur prestataire bénéficie d'une labellisation ExpertCyber ou d'un visa de sécurité de l'ANSSI.
+
+      Ce déficit de visibilité sur les garanties offertes souligne l'importance de disposer d'outils d'orientation simples pour les élus et les agents.
+
+      L'étude met en évidence que les qualifications des professionnels restent largement méconnues malgré leur rôle central dans la gestion des systèmes.
+
+   C. Modes de gestion interne versus externalisation.
+
+      La gestion de la sécurité informatique est largement externalisée, puisque plus de sept collectivités sur dix y ont recours au moins en partie.
+
+      Plus de la moitié des collectivités externalisent même entièrement la gestion de leur sécurité informatique.
+
+      La gestion internalisée, qu'elle soit seule ou mixte, est beaucoup moins répandue et ne concerne que vingt-sept pour cent des répondants.
+
+      Les modalités d'organisation varient selon la taille des communes, avec une gestion combinant l'interne et l'externe plus fréquente chez les collectivités de plus de cinq mille habitants.
+
+      À l'inverse, les plus petites communes sont plus souvent dépourvues de toute gestion de la sécurité informatique ou l'ignorent.
+
+VII. GUIDE DE PRÉVENTION ET RESSOURCES POUR LES COMMUNES.
+
+   A. Actions prioritaires et réflexes de protection.
+
+      La commune doit impérativement choisir des mots de passe solides de douze caractères minimum, impossibles à deviner et différents pour chaque service utilisé. L'activation de la double authentification sur tous les services qui le permettent est également recommandée pour renforcer la sécurité des comptes.
+
+      Il est indispensable de réaliser des sauvegardes régulières des données sur un support qui reste déconnecté du réseau pour éviter leur destruction par des cybercriminels. La mise à jour fréquente de l'ensemble des équipements comme les ordinateurs, serveurs, téléphones et tablettes est une action essentielle pour corriger les failles de sécurité.
+
+      L'utilisation d'un antivirus régulièrement mis à jour contribue à protéger les équipements contre les menaces usuelles lors de la navigation ou de l'usage de clés USB. La commune doit également sensibiliser l'ensemble de ses collaborateurs pour qu'ils adoptent les bons réflexes face aux messages d'hameçonnage ou phishing.
+
+      Il est vivement recommandé que la cybersécurité soit portée par un élu, tel que le maire, un adjoint ou un conseiller municipal délégué. La commune doit rester vigilante face aux tentatives de phishing par mail ou SMS qui cherchent à dérober des informations sensibles ou à installer des programmes malveillants.
+
+   B. Protocole de réaction en cas de cyberattaque.
+
+      La première étape consiste à alerter immédiatement le support informatique ou le prestataire de la collectivité dès la détection d'un incident. L'élu doit ensuite isoler les systèmes attaqués en déconnectant la prise réseau du ou des serveurs compromis pour limiter l'étendue de l'attaque.
+
+      Il est crucial de préserver les preuves de l'attaque et de tenir un registre précis de tous les événements survenus durant l'incident. Le technicien doit ensuite identifier l'origine de l'attaque ainsi que son étendue pour mieux comprendre la situation.
+
+      La collectivité doit constituer une équipe de gestion de crise pour organiser la réponse de manière structurée. Les élus doivent également déposer plainte auprès de la police ou de la gendarmerie et notifier l'incident à la CNIL en cas de violation de données personnelles.
+
+      Enfin, la commune doit mettre en place des solutions de secours et gérer sa communication de manière maîtrisée. Une remise en service progressive et contrôlée des systèmes doit être effectuée après avoir tiré les enseignements de l'attaque pour définir de nouveaux plans d'action.
+
+   C. Services et outils d'assistance disponibles.
+
+      Pour se sensibiliser et se former, les agents et élus peuvent utiliser les ressources de Cybermalveillance.gouv.fr ou les outils d'e-sensibilisation comme SensCyber et SenCy-Crise. La plateforme CapCyber crises et collectivités propose également des exercices de simulation en ligne dédiés à la gestion de crise.
+
+      Pour sécuriser la commune, il est possible de faire appel à des prestataires labellisés Mon ExpertCyber ou d'accéder aux services et guides de l'ANSSI via MesServicesCyber. La Suite Territoriale offre également un ensemble de services numériques souverains et sécurisés pour les collectivités territoriales.
+
+      En cas d'incident, le service 17Cyber permet de bénéficier d'une assistance en ligne gratuite et disponible vingt-quatre heures sur vingt-quatre et sept jours sur sept. Pour les signalements techniques, le site du cert.ssi.gouv.fr est une ressource disponible pour contacter les experts.
+
+      L'accompagnement local peut être renforcé par les associations départementales des maires ou par les structures comme le Campus cyber national et territorial. Les collectivités peuvent aussi solliciter les CSIRT territoriaux ou les Opérateurs de Services Numériques comme Déclic pour obtenir de l'aide.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la prise de conscience accrue du risque avec une préparation réelle car si quarante-deux pour cent des collectivités jugent leur exposition élevée, cinquante-neuf pour cent estiment ne pas être suffisamment préparées en cas d'attaque.
+
+      Une nuance importante réside dans la corrélation entre la taille de la commune et sa maturité cyber puisque les collectivités de plus de cinq mille habitants disposent de plus de dispositifs de sécurité que les petites communes.
+
+      Il est crucial de distinguer la responsabilité de la cybersécurité qui est jugée collective par soixante-trois pour cent des répondants de la priorité réelle accordée à ce sujet qui ne figure pas au premier plan des préoccupations.
+
+      Attention à ne pas assimiler la présence de prestataires informatiques à une garantie d'expertise car quatre-vingt-trois pour cent de ceux qui y ont recours ignorent si leur prestataire est qualifié ou possède un label.
+
+      La confusion peut naître entre la sensibilisation et la mise en sécurité opérationnelle car si soixante et onze pour cent des répondants ont été sensibilisés, cela reste souvent une action ponctuelle et non une démarche régulière.
+
+EXEMPLES CITÉS.
+
+      L'étude réalisée par OpinionWay en novembre deux mille vingt-six montre que soixante et onze pour cent des équipes municipales ont été renouvelées suite aux élections de mars deux mille vingt-six.
+
+      En matière de budget, soixante et onze pour cent des collectivités consacrent moins de mille euros par an à la cybersécurité.
+
+      Parmi les victimes d'attaques, trente-huit pour cent identifient l'hameçonnage comme cause principale suivie par la faille non corrigée qui concerne quinze pour cent des cas.
+
+      Le recours aux équipements personnels pour des besoins professionnels concerne soixante-cinq pour cent des collectivités ce qui représente une hausse de huit points par rapport aux cinquante-sept pour cent de deux mille vingt-quatre.
+
+      Le nombre moyen de dispositifs de sécurité déclarés par les collectivités est passé de trois virgule quatre en deux mille vingt-quatre à trois virgule sept en deux mille vingt-six.

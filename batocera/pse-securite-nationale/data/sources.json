@@ -2341,5 +2341,119 @@
    "pages": 12,
    "taille": 483054
   }
+ ],
+ "03-1580 ANSSI, NSA et NCSC - IA, cryptanalyse et accélération de la transition post-quantique (2026)": [
+  {
+   "fichier": "source/web-anssi-avis-ia-crypto.pdf",
+   "titre": "ANSSI - Avis sur les avancées permises par l'IA et leur impact sur la cryptographie",
+   "pages": 2,
+   "taille": 39959,
+   "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+  },
+  {
+   "fichier": "source/web-nsa-pqc-advisory.pdf",
+   "titre": "NSA - Press release on AI advances and post-quantum cryptography",
+   "pages": 1,
+   "taille": 36264,
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/"
+  },
+  {
+   "fichier": "source/web-cisa-joint-statement.pdf",
+   "titre": "CISA - Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+   "pages": 2,
+   "taille": 39415,
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+  },
+  {
+   "fichier": "source/web-cirg-statement-1.pdf",
+   "titre": "CIRG - Statement 1",
+   "pages": 2,
+   "taille": 35410,
+   "url": "https://cirg.org/statements/1/"
+  },
+  {
+   "fichier": "source/web-ncsc-pqc-statement.pdf",
+   "titre": "NCSC - Statement on AI and post-quantum cryptography",
+   "pages": 2,
+   "taille": 35743,
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+  },
+  {
+   "fichier": "source/web-ncsc-pqc-urgent.pdf",
+   "titre": "NCSC - Post-quantum migration is urgent",
+   "pages": 2,
+   "taille": 35606,
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+  },
+  {
+   "fichier": "source/web-ncsc-crypto-agility.pdf",
+   "titre": "NCSC - Crypto-agility",
+   "pages": 3,
+   "taille": 39502,
+   "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+  },
+  {
+   "fichier": "source/web-enisa-ai-pqc.pdf",
+   "titre": "ENISA - Impact of AI on post-quantum cryptography",
+   "pages": 2,
+   "taille": 39377,
+   "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography"
+  }
+ ],
+ "03-1590 NCSC - IA et intrusion informatique, capacités offensives et attaques agentiques (2026)": [
+  {
+   "fichier": "source/ncsc-ai-cyber-intrusion.pdf",
+   "titre": "NCSC - Artificial intelligence and cyber intrusion (rapport, novembre 2026)",
+   "pages": 5,
+   "taille": 411356,
+   "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion"
+  },
+  {
+   "fichier": "source/ncsc-step-change-ai-offensive.pdf",
+   "titre": "NCSC - Major step change in AI's offensive cyber capability demands response (décembre 2026)",
+   "pages": 3,
+   "taille": 55577,
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+  },
+  {
+   "fichier": "source/web-ncsc-agentic-attacks.pdf",
+   "titre": "NCSC - Agentic attacks",
+   "pages": 4,
+   "taille": 47906,
+   "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+  },
+  {
+   "fichier": "source/web-ncsc-uk-ai-attacks-cni.pdf",
+   "titre": "NCSC - AI attacks on UK critical national infrastructure",
+   "pages": 3,
+   "taille": 41669,
+   "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years"
+  }
+ ],
+ "03-1600 Cybermalveillance et AMF - Maturité cyber des collectivités 2026 et mémento des communes rurales": [
+  {
+   "fichier": "source/cybermalv-cp-4e-etude.pdf",
+   "titre": "Cybermalveillance.gouv.fr - Communiqué de presse, 4e étude sur la maturité cyber des collectivités (novembre 2026)",
+   "pages": 3,
+   "taille": 184788
+  },
+  {
+   "fichier": "source/cybermalv-opinionway-elus-2026.pdf",
+   "titre": "OpinionWay pour Cybermalveillance.gouv.fr - Étude auprès des élus des collectivités (2026)",
+   "pages": 51,
+   "taille": 3208820
+  },
+  {
+   "fichier": "source/cybermalv-infographie-2026.pdf",
+   "titre": "Cybermalveillance.gouv.fr - Infographie maturité cyber des collectivités (2026)",
+   "pages": 2,
+   "taille": 259267
+  },
+  {
+   "fichier": "source/cybermalv-memento-amf.pdf",
+   "titre": "Cybermalveillance.gouv.fr et AMF - Mémento cybersécurité des communes rurales (2026)",
+   "pages": 12,
+   "taille": 1317291
+  }
  ]
 }

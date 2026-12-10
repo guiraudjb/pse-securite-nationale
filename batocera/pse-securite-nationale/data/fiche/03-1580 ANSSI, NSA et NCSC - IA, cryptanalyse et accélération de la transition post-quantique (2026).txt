@@ -1,0 +1,277 @@
+ANALYSE DES AVANCÉES DE L'IA EN CRYPTANALYSE ET STRATÉGIES DE TRANSITION VERS LA CRYPTOGRAPHIE POST-QUANTIQUE.
+
+LEXIQUE COMPLET.
+
+      L'ANSSI désigne l'Agence nationale de la sécurité des systèmes d'information qui émet des avis et des recommandations sur la cryptographie.
+
+      Le PQC désigne la cryptographie post-quantique, qui regroupe les mécanismes cryptographiques conçus pour être sécurisés contre les attaques des futurs ordinateurs quantiques.
+
+      La crypto-agilité désigne la capacité d'un système ou d'un équipement à modifier ses mécanismes cryptographiques au cours de sa durée de vie sans interrompre ses opérations.
+
+      Le NIST désigne le National Institute of Standards and Technology qui a établi des standards comme ML-KEM, ML-DSA et FN-DSA.
+
+      L'hybridation désigne le recours à la combinaison de mécanismes cryptographiques éprouvés avec des mécanismes post-quantiques pour diversifier les hypothèses de sécurité.
+
+      L'IA désigne l'intelligence artificielle, que les textes américains de décembre deux mille vingt-six désignent par le sigle SI, et dont les modèles dits de frontière peuvent influencer la cryptanalyse.
+
+      Le CIRG désigne le Cryptography Incident Review Group qui a analysé les résultats d'Anthropic et publié des recommandations techniques.
+
+      L'ENISA désigne l'Agence de l'Union européenne pour la cybersécurité qui surveille l'impact de l'IA sur la robustesse des algorithmes post-quantiques.
+
+      Le NCSC désigne le National Cyber Security Centre qui conseille les organisations sur les calendriers de migration vers la cryptographie post-quantique.
+
+      La NSA désigne la National Security Agency qui conseille une transition immédiate vers la cryptographie post-quantique pour protéger les systèmes de sécurité nationale.
+
+      Le CNSA deux virgule zéro désigne le Commercial National Security Algorithm Suite deux virgule zéro que les propriétaires de systèmes de sécurité nationale doivent prioriser.
+
+      L'ONCD désigne l'Office of the National Cyber Director qui a publié une déclaration conjointe avec la NSA et la CISA le 02/12/2026.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE DES RÉCENTES AVANCÉES MATHÉMATIQUES ET DE L'IA.
+
+   A. Impact des modèles d'IA de pointe sur la résolution de problèmes mathématiques.
+
+      Les modèles d'IA de pointe, appelés modèles SI de frontière dans la déclaration conjointe américaine, ont démontré une capacité spectaculaire à résoudre des problèmes mathématiques complexes et auparavant non résolus.
+
+      Ces avancées technologiques rapides transforment le domaine des mathématiques et ont des implications directes sur la sécurité des systèmes cryptographiques utilisés pour protéger les communications.
+
+      L'évolution de ces modèles de frontière représente une menace potentielle pour la cryptographie, parallèlement aux préoccupations liées à l'émergence de l'ordinateur quantique.
+
+      Les autorités comme l'ONCD, la NSA et la CISA soulignent que ces capacités de résolution de problèmes peuvent affaiblir les mécanismes de sécurité numérique actuels.
+
+   B. Nature des découvertes d'Anthropic sur les réseaux euclidiens.
+
+      Le premier décembre deux mille vingt-six, la société Anthropic a publié sur GitHub quatre articles concernant la cryptographie fondée sur les réseaux euclidiens.
+
+      Ces travaux présentent une attaque dite galactique quantique qui est d'ordre théorique et ne présente pas d'implication pratique immédiate.
+
+      Concrètement, cette attaque nécessite plus de deux puissance mille opérations quantiques, ce qui est bien plus coûteux que les meilleures attaques actuelles de la littérature.
+
+      Bien que l'attaque soit asymptotique et exploite la structure algébrique des réseaux, elle ne compromet pas les standards du NIST comme ML-KEM ou ML-DSA.
+
+      Cette approche novatrice utilisant de nouveaux outils mathématiques constitue néanmoins une base pour de futures améliorations en cryptanalyse.
+
+   C. Distinction entre réseaux structurés et non structurés.
+
+      Les standards du NIST tels que ML-KEM, ML-DSA et FN-DSA reposent sur une classe de réseaux euclidiens dits structurés.
+
+      À l'inverse, le standard ISO FrodoKEM utilise des réseaux euclidiens sans structure particulière, que l'on qualifie de réseaux non structurés.
+
+      Selon le CIRG, la portée de l'attaque sur les réseaux structurés est asymptotique : si ces standards étaient agrandis d'une certaine manière, leur sécurité quantique augmenterait plus lentement que prévu, mais ML-KEM et ML-DSA augmentent leur niveau de sécurité autrement, en gardant fixe la dimension visée.
+
+      En revanche, les travaux d'Anthropic sur les réseaux non structurés sont perçus comme positifs car ils renforcent la confiance dans la difficulté des problèmes mathématiques associés.
+
+      Les cryptographes considèrent que les systèmes basés sur des réseaux non structurés offrent potentiellement moins de voies d'attaque que les réseaux structurés.
+
+II. ÉVALUATION TECHNIQUE DES RISQUES ET DE LA MENACE.
+
+   A. Analyse de l'attaque galactique quantique sur les standards NIST.
+
+      L'entreprise Anthropic a publié le premier décembre deux mille vingt-six quatre articles concernant la cryptographie fondée sur les réseaux euclidiens.
+
+      Ces recherches portent sur une attaque qualifiée de galactique quantique visant les réseaux euclidiens dits structurés.
+
+      Cette classe de réseaux constitue la base des standards du NIST nommés ML-KEM, ML-DSA et FN-DSA.
+
+      L'algorithme d'attaque exploite la structure algébrique utilisée dans ces standards pour réduire l'efficacité de la sécurité quantique par rapport aux attentes.
+
+      Cet effet est seulement asymptotique : il concernerait des standards agrandis d'une manière que ML-KEM et ML-DSA n'utilisent pas.
+
+   B. Implications théoriques versus faisabilité pratique immédiate.
+
+      L'attaque requiert plus de deux puissance mille opérations quantiques pour être réalisée.
+
+      À titre de comparaison, le nombre d'électrons dans l'univers est estimé à deux puissance deux cent cinquante-six.
+
+      Ces résultats n'ont pas d'implication pratique immédiate car l'attaque est beaucoup plus coûteuse que les meilleures méthodes actuelles.
+
+      L'attaque ne parvient pas à compromettre les paramètres utilisés par les standards post-quantiques du NIST.
+
+      Néanmoins, l'approche novatrice constitue une base pour de futures améliorations de la cryptanalyse.
+
+   C. Renforcement de la confiance dans les réseaux non structurés.
+
+      Les autres travaux d'Anthropic concernent les réseaux euclidiens sans structure particulière.
+
+      Ces recherches constituent des résultats positifs sur la difficulté des problèmes mathématiques liés aux réseaux non structurés.
+
+      Le standard ISO FrodoKEM utilise précisément cette classe de réseaux sans structure particulière.
+
+      La confiance dans la difficulté des problèmes liés aux réseaux non structurés s'en voit renforcée par ces conclusions.
+
+      L'ANSSI partage les conclusions techniques du groupe CIRG qui confirment la solidité de ces mécanismes.
+
+III. RECOMMANDATIONS STRATÉGIQUES DES AGENCES DE CYBERSÉCURITÉ.
+
+   A. Priorisation de la transition post-quantique et hybride.
+
+      Les organisations doivent accorder un haut niveau de priorité à la transition post-quantique de leurs produits et systèmes en anticipant les actions concrètes avec les standards disponibles.
+
+      L'ANSSI recommande notamment d'avoir migré l'ensemble des systèmes sensibles vers la cryptographie post-quantique d'ici fin deux mille trente.
+
+      La prise en compte de la menace quantique sera imposée dans les exigences de qualification de l'ANSSI dès deux mille vingt-sept pour les produits les plus critiques et à compter de deux mille vingt-huit pour les autres produits.
+
+      L'utilisation de l'hybridation entre des mécanismes cryptographiques éprouvés et des mécanismes post-quantiques standardisés est préconisée pour minimiser le risque de régression de sécurité.
+
+      Le NCSC conseille de poursuivre la migration en se concentrant sur une échéance de deux mille trente et un pour la migration des systèmes et services de haute priorité.
+
+      La NSA conseille aux propriétaires de systèmes de sécurité nationale d'accélérer immédiatement la transition pour protéger les informations sensibles contre les capacités de décryptage futures.
+
+   B. Importance de la crypto-agilité pour la pérennité des systèmes.
+
+      La crypto-agilité est définie comme la capacité à modifier les mécanismes cryptographiques mis en œuvre par les équipements et systèmes au cours de leur durée de vie.
+
+      Elle permet notamment de remplacer un mécanisme cryptographique par un autre en cas de nécessité, comme l'indique l'ANSSI.
+
+      Le NCSC précise que la crypto-agilité consiste à pouvoir adopter de nouveaux algorithmes et à cesser d'utiliser les plus faibles sans interrompre les opérations.
+
+      L'ENISA recommande aux fournisseurs de technologies de l'information et de la communication d'investir dans la mise en œuvre de la crypto-agilité pour permettre une adaptation continue.
+
+      L'adoption de protocoles standardisés permettant la négociation des algorithmes et l'utilisation de bibliothèques cryptographiques mises à jour est un levier pour améliorer cette agilité.
+
+      La NSA souligne que les signatures de firmware et les racines de confiance matérielles présentent des défis particuliers car elles peuvent être difficiles à mettre à jour après l'acquisition.
+
+   C. Adoption de paramètres de sécurité élevés et de standards diversifiés.
+
+      Les organisations sont encouragées à choisir des jeux de paramètres du plus haut niveau de sécurité possible pour leurs systèmes.
+
+      L'ANSSI recommande d'encourager l'adoption de standards cryptographiques dont la sécurité repose sur des problèmes mathématiques difficiles et variés.
+
+      Le NCSC suggère d'adopter des profils de cryptographie post-quantique pour le protocole TLS afin de renforcer la sécurité des communications.
+
+      L'utilisation de l'hybridation permet de diversifier les hypothèses sur lesquelles repose la sécurité des mécanismes en combinant plusieurs méthodes ou algorithmes.
+
+      Anthropic et le CIRG soulignent que les standards comme ML-KEM et ML-DSA reposent sur des réseaux euclidiens structurés, tandis que le standard ISO FrodoKEM utilise des réseaux non structurés.
+
+      Anthropic recommande à NIST et aux autres organismes de prioriser la standardisation de systèmes de cryptographie à clé publique basés sur des conceptions diverses, même si cela se fait au détriment de l'efficacité.
+
+IV. CALENDRIER ET OBLIGATIONS DE LA TRANSITION POST-QUANTIQUE.
+
+   A. Échéances de migration pour les systèmes sensibles et critiques.
+
+      L'ANSSI recommande que l'ensemble des systèmes sensibles ait migré vers la cryptographie post-quantique d'ici fin deux mille trente.
+
+      Il est précisé qu'aucun système ou produit ne devrait être déployé au-delà de cette date de deux mille trente sans intégrer de PQC.
+
+      Le NCSC conseille aux organisations de se concentrer sur la migration des systèmes et services à haute priorité d'ici le premier janvier deux mille trente et un.
+
+      Les organisations doivent intégrer ces échéances dans leurs plans d'affaires afin de garantir l'investissement nécessaire à cette transition.
+
+   B. Exigences de qualification de l'ANSSI et recommandations du NCSC.
+
+      La prise en compte de la menace quantique sera imposée dans les exigences de qualification de l'ANSSI dès l'année deux mille vingt-sept pour les produits les plus critiques.
+
+      À compter de l'année deux mille vingt-huit, ces mêmes exigences de prise en compte de la menace quantique s'étendront aux autres produits.
+
+      Le NCSC souligne l'importance de respecter les calendriers de migration pour protéger les données de haute valeur et les systèmes critiques.
+
+      Les organisations doivent également adopter les profils PQC recommandés par le NCSC pour le protocole TLS afin de renforcer leur sécurité.
+
+   C. Rôle des gouvernements et des entreprises de l'IA de pointe.
+
+      Les entreprises d'IA de pointe ont collaboré avec le gouvernement des États-Unis pour divulguer de manière responsable des découvertes impactant la sécurité de certains systèmes cryptographiques.
+
+      L'administration américaine a accéléré l'effort de transition grâce à l'ordre exécutif quatorze mille quatre cent douze intitulé Securing the Nation Against Advanced Cryptographic Attacks.
+
+      Le gouvernement américain travaille en partenariat avec les développeurs d'IA, appelés développeurs de SI dans la déclaration, les fournisseurs de cloud et les fabricants de semi-conducteurs pour durcir les écosystèmes numériques.
+
+      Les entreprises d'IA de pointe sont encouragées à collaborer avec la communauté cryptographique pour évaluer les systèmes actuels et futurs.
+
+      L'ENISA recommande aux fournisseurs de technologies de l'information et de la communication d'investir dans la mise en œuvre de la crypto-agilité.
+
+V. MESURES OPÉRATIONNELLES POUR LES ORGANISATIONS.
+
+   A. Inventaire des dépendances cryptographiques et gestion des risques.
+
+      Les organisations doivent réaliser un inventaire complet de leurs dépendances cryptographiques incluant les algorithmes de clé publique, les signatures numériques et les mécanismes de validation de firmware.
+
+      Cette démarche peut s'appuyer sur l'utilisation de Cryptographic Bills of Materials ou d'autres méthodes pour cartographier précisément les dépendances de la chaîne d'approvisionnement cryptographique.
+
+      Il est nécessaire d'évaluer les risques associés à ces dépendances pour trier et implémenter les mesures de protection de manière efficace.
+
+      L'ANSSI recommande de prioriser la transition vers une cryptographie post-quantique et hybride afin de minimiser les risques de régression de sécurité.
+
+      Le suivi et le signalement des systèmes vulnérables à la menace quantique doivent être effectués conformément aux exigences applicables.
+
+   B. Sécurisation des signatures de firmware et des racines de confiance.
+
+      Les signatures de firmware et les racines de confiance matérielles constituent des défis majeurs car leurs algorithmes cryptographiques peuvent être difficiles à mettre à jour.
+
+      L'échec de la mise en œuvre de protections résistantes au quantique lors de l'acquisition peut créer des vulnérabilités persistantes.
+
+      Les organisations doivent accorder une priorité absolue à la mise en œuvre de signatures de firmware et de racines de confiance résistantes au quantique.
+
+      Il est impératif de spécifier les exigences du CNSA deux virgule zéro lors des acquisitions et de privilégier les produits ayant reçu les validations appropriées.
+
+   C. Planification de la modernisation du matériel et des infrastructures.
+
+      Les organisations doivent élaborer des plans de modernisation pour les équipements déjà déployés, ce qui peut inclure le remplacement du matériel lorsque cela est nécessaire.
+
+      La conception de systèmes crypto-agiles est essentielle pour permettre le remplacement rapide d'un mécanisme cryptographique par un autre au cours de sa durée de vie.
+
+      Cette agilité nécessite de prévoir des capacités suffisantes en termes de puissance de calcul, de mémoire et de capacité pour les futures mises à jour d'algorithmes.
+
+      L'ANSSI préconise que l'ensemble des systèmes sensibles ait migré vers la cryptographie post-quantique d'ici fin deux mille trente.
+
+      La prise en compte de la menace quantique sera imposée dans les exigences de qualification de l'ANSSI dès deux mille vingt-sept pour les produits les plus critiques et à compter de deux mille vingt-huit pour les autres produits.
+
+VI. APPROCHE EUROPÉENNE ET COOPÉRATION INTERNATIONALE.
+
+   A. Positionnement de l'ENISA sur la résilience et la robustesse.
+
+      L'ENISA surveille activement les développements liés à l'IA de pointe et leur impact potentiel sur la robustesse de certaines catégories d'algorithmes post-quantiques.
+
+      L'agence préconise une approche basée sur le risque pour permettre aux fournisseurs de technologies de l'information et de la communication d'ajuster continuellement leurs méthodes et systèmes.
+
+      L'accent est mis sur la nécessité de poursuivre les recherches visant à promouvoir la résilience et la robustesse des algorithmes de chiffrement, y compris ceux qui sont post-quantiques.
+
+      L'ENISA recommande l'adoption de la crypto-agilité pour que les systèmes puissent changer facilement d'algorithme de chiffrement ou de longueur de clé en cas de nécessité.
+
+      L'agence souligne que la compréhension des risques est indispensable pour se préparer, se défendre et s'organiser face à l'accélération des capacités de rupture de la cryptographie.
+
+   B. Promotion de l'hybridation et des mécanismes de certification.
+
+      L'hybridation cryptographique consistant à combiner deux ou plusieurs méthodes ou algorithmes est recommandée pour bénéficier des forces de chaque mécanisme tout en réduisant les risques liés à un algorithme unique.
+
+      L'ENISA travaille avec la Commission européenne et les États membres de l'UE pour aligner les mécanismes cryptographiques convenus sous le groupe européen de certification de la cybersécurité.
+
+      Cette préparation à l'ère post-quantique s'inscrit en conformité avec les dispositions de l'acte sur la cybersécurité et les efforts de normalisation en cours.
+
+      L'agence encourage la cartographie des dépendances cryptographiques par le biais de listes de composants cryptographiques ou d'autres moyens pour assurer une meilleure préparation.
+
+      La promotion de la maturité de la cryptographie post-quantique doit passer par l'utilisation de feuilles de route de migration et une attention particulière à la chaîne d'approvisionnement cryptographique.
+
+   C. Coordination entre les secteurs public et privé pour la sécurité numérique.
+
+      L'ENISA soutient les recommandations des autorités nationales pour renforcer la résilience face aux avancées mondiales de la puissance de calcul.
+
+      La coordination internationale est illustrée par les efforts de l'UE pour aligner les standards et les mécanismes de certification entre les États membres.
+
+      Les acteurs de la sécurité numérique doivent être capables de répondre aux évolutions rapides des capacités de l'IA pour protéger les infrastructures critiques.
+
+      L'approche européenne vise à garantir que les systèmes sont développés de manière à pouvoir s'adapter de façon sécurisée et continue aux nouvelles menaces.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'attaque théorique d'Anthropic avec une menace immédiate car elle est qualifiée de galactique.
+
+      L'attaque ne remet pas en cause la sécurité des standards du NIST comme ML-KEM ou ML-DSA : son effet est asymptotique et ne vaut que pour une manière de les agrandir qu'ils n'utilisent pas.
+
+      Il est crucial de distinguer les réseaux euclidiens structurés qui sont visés par l'attaque des réseaux non structurés dont la sécurité est renforcée.
+
+      La crypto-agilité ne doit pas être vue comme une option binaire mais comme un spectre permettant de modifier les mécanismes au cours de leur vie.
+
+      L'hybridation est une mesure de précaution recommandée pour combiner des mécanismes éprouvés et des mécanismes post-quantiques afin de diversifier les hypothèses de sécurité.
+
+EXEMPLES CITÉS.
+
+      L'attaque d'Anthropic nécessite plus de deux puissance mille opérations quantiques ce qui est colossal par rapport aux deux puissance deux cent cinquante-six électrons de l'univers.
+
+      L'ANSSI recommande de migrer l'ensemble des systèmes sensibles vers la cryptographie post-quantique d'ici fin deux mille trente.
+
+      La menace quantique sera imposée dans les exigences de qualification de l'ANSSI dès deux mille vingt-sept pour les produits les plus critiques.
+
+      Le NCSC conseille aux organisations de se concentrer sur une migration des systèmes prioritaires d'ici le premier janvier deux mille trente et un.
+
+      L'administration américaine a signé l'Executive Order quatorze mille quatre cent douze pour accélérer la préparation à la cryptographie post-quantique.

@@ -1,0 +1,53 @@
+TITRE : Crypto-Agilité Riddim
+
+[Intro]
+Écoute le rythme de la transition,
+Prépare tes systèmes pour la nouvelle dimension.
+
+[Couplet 1]
+L'IA de frontière devient un défi mathématique,
+Anthropic a publié des articles très théoriques.
+Une attaque galactique quantique sur les réseaux structurés,
+Mais les standards du NIST ne sont pas encore menacés.
+ML-KEM et ML-DSA restent bien en sécurité,
+Car l'attaque demande deux puissance mille opérations pour exister.
+C'est asymptotique et bien plus coûteux que l'univers,
+Face aux deux puissance deux cent cinquante-six électrons de la terre.
+
+[Refrain]
+PQC et hybridation, c'est la solution,
+Pour protéger nos données et notre nation.
+Crypto-agilité pour ne jamais s'arrêter,
+Vers deux mille trente, il faut migrer.
+
+[Couplet 2]
+L'ANSSI impose la menace dès deux mille vingt-sept,
+Pour les produits critiques, c'est le nouveau règlement.
+En deux mille vingt-huit, cela s'étend aux autres aussi,
+Pour que les systèmes sensibles soient tous sécurisés d'ici fin deux mille trente.
+Le NCSC vise le premier janvier deux mille trente et un,
+Pour les services de haute priorité, c'est le bon chemin.
+La NSA veut une transition immédiate et sans délai,
+Avec le CNSA deux virgule zéro, pour les systèmes de sécurité.
+
+[Refrain]
+PQC et hybridation, c'est la solution,
+Pour protéger nos données et notre nation.
+Crypto-agilité pour ne jamais s'arrêter,
+Vers deux mille trente, il faut migrer.
+
+[Pont]
+Fais l'inventaire de tes dépendances cryptographiques,
+Utilise des Cryptographic Bills of Materials, c'est stratégique.
+Sécurise le firmware et les racines de confiance,
+Pour éviter des vulnérabilités en toute circonstance.
+
+[Refrain final]
+PQC et hybridation, c'est la solution,
+Pour protéger nos données et notre nation.
+Crypto-agilité pour ne jamais s'arrêter,
+Vers deux mille trente, il faut migrer.
+
+[Outro]
+L'ENISA et l'ONCD surveillent le futur,
+La cybersécurité est un rempart qui dure.

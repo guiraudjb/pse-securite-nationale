@@ -162,5 +162,8 @@
     "03-1540 ENISA - Développement logiciel assisté par IA, avis technique (2026).csv",
     "03-1550 ENISA - Usage sûr des gestionnaires de paquets (2026).csv",
     "03-1560 OWASP - Top 10 des applications agentiques et sécurité des serveurs MCP (2026).csv",
-    "03-1570 CIANum - Les IA à l'heure de la vague agentique (2026).csv"
+    "03-1570 CIANum - Les IA à l'heure de la vague agentique (2026).csv",
+    "03-1580 ANSSI, NSA et NCSC - IA, cryptanalyse et accélération de la transition post-quantique (2026).csv",
+    "03-1590 NCSC - IA et intrusion informatique, capacités offensives et attaques agentiques (2026).csv",
+    "03-1600 Cybermalveillance et AMF - Maturité cyber des collectivités 2026 et mémento des communes rurales.csv"
 ]
