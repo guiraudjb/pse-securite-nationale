@@ -2455,5 +2455,104 @@
    "pages": 12,
    "taille": 1317291
   }
+ ],
+ "03-1610 INESIA - Feuille de route 2026-2027 et évaluation de l'IA pour la sécurité nationale (2026)": [
+  {
+   "fichier": "source/inesia-cp-fr.pdf",
+   "titre": "SGDSN / INESIA - Communiqué de presse, journée Évaluation et sécurité de l'IA (décembre 2026)",
+   "pages": 5,
+   "taille": 157888,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/20261204_CP%20INESIA_FR.pdf"
+  },
+  {
+   "fichier": "source/inesia-feuille-de-route-2026-2027.pdf",
+   "titre": "INESIA - Feuille de route 2026-2027 (12 février 2026)",
+   "pages": 36,
+   "taille": 2023236,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Nos_missions/Feuille%20de%20route%20INESIA%202026-2027.pdf"
+  },
+  {
+   "fichier": "source/inesia-national-security.pdf",
+   "titre": "INESIA - Evaluating AI for national security (7 décembre 2026, en anglais)",
+   "pages": 28,
+   "taille": 425234,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Evaluating%20AI%20for%20national%20security_0.pdf"
+  },
+  {
+   "fichier": "source/web-sgdsn-journee-inesia.pdf",
+   "titre": "SGDSN - Journée évaluation et sécurité de l'IA (INESIA, 07/12/2026)",
+   "pages": 1,
+   "taille": 36273,
+   "url": "https://www.sgdsn.gouv.fr/publications/journee-evaluation-et-securite-de-lia"
+  }
+ ],
+ "03-1615 ANSSI, Inria et PEReN - Évaluer l'IA en cybersécurité et compétences cyber d'agents IA par des défis CTF (2026)": [
+  {
+   "fichier": "source/inesia-cybersecurity.pdf",
+   "titre": "INESIA (ANSSI, Inria, PEReN) - Evaluating AI in cybersecurity (7 décembre 2026, en anglais)",
+   "pages": 36,
+   "taille": 1179325,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Evaluating%20AI%20in%20cybersecurity.pdf"
+  },
+  {
+   "fichier": "source/inesia-ctf.pdf",
+   "titre": "INESIA (PEReN, ANSSI) - Évaluation des compétences cyber d'agents IA par des défis Capture The Flag (7 décembre 2026, en anglais)",
+   "pages": 40,
+   "taille": 6769222,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/CTF%20evaluation_0.pdf"
+  }
+ ],
+ "03-1620 INESIA et Viginum - Audit du comportement des modèles de langage, récits, limite du refus et TrackLLM (2026)": [
+  {
+   "fichier": "source/inesia-narratives.pdf",
+   "titre": "INESIA (Viginum) - Auditing LLM orientation toward specific narratives (7 décembre 2026, en anglais)",
+   "pages": 52,
+   "taille": 1621516,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Auditing%20LLM%20specific%20narratives.pdf"
+  },
+  {
+   "fichier": "source/inesia-refusal.pdf",
+   "titre": "INESIA - Where does a language model draw the line of refusal? (7 décembre 2026, en anglais)",
+   "pages": 16,
+   "taille": 841902,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/Line%20of%20refusal.pdf"
+  },
+  {
+   "fichier": "source/inesia-trackllm.pdf",
+   "titre": "INESIA - TrackLLM, observatoire des changements de comportement des modèles en ligne (7 décembre 2026, en anglais)",
+   "pages": 12,
+   "taille": 642730,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/TrackLLM.pdf"
+  }
+ ],
+ "03-1630 Viginum - Présidentielle 2027 et créateurs de contenus, guides de sensibilisation à la menace informationnelle (2026)": [
+  {
+   "fichier": "source/viginum-pr27.pdf",
+   "titre": "Viginum - Guide de sensibilisation, protéger le débat public numérique durant l'élection présidentielle 2027 (novembre 2026)",
+   "pages": 25,
+   "taille": 9353523,
+   "url": "https://www.sgdsn.gouv.fr/files/files/viginum/Publications/VIGINUM_Guide_Sensibilisation_PR27.pdf"
+  },
+  {
+   "fichier": "source/viginum-createurs.pdf",
+   "titre": "Viginum et Paris Creator Week - Influence et ingérence, les bons réflexes pour ne pas se faire manipuler (novembre 2026)",
+   "pages": 18,
+   "taille": 14384297,
+   "url": "https://www.sgdsn.gouv.fr/files/files/viginum/Publications/VIGINUM_PCW_Guide_Sensibilisation_Creator_Economy.pdf"
+  },
+  {
+   "fichier": "source/web-viginum-pr27-page.pdf",
+   "titre": "SGDSN / Viginum - Protéger le débat public numérique durant l'élection présidentielle 2027",
+   "pages": 1,
+   "taille": 34962,
+   "url": "https://www.sgdsn.gouv.fr/viginum/publications/proteger-le-debat-public-numerique-durant-lelection-presidentielle-2027"
+  },
+  {
+   "fichier": "source/web-viginum-createurs-page.pdf",
+   "titre": "SGDSN / Viginum - Créateurs de contenus, les bons réflexes pour ne pas se faire manipuler",
+   "pages": 1,
+   "taille": 34290,
+   "url": "https://www.sgdsn.gouv.fr/viginum/publications/createurs-de-contenus-les-bons-reflexes-pour-ne-pas-se-faire-manipuler"
+  }
  ]
 }

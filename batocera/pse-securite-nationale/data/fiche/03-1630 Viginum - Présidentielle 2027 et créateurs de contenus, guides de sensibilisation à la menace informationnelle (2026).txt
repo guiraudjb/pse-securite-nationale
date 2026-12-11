@@ -1,0 +1,251 @@
+GUIDE DE SENSIBILISATION AUX INGÉRENCES NUMÉRIQUES ÉTRANGÈRES ET À LA MANIPULATION DE L'INFORMATION.
+
+LEXIQUE COMPLET.
+
+      VIGINUM désigne le service de vigilance et de protection contre les ingérences numériques étrangères rattaché au Secrétariat général de la défense et de la sécurité nationale.
+
+      L'ingérence numérique étrangère désigne une opération de manipulation de l'information impliquant des acteurs étrangers et utilisant des moyens inauthentiques ou coordonnés pour porter atteinte aux intérêts fondamentaux de la Nation.
+
+      L'astroturfing désigne une technique consistant à donner l'impression qu'un sujet est un phénomène de masse par la diffusion coordonnée de publications pour atteindre une vaste audience.
+
+      Le bot désigne un programme informatique automatisé capable de simuler le comportement humain sur les réseaux sociaux pour publier, commenter ou partager des contenus.
+
+      Le copy-pasta désigne une technique consistant à copier et coller un bloc de texte ou un visuel à l'identique sur plusieurs plateformes pour amplifier la visibilité d'un message.
+
+      Le deepfake désigne un trucage audio ou vidéo utilisant l'intelligence artificielle pour imiter la voix ou le visage d'une personne de manière réaliste.
+
+      Le typosquatting désigne une technique consistant à enregistrer des noms de domaines avec des URL délibérément mal orthographiées pour tromper les internautes.
+
+      Le mode opératoire informationnel désigne l'ensemble des comportements, outils, tactiques et ressources utilisés par des acteurs malveillants lors d'opérations informationnelles.
+
+      L'Arcom désigne l'Autorité de régulation de la communication audiovisuelle et numérique qui coordonne la mise en œuvre du Règlement sur les services numériques en France.
+
+      La CNCCEP désigne la Commission nationale de contrôle de la campagne électorale en vue de l'élection présidentielle qui surveille la régularité des opérations électorales.
+
+      La CNIL désigne la Commission nationale de l'informatique et des libertés qui veille au respect des règles de protection des données personnelles.
+
+      La menace hybride désigne une activité coercitive coordonnée mêlant des méthodes conventionnelles et non conventionnelles pour compromettre la sécurité d'un État.
+
+COURS DÉTAILLÉ.
+
+I. COMPRENDRE LA MENACE DES INGÉRENCES NUMÉRIQUES ÉTRANGÈRES.
+
+   A. Définition et critères d'une opération d'ingérence.
+
+      Une opération d'ingérence numérique étrangère est définie par le décret n° 2026-70 du onze février deux mille vingt-six selon quatre critères cumulatifs.
+
+      Le premier critère concerne le contenu, qui doit comporter des allégations ou des imputations de faits manifestement inexactes ou trompeuses.
+
+      Le deuxième critère porte sur le comportement, impliquant l'usage de moyens inauthentiques ou coordonnés comme des bots, des trolls ou des faux comptes pour une diffusion artificielle et massive.
+
+      Le troisième critère est la finalité, qui consiste en l'atteinte aux intérêts fondamentaux de la Nation, notamment ses intérêts scientifiques, culturels, économiques ou son modèle démocratique.
+
+      Le quatrième critère concerne les auteurs, caractérisés par l'implication directe ou indirecte d'un État étranger ou d'une entité non-étatique étrangère.
+
+   B. Les trois tendances de fond de la menace.
+
+      La menace d'ingérence numérique étrangère est devenue particulièrement préoccupante en raison de la dégradation du contexte international.
+
+      Cette menace est qualifiée de persistante, car elle n'a épargné aucun scrutin en France depuis deux mille dix-sept.
+
+      Elle prend de nouveaux visages en raison des mutations numériques et technologiques constantes.
+
+      Enfin, la menace se professionnalise de plus en plus, comme cela a été observé lors des élections municipales de mars deux mille vingt-six.
+
+   C. Le rôle et les missions de Viginum.
+
+      Viginum est le service de vigilance et de protection contre les ingérences numériques étrangères, rattaché au Secrétariat général de la défense et de la sécurité nationale.
+
+      Créé le treize juillet deux mille vingt et un, ce service à compétence nationale a pour mission de détecter, caractériser et documenter les opérations d'ingérence numérique étrangère.
+
+      En période électorale, Viginum intervient lorsqu'une opération est de nature à altérer l'information des citoyennes et des citoyens.
+
+      Le service analyse les données accessibles publiquement sur les plateformes en ligne, les moteurs de recherche et les interfaces en ligne pour identifier des critères d'inauthenticité.
+
+      Viginum recherche notamment des phénomènes tels que les faux comptes, les comportements anormaux ou coordonnés et les contenus générés de manière artificielle.
+
+      Il fournit également des informations utiles aux autorités garantes des élections, comme la CNCCEP, l'Arcom et le Conseil constitutionnel.
+
+II. STRATÉGIES ET TECHNIQUES DES ACTEURS MALVEILLANTS.
+
+   A. Les grandes stratégies de déstabilisation.
+
+      Les acteurs malveillants cherchent d'abord à décrédibiliser la procédure électorale et les institutions chargées de l'organiser. Ils tentent de présenter le processus démocratique comme étant faussé, insincère ou manipulé pour remettre en question la légitimité des résultats.
+
+      Une autre stratégie consiste à provoquer la polarisation du débat politique autour de thématiques clivantes. En utilisant des sujets sensibles comme les politiques publiques ou les débats religieux, ils cherchent à accroître les divisions au sein de la population.
+
+      Les opérations visent également à instaurer une défiance vis-à-vis des médias d'information du pays cible. L'objectif est de pousser les citoyens vers des sources d'informations inauthentiques ou fabriquées de toutes pièces par des acteurs étrangers.
+
+      Enfin, les acteurs peuvent mener des opérations d'exposition réputationnelle visant une candidate, un candidat ou un parti politique. Ces manœuvres cherchent à modifier la perception de l'opinion publique en dénigrant ou en promouvant une figure politique.
+
+   B. Les modes opératoires et techniques de manipulation.
+
+      L'usurpation d'identité d'une institution ou d'un média légitime utilise souvent la technique du typosquatting pour tromper les internautes. Lors des élections municipales de deux mille vingt-six, le MOI pro-russe Storm-1516 a utilisé la charte graphique du site d'un candidat à la mairie de Paris.
+
+      La création de faux médias ou de faux reportages permet de blanchir des témoignages en leur donnant une apparence journalistique. En mars deux mille vingt-six, plus de cent noms de domaine en .fr imitant des sites de presse locaux ont été enregistrés.
+
+      Le recours à des comptes inauthentiques comme les bots permet d'amplifier artificiellement la visibilité de contenus. Les acteurs utilisent l'astroturfing pour donner l'illusion d'un sujet de masse ou le copy-pasta pour diffuser des blocs de texte identiques.
+
+      Certains acteurs détournent le système de publicités en ligne pour diffuser des contenus sponsorisés et polarisants. Un acteur privé non-étatique localisé au Vietnam a utilisé cette technique lors des élections municipales de mars deux mille vingt-six.
+
+      L'amplification peut aussi passer par l'usage dissimulé d'influenceurs rémunérés ou par connivence idéologique. Lors des élections présidentielles roumaines de deux mille vingt-quatre, plus de cent influenceurs cumulant huit millions d'abonnés ont été recrutés pour suivre un script.
+
+      La décontextualisation d'images ou de vidéos consiste à extraire un contenu de son origine pour le rattacher de façon trompeuse à un autre événement. Ce procédé a été observé lors des jeux Olympiques et Paralympiques de deux mille vingt-quatre en France.
+
+   C. L'usage de l'intelligence artificielle et des deepfakes.
+
+      L'intelligence artificielle générative permet de créer massivement du contenu textuel ou des enregistrements très réalistes. Ces outils servent à produire du contenu dit faux crédible pour appuyer des narratifs spécifiques.
+
+      Les deepfakes sont des trucages audio ou vidéo utilisant l'IA pour changer le visage d'une personne ou reproduire sa voix. Cette technique permet de fabriquer des identités synthétiques pour tromper l'audience.
+
+      Lors de l'élection présidentielle aux États-Unis en deux mille vingt-quatre, une vidéo générée par IA a usurpé l'identité d'un homme. Ce deepfake prétendait qu'il avait été harcelé par le colistier de Kamala HARRIS dans sa jeunesse.
+
+      L'usage de l'IA facilite également la création de variations multiples d'un même message pour saturer l'espace numérique. Cette capacité de production massive renforce l'efficacité des opérations d'ingérence numérique étrangère.
+
+III. IMPACT SUR LE DÉBAT PUBLIC ET ENJEUX DE COMMUNICATION.
+
+   A. Difficultés de mesure de l'impact réel.
+
+      Il est difficile de mesurer l'impact des opérations d'ingérence numérique étrangère sur le débat public.
+
+      Une lecture limitée aux indicateurs quantitatifs comme les vues ou les likes fournis par les plateformes est insuffisante pour analyser les effets sociologiques ou politiques.
+
+      La fiabilité de ces indicateurs ne peut être vérifiée, particulièrement lorsqu'il s'agit de faux comptes.
+
+   B. Risques de la communication réactive.
+
+      La communication réactive face à une opération d'ingérence numérique étrangère peut augmenter la visibilité d'une manœuvre informationnelle.
+
+      Cela risque d'élever son impact potentiel en lui donnant une empreinte dans l'opinion alors qu'il n'en avait pas jusqu'alors.
+
+      Certains acteurs malveillants utilisent des manœuvres parfois grossières pour provoquer une surréaction médiatique ou politique.
+
+      Ils exploitent cette réaction comme un indicateur clé de succès auprès de leurs bailleurs de fonds ou commanditaires.
+
+      La médiatisation des ingérences ne doit pas exagérer leur pouvoir de nuisance réel pour ne pas être contre-productive.
+
+   C. Critères d'évaluation d'une opération d'ingérence.
+
+      Pour décider de communiquer, il est nécessaire de prendre en compte plusieurs critères quantitatifs et qualitatifs.
+
+      Il faut vérifier si le contenu est présent sur une seule plateforme ou sur plusieurs et s'il cible des communautés particulières.
+
+      L'évaluation doit déterminer si le message est repris dans plusieurs langues ou par des personnalités influentes et des médias nationaux.
+
+      Il convient d'analyser si le message est particulièrement clivant ou s'il a déjà fait l'objet de débats dans le débat public.
+
+      L'observation d'appels à agir hors du champ numérique comme des manifestations ou des appels au boycott est également un critère important.
+
+      Enfin, il faut identifier l'acteur étranger à l'origine de l'opération et savoir s'il s'agit d'un mode opératoire informationnel connu de VIGINUM.
+
+IV. PROTECTION DES ÉQUIPES DE CAMPAGNE ET DES ORGANISATIONS.
+
+   A. Les bons réflexes en cas de menace.
+
+      En cas de menace informationnelle ciblant une organisation, il convient de vérifier systématiquement la source d'une information circulant sur les réseaux sociaux.
+
+      Il est conseillé de ne pas relayer une fausse information et de ne pas répondre systématiquement à une manipulation qui toucherait votre organisation.
+
+      Si la décision de communiquer est prise, il est préférable de ne pas relayer le contenu original pour ne pas lui donner de la visibilité, mais de faire une capture d'écran ou de l'évoquer sans ajouter de lien.
+
+      Les signalements doivent être effectués auprès des plateformes numériques pour l'usurpation d'identité ou les contenus contraires à leurs conditions générales d'utilisation.
+
+      Il faut informer l'Arcom à l'adresse contact-rsn@arcom.fr en l'absence de réponse aux signalements, ou utiliser la plateforme PHAROS pour les contenus illicites.
+
+      Les suspicions de fraude ou d'infraction au code électoral doivent être signalées à la police nationale ou la gendarmerie sur le site masecurite.interieur.gouv.fr.
+
+   B. Les leviers juridiques et sanctions applicables.
+
+      La loi organique du vingt-deux décembre deux mille vingt-deux permet de saisir le juge des référés via le référé civil codifié à l'article L. cent soixante-trois-2 du code électoral pour obtenir le retrait de contenus liés à un scrutin.
+
+      L'article 6-3 de la loi pour la confiance dans l'économie numérique crée une procédure accélérée au fond pour prévenir ou faire cesser un dommage.
+
+      Les articles 226-1-4 et 226-18 du code pénal sanctionnent le fait d'usurper ou d'utiliser de manière déloyale ou illicite l'identité ou des données à caractère personnel.
+
+      L'article 226-8 du code pénal peut s'appliquer aux vidéos générées par intelligence artificielle dans certains cas.
+
+      L'article vingt-sept de la loi de mille huit cent quatre-vingt-un sur la liberté de la presse concerne la publication de fausses nouvelles en vue de troubler la paix publique.
+
+      L'article 411-10 du code pénal vise les informations portant atteinte aux intérêts fondamentaux de la Nation pour servir une puissance étrangère, tandis que l'article L. quatre-vingt-dix-sept du code électoral traite du détournement de suffrage par des fausses nouvelles.
+
+      Le code électoral interdit l'utilisation à des fins de propagande électorale de tout procédé de publicité commerciale, y compris par voie électronique, pendant les six mois précédant le premier jour du mois d'une élection et jusqu'à la date où celle-ci est acquise, selon les articles L. quarante-huit-1 et L. cinquante-deux-1.
+
+      L'article L. quarante-neuf du code électoral interdit également toute diffusion de message de propagande électorale du vendredi à minuit avant le scrutin jusqu'à la clôture du vote.
+
+   C. Les autorités et institutions compétentes.
+
+      Le Conseil constitutionnel agit comme juge électoral en contrôlant l'éligibilité des candidats et la régularité des élections législatives, sénatoriales et présidentielles.
+
+      La Commission nationale de contrôle de la campagne électorale en vue de l'élection présidentielle surveille les différents aspects de la campagne, comme les réseaux sociaux, et peut intervenir pour faire cesser des agissements critiquables.
+
+      L'Arcom assure la coordination nationale pour les services numériques et supervise les risques systémiques sur les très grandes plateformes et moteurs de recherche en ligne.
+
+      La CNIL veille au respect de la protection des données personnelles et met en place un observatoire des élections pour signaler les pratiques comme le ciblage en ligne sans consentement.
+
+      VIGINUM est chargé de détecter, caractériser et documenter les opérations d'ingérence numérique étrangère susceptibles d'altérer l'information des citoyens.
+
+      VIGINUM informe la CNCCEP, l'Arcom et le Conseil constitutionnel de toute menace d'ingérence numérique étrangère visant l'élection.
+
+V. GUIDE PRATIQUE POUR LES CRÉATEURS DE CONTENUS.
+
+   A. Mécaniques de manipulation de l'influence.
+
+      Les acteurs malveillants utilisent le faux bon partenariat en faisant appel à des agences pour masquer l'identité réelle du commanditaire.
+
+      Le faux mouvement de foule ou astroturfing consiste à utiliser des comptes coordonnés comme des bots pour simuler un intérêt massif pour un sujet.
+
+      La technique du copy-pasta repose sur le copier-coller industriel de textes ou de visuels identiques sur plusieurs plateformes pour amplifier un message.
+
+      L'intermédiaire de l'intermédiaire utilise des agences comme des proxies pour rendre l'origine réelle d'une opération d'ingérence numérique étrangère difficile à identifier.
+
+      L'intelligence artificielle générative permet de créer massivement des contenus faux crédibles, des deepfakes ou des imitations de voix et de visages.
+
+   B. Identification des signaux d'alerte et red flags.
+
+      Un client qui refuse de révéler son nom ou une agence sans informations vérifiables constituent des signaux d'alerte majeurs.
+
+      Le budget bizarre ou une rémunération difficile à expliquer, comme une proposition de deux mille cinq cents euros pour un Reel, doit inciter à la prudence.
+
+      Le partenariat invisible est un red flag quand on vous demande de ne pas préciser qu'il s'agit d'une collaboration commerciale.
+
+      Les chiffres sortis de nulle part et les scripts imposés sans possibilité de vérifier les sources ou de discuter les affirmations sont suspects.
+
+      Une campagne coordonnée mais opaque où plusieurs créateurs reçoivent les mêmes messages sans explication claire du commanditaire est un indicateur de risque.
+
+   C. Checklist et réflexes pour préserver son indépendance.
+
+      Il est essentiel de vérifier qui finance réellement la campagne et de s'assurer que l'existence de l'entreprise est confirmée.
+
+      Les créateurs doivent s'assurer que les chiffres et affirmations du brief peuvent être vérifiés de manière indépendante.
+
+      La transparence est une obligation légale car dissimuler l'intention commerciale d'un contenu peut constituer une pratique commerciale trompeuse.
+
+      En période électorale, la publicité politique est strictement encadrée par l'article L. cinquante-deux-1 du code électoral, qui interdit l'usage de la publicité commerciale à des fins de propagande électorale pendant les six mois qui précèdent une élection.
+
+      Le réflexe fondamental consiste à ne pas répondre trop vite et à demander systématiquement des informations complémentaires sur le mandat et le budget.
+
+      En cas de doute, il convient de conserver les traces comme les emails et les captures d'écran datées pour pouvoir les signaler.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'influence légitime qui est le métier des marques et des associations avec la manipulation de l'information qui repose sur la dissimulation.
+
+      Une campagne d'influence n'est pas forcément une ingérence numérique étrangère, car cette dernière nécessite l'implication d'un État ou d'une entité étrangère et l'usage de moyens inauthentiques.
+
+      La visibilité d'une manœuvre ne doit pas être confondue avec son impact réel, car une communication réactive peut involontairement amplifier la portée d'une opération malveillante.
+
+      Il est important de distinguer l'engagement organique, qui est spontané, de l'amplification coordonnée réalisée par des réseaux de comptes ou des bots.
+
+      L'usage de l'intelligence artificielle n'est pas systématiquement malveillant, mais il devient problématique lorsqu'il sert à créer des deepfakes ou à usurper une identité.
+
+EXEMPLES CITÉS.
+
+      Lors des élections municipales de mars deux mille vingt-six, le MOI pro-russe Storm-1516 a usurpé la charte graphique du site d'un candidat à la mairie de Paris pour diffuser de fausses informations.
+
+      En mai deux mille vingt et un, des YouTubeurs français ont reçu une proposition de partenariat pour discréditer le vaccin Pfizer-BioNTech sans révéler l'identité du commanditaire.
+
+      Pendant les élections présidentielles roumaines de deux mille vingt-quatre, plus de cent influenceurs cumulant huit millions d'abonnés ont été recrutés pour diffuser des messages selon un script précis.
+
+      Lors des jeux Olympiques et Paralympiques de deux mille vingt-quatre, des comptes ont diffusé un montage vidéo de véhicules en feu à Paris qui provenait en réalité de violences urbaines de juillet deux mille vingt-trois.
+
+      L'article L. quarante-huit-1 du code électoral étend aux services de communication au public par voie électronique l'interdiction de la publicité commerciale à des fins de propagande électorale pendant les six mois précédant l'élection.

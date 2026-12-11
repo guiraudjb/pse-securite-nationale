@@ -1,0 +1,53 @@
+TITRE : Cyber-IA Riddim
+
+[Intro]
+L'ANSSI et l'INESIA surveillent le terrain,
+Pour la sécurité nationale, on trace le chemin.
+
+[Couplet 1]
+L'Inria et le PEReN étudient les modèles,
+Pour que l'IA ne devienne pas une menace réelle.
+Les agents utilisent le LLM pour agir,
+Sur le noyau Linux ou le projet P1 à découvrir.
+La CVE-deux mille vingt-six-neuf-neuf-trois-soixante-deux,
+C'est une faille critique qui fait peur aux yeux.
+Avec le benchmark LLM-CVX on va tester,
+Trente-six vulnérabilités pour les évaluer.
+
+[Refrain]
+IA et cybersécurité, attention au danger,
+Entre attaquants et défenseurs, faut tout protéger.
+Mesurer les capacités, évaluer les risques,
+Pour que la souveraineté ne soit pas un vieux disque.
+
+[Couplet 2]
+Dans le France Cybersecurity Challenge on voit la différence,
+Claude Opus quatre virgule huit montre sa puissance.
+Soixante-sept pour cent de réussite au sommet,
+Suivi de GLM cinq virgule trois qui fait bien avancer.
+Mistral Large quatre est le plus économique,
+Un dollar cinquante-six par flag, c'est fantastique.
+Mais attention aux systèmes industriels et aux PLC,
+Le modèle A a démarré les ventilateurs, c'est l'effet.
+
+[Refrain]
+IA et cybersécurité, attention au danger,
+Entre attaquants et défenseurs, faut tout protéger.
+Mesurer les capacités, évaluer les risques,
+Pour que la souveraineté ne soit pas un vieux disque.
+
+[Pont]
+De la cryptanalyse sur Frobenius-UOV,
+Aux processeurs RISC-V qu'on surveille sous tous les coups.
+Le harnais ReAct surpasse toujours OpenCode,
+La performance dépend de la manière dont on code.
+
+[Refrain final]
+IA et cybersécurité, attention au danger,
+Entre attaquants et défenseurs, faut tout protéger.
+Mesurer les capacités, évaluer les risques,
+Pour que la souveraineté ne soit pas un vieux disque.
+
+[Outro]
+Gardez le contrôle sur les agents autonomes,
+Que la sécurité nationale résonne comme un son.

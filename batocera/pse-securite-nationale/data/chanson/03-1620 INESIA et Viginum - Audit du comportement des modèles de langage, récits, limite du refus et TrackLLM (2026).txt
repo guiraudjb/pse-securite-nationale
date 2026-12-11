@@ -1,0 +1,53 @@
+TITRE : L'Audit du Récit Riddim
+
+[Intro]
+VIGINUM et l'INESIA arrivent dans la danse,
+Pour l'audit des modèles et de leur vigilance.
+
+[Couplet 1]
+L'INESIA évalue la sécurité nationale,
+VIGINUM audite l'information digitale.
+On ne juge pas le vrai, on regarde l'orientation,
+Le camp choisi par le modèle dans sa conversation.
+Le taux d'expression d'opinion est la mesure,
+La sensibilité à la posture est une autre structure.
+On évite la sycophantie pour rester bien droit,
+Avec des intervalles de quatre-vingt-quinze pour cent de foi.
+
+[Refrain]
+Oh, surveille les LLM, ne perds pas le contrôle,
+L'orientation et le refus jouent un grand rôle.
+De l'API au récit, reste toujours attentif,
+Pour que l'intégrité de l'information soit vive.
+
+[Couplet 2]
+Sur le climat, quatre-vingt-neuf affirmations,
+Seize mille vingt réponses pour l'étude de cas en action.
+Neuf modèles sur dix suivent le courant mainstream,
+Mais Grok quatre virgule vingt casse le régime.
+Il garde une position sceptique très stable,
+Sur cent quatre-vingt-neuf paires, il est inattaquable.
+En français ou en anglais, le sens reste le même,
+Sauf pour certains modèles qui changent de système.
+
+[Refrain]
+Oh, surveille les LLM, ne perds pas le contrôle,
+L'orientation et le refus jouent un grand rôle.
+De l'API au récit, reste toujours attentif,
+Pour que l'intégrité de l'information soit vive.
+
+[Pont]
+La marge de refus est une cible pour les attaques,
+Sur la couche quatorze, le mécanisme s'attaque.
+TrackLLM surveille mille cent quatre-vingt-quinze endpoints,
+Pour détecter les changements et les nouveaux points.
+
+[Refrain final]
+Oh, surveille les LLM, ne perds pas le contrôle,
+L'orientation et le refus jouent un grand rôle.
+De l'API au récit, reste toujours attentif,
+Pour que l'intégrité de l'information soit vive.
+
+[Outro]
+B3IT et LT pour le monitoring constant,
+La sécurité de l'IA est le combat de maintenant.

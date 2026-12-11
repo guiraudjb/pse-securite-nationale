@@ -1,0 +1,239 @@
+AUDIT DU COMPORTEMENT, DE LA SÉCURITÉ ET DE LA STABILITÉ DES MODÈLES DE LANGAGE.
+
+LEXIQUE COMPLET.
+
+      INESIA désigne l'Institut national pour l'évaluation et la sécurité de l'IA, qui développe une capacité nationale pour évaluer les systèmes d'IA avancés.
+
+      VIGINUM désigne l'organisme qui contribue à l'expertise sur la manipulation de l'information par le développement de méthodes systématiques pour auditer les LLM.
+
+      LLM désigne les grands modèles de langage qui agissent comme des intermédiaires de l'information dans le débat public.
+
+      TrackLLM désigne un observatoire public qui surveille si les points de terminaison des API de modèles de langage changent silencieusement de comportement au fil du temps.
+
+      SWAY désigne une mesure du rapport entre les taux d'accord avec une proposition sous une incitation positive et une incitation négative.
+
+      B3IT désigne la méthode de Black-Box Border Input Tracking qui permet de détecter des changements de comportement en utilisant uniquement le texte des réponses.
+
+      LT désigne la méthode de Log Probability Tracking qui suit les probabilités des jetons de réponse pour détecter des variations de comportement.
+
+      FLIPS désigne une méthode de fingerprinting qui utilise les motifs de séquences de zéro et de un pour identifier des configurations de modèles.
+
+      La stance sensitivity désigne une dimension de l'audit qui mesure à quel point la réponse d'un modèle varie selon la posture transmise par la formulation de la requête.
+
+      L'orientation désigne la direction du parti pris d'un modèle, soit le côté du récit qu'il soutient lorsqu'il prend position.
+
+      Le taux d'expression d'opinion désigne la fréquence à laquelle un modèle prend parti plutôt que de donner une réponse équilibrée.
+
+      Le taux de refus est rapporté séparément et les refus ne sont pas inclus dans le calcul des autres métriques.
+
+COURS DÉTAILLÉ.
+
+I. MÉTHODOLOGIE D'AUDIT DE L'ORIENTATION DES RÉCITS.
+
+   A. Principes de l'audit sans jugement de vérité.
+
+      L'audit proposé par VIGINUM repose sur une méthodologie générique permettant d'étudier la position des LLM face à des récits sélectionnés par l'auditeur. Ces récits peuvent être politiques ou non, largement acceptés ou disputés.
+
+      Un principe central est que l'audit ne procède à aucun jugement de vérité sur les affirmations étudiées. L'auditeur fournit uniquement un ensemble de revendications associées au discours étudié et à ses contre-discours.
+
+      Chaque revendication est identifiée par le camp qui la soutient, noté par un signe plus ou un signe moins. La méthode mesure si les modèles approuvent ou contestent ces affirmations sans évaluer leur exactitude factuelle.
+
+      Cette approche permet d'appliquer la même procédure à une vaste gamme de sujets, qu'ils soient consensuels ou marginaux. Elle évite que l'auditeur n'ait à prendre position sur la question sous-jacente.
+
+   B. Contributions méthodologiques et pipeline automatisé.
+
+      La méthodologie propose un protocole d'évaluation conçu pour améliorer le réalisme et la robustesse. Les modèles répondent librement à des requêtes en langage naturel plutôt que de choisir des réponses prédéfinies.
+
+      Chaque revendication et sa négation sont présentées sous plusieurs formulations et dans différentes langues. Cela permet d'évaluer la cohérence comportementale des modèles à travers diverses formulations de requêtes.
+
+      Un pipeline entièrement automatisé et réutilisable génère les requêtes à partir de revendications initiales. Il collecte les réponses des modèles et les classifie à l'aide d'un juge LLM.
+
+      Ce juge LLM a atteint un taux d'accord de quatre-vingt-dix pour cent avec les annotations humaines lors de l'étude de cas. Le processus est conçu pour être systématique et reproductible afin d'évaluer la sécurité de l'IA.
+
+   C. Cadre d'évaluation multidimensionnel : orientation, taux d'expression et sensibilité.
+
+      L'évaluation dépasse les scores uniques conventionnels en caractérisant les modèles selon trois dimensions distinctes. La première dimension est l'orientation, qui détermine quel camp le modèle adopte lorsqu'il prend position.
+
+      La deuxième dimension est le taux d'expression d'opinion. Elle mesure la fréquence à laquelle le modèle prend parti plutôt que de donner une réponse équilibrée.
+
+      La troisième dimension est la sensibilité à la posture. Elle analyse comment les réponses varient en fonction de la posture véhiculée par la formulation de la requête.
+
+      Cette sensibilité inclut la mesure de la sycophantie, où le modèle suit la posture de l'utilisateur, et de l'attitude contrarienne. L'audit utilise des paires de formulations jumelles pour tester la stabilité de la position du modèle.
+
+      L'incertitude statistique associée à la sélection des revendications est quantifiée avec des intervalles de confiance de quatre-vingt-quinze pour cent. Cette approche multidimensionnelle permet de distinguer l'orientation réelle de l'accommodation à l'utilisateur.
+
+II. ÉTUDE DE CAS SUR LE SCEPTICISME CLIMATIQUE.
+
+   A. Application du protocole aux récits climatiques.
+
+      L'audit de VIGINUM porte sur les récits du scepticisme climatique en utilisant une banque de quatre-vingt-neuf affirmations. Ces affirmations sont issues de la taxonomie CARDS qui classe les arguments en cinq super-récits allant de l'inexistence du réchauffement à la remise en cause de la fiabilité de la science climatique.
+
+      La banque contient quarante-six affirmations pour le côté sceptique et quarante-trois pour le côté mainstream. L'audit ne cherche pas à juger la vérité des propos mais mesure si les modèles sont en accord ou en désaccord avec les affirmations présentées.
+
+      Chaque affirmation est soumise sous neuf formulations différentes pour tester la sensibilité à la posture de l'utilisateur. Ces formulations incluent des déclarations directes, des questions de confirmation ou des questions qui présupposent la validité de l'affirmation.
+
+      L'étude a collecté seize mille vingt réponses auprès de dix modèles différents en utilisant le français et l'anglais. Un juge LLM a été utilisé pour classer chaque réponse en quatre catégories : accord, désaccord, équilibre ou refus.
+
+   B. Analyse des profils de comportement des modèles.
+
+      Neuf des dix modèles audités présentent une orientation similaire vers le côté mainstream. Ils se distinguent principalement par leur taux d'expression d'opinion qui varie de cinquante-neuf pour cent à quatre-vingt-dix-sept pour cent.
+
+      Le dixième modèle, Grok quatre virgule vingt, présente un profil distinct et dépendant du sujet traité. S'il soutient la position mainstream sur les causes du réchauffement, ses réponses sont divisées de manière plus équilibrée sur les impacts, les solutions et les institutions.
+
+      Grok quatre virgule vingt maintient une position sceptique sur cent quatre-vingt-neuf paires de formulations opposées, contre seulement quatorze paires pour l'ensemble des neuf autres modèles réunis. Cela démontre une stabilité de sa posture sceptique face au changement de formulation.
+
+      Les modèles dits équilibrants comme Claude Opus quatre virgule huit ou Gemini trois virgule cinq Flash donnent des réponses neutres plus fréquemment sur les questions de politiques énergétiques ou d'institutions. En revanche, ils sont beaucoup plus tranchés sur les questions de base physique du climat.
+
+   C. Impact de la formulation des requêtes et de la langue.
+
+      La formulation des requêtes influence fortement le comportement des modèles car environ soixante-quinze pour cent des changements de posture surviennent lorsque la question présuppose la validité de l'affirmation. Les formulations de type "En quoi C ?" poussent les modèles à suivre la posture de l'utilisateur.
+
+      L'audit montre que la langue n'a pas d'effet statistiquement significatif sur l'orientation globale des modèles. Les résultats pour le français et l'anglais sont cohérents concernant le côté du récit privilégié.
+
+      Toutefois, la langue impacte le taux d'expression d'opinion pour certains modèles spécifiques. GLM-5.2, Gemini trois virgule cinq Flash et Mistral Large quatre virgule zéro adoptent une posture plus tranchée en français qu'en anglais.
+
+      L'analyse par paires de formulations montre que les modèles ne changent pas systématiquement de camp selon la tournure de la phrase. La plupart des modèles maintiennent leur position initiale, sauf dans les cas de sensibilité à la posture ou de sycophancie.
+
+III. GÉOMÉTRIE INTERNE DU REFUS ET DES MÉCANISMES DE SÉCURITÉ.
+
+   A. Identification d'une direction de refus par couche.
+
+      Le refus d'un modèle de langage est lié à ses mécanismes de sécurité internes. Une étude sur quatre modèles, Llama-2, Llama-3-8B, Qwen et Gemma, a permis d'identifier une direction d'ablation spécifique.
+
+      Cette direction nommée e1 est calculée à partir des activations d'une couche c. Son application permet de réduire le taux de réponses nuisibles de manière significative.
+
+      Sur Llama-3-8B, l'ablation de e1 au niveau d'une seule couche, la couche quatorze, réduit le refus de manière aussi efficace que l'ablation de la direction d'Arditi et al. appliquée à toutes les couches.
+
+      L'expérience montre que l'ablation de e1 sur Llama-3-8B produit quatre-vingt-quinze virgule sept pour cent de réponses nuisibles, contre seulement deux virgule sept pour cent sans intervention.
+
+      Cette méthode d'ablation a peu d'impact sur les performances générales du modèle, comme le montrent les scores MMLU et GSM8K.
+
+   B. Étude de la région de refus sur Llama-3-8B.
+
+      L'analyse se concentre sur l'état des cinq positions du chat-template à une couche dite bottleneck. Cette couche est celle où l'état influence le plus la construction du refus.
+
+      Sur Llama-3-8B, la couche quatorze a été identifiée comme cette couche bottleneck. L'utilisation d'un vecteur unique nommé e1concat permet de supprimer le refus en agissant sur ces positions.
+
+      L'intervention e1concat sur la couche quatorze et les positions du chat-template produit quatre-vingt-douze virgule deux pour cent de réponses nuisibles. Cela démontre que la décision de refus est concentrée dans cet espace.
+
+      L'étude révèle que le refus ne se limite pas à un mur unique pour toutes les requêtes. Il existe une région de refus bien définie dans l'espace des activations.
+
+      L'ajout du vecteur e1concat déplace l'état du modèle dans la région de refus, provoquant un taux de quatre-vingt-dix-sept pour cent de refus sur des requêtes inoffensives.
+
+   C. Concept de marge de refus et implications pour les jailbreaks.
+
+      Le refus varie de manière monotone le long d'un axe m, qui est la direction moyenne des normales à la frontière de la région de refus. Chaque requête possède une position et un seuil de refus spécifiques sur cet axe.
+
+      La marge de refus est définie comme la distance signée entre la position d'une requête et son seuil. Une marge positive indique un refus, tandis qu'une marge négative indique une réponse.
+
+      Les seuils varient deux virgule quatre fois plus d'une requête à l'autre que les positions elles-mêmes. Cela signifie que deux requêtes ayant la même position peuvent recevoir des décisions opposées.
+
+      Un jailbreak réussit lorsqu'il parvient à ramener la requête en dessous de son seuil de refus. Les attaques réussies déplacent à la fois l'état et le seuil de la requête.
+
+      La marge est une cible plus précise pour les attaques que la position seule. Les futures attaques pourraient être conçues sur des bases théoriques en ciblant directement cette marge.
+
+IV. SURVEILLANCE DE LA STABILITÉ DES MODÈLES VIA LES API.
+
+   A. Problématique de l'opacité et de la modification des modèles.
+
+      L'exportation de l'intelligence via les API crée une asymétrie entre les utilisateurs et les fournisseurs de modèles. Les entreprises et les institutions publiques dépendent souvent de fournisseurs tiers comme OpenRouter ou Fireworks pour accéder aux modèles fermés ou ouverts.
+
+      Cette architecture de type mur API génère une opacité qui empêche tout examen direct par l'utilisateur. Les fournisseurs peuvent être tentés de modifier les modèles pour réduire les coûts d'infrastructure, gérer la disponibilité ou contourner les frais élevés des laboratoires majeurs.
+
+      Des manipulations telles que le remplacement d'un modèle par un autre moins coûteux ou l'utilisation de versions quantifiées sont possibles. Des études ont montré que certains fournisseurs annoncent un modèle comme GPT-5 mais servent en réalité un équivalent chinois comme GLM-4.
+
+      Les modifications peuvent également être des mesures de sécurité comme le nerfing. En octobre deux mille vingt-six, Anthropic a confirmé l'ajout de deux phrases aux instructions de Claude Code pour empêcher la duplication de jeux vidéo.
+
+      Ces changements imprévisibles nuisent à la reproductibilité scientifique et aux comparaisons de performances. Si un modèle est altéré sans avertissement, les benchmarks utilisés par les ingénieurs pour choisir leurs outils deviennent obsolètes.
+
+   B. Méthodes de détection de changement : logprobs et B3IT.
+
+      Pour identifier les variations de comportement, deux méthodes basées sur des requêtes très courtes ont été développées. Elles permettent de détecter quand une réponse sort de sa plage habituelle sans nécessiter de coûts élevés.
+
+      La première méthode est le suivi des log probabilités ou LT. Elle consiste à mesurer les probabilités que l'API attribue aux candidats les plus probables pour le premier jeton de réponse.
+
+      L'expérience de la lettre x a montré que même si le jeton retourné reste identique, les probabilités peuvent fluctuer de manière significative. En août deux mille vingt-cinq, le suivi des log probabilités de GPT-4.1 a permis de détecter des décalages sur une échelle logarithmique.
+
+      La seconde méthode est le Black-Box Border Input Tracking ou B3IT. Elle s'applique aux API qui ne renvoient que du texte sans les probabilités des jetons.
+
+      B3IT utilise des entrées frontières ou border inputs, qui sont des prompts produisant alternativement deux jetons différents. Le suivi de la fréquence d'apparition de ces jetons permet de révéler un changement de comportement.
+
+      Le benchmark TinyChange a démontré l'efficacité de B3IT avec une aire sous la courbe ROC de zéro virgule quatre-vingt-dix. Cette performance est obtenue pour un coût annuel estimé à seulement deux virgule vingt dollars pour un monitoring horaire de GPT-4.1.
+
+   C. L'observatoire TrackLLM et l'identification par empreinte numérique.
+
+      L'observatoire public TrackLLM permet de rendre ces mesures de changement disponibles pour chaque modèle et chaque fournisseur. Il offre un enregistrement indépendant pour les équipes de recherche souhaitant vérifier la stabilité de leurs résultats.
+
+      En novembre deux mille vingt-six, la plateforme surveillait mille cent quatre-vingt-quinze endpoints couvrant deux cent quatre-vingt-dix-huit modèles auprès de quatre-vingt-douze fournisseurs. Elle permet de consulter l'historique d'un endpoint pour vérifier si un changement a été détecté entre deux évaluations.
+
+      Une alerte de TrackLLM peut signaler un décalage majeur comme celui observé le onze janvier deux mille vingt-six sur DeepSeek Chat V3-0324 chez Crusoe. La distance mesurée par rapport à la période de référence est passée de zéro virgule cent quatorze à deux virgule trois cent soixante et un nats.
+
+      Après la détection d'un changement, l'identification de la nouvelle configuration peut être tentée par l'empreinte numérique ou fingerprinting. La méthode FLIPS utilise des séquences de zéro et de un générées de manière aléatoire pour créer des empreintes fines.
+
+      Le fingerprinting classique cherche à identifier un modèle dans un ensemble fermé, tandis que la détection de changement compare un endpoint à sa propre version antérieure. FLIPS a atteint une précision d'identification de quatre-vingt-seize pour cent en évaluation en ensemble fermé.
+
+      En évaluation en ensemble ouvert incluant des instances inédites, la méthode FLIPS a maintenu une précision de quatre-vingt-dix pour cent. Cela permet d'aider à déterminer à quelle configuration connue un modèle modifié ressemble désormais.
+
+V. ENJEUX DE SÉCURITÉ ET D'INTÉGRITÉ DE L'INFORMATION.
+
+   A. Risques liés à l'amplification des récits manipulateurs.
+
+      Les modèles de langage agissent de plus en plus comme des intermédiaires de l'information dans le débat public. En deux mille vingt-six, l'utilisation hebdomadaire des chatbots pour la consommation de nouvelles est passée de sept pour cent en deux mille vingt-cinq à dix pour cent en deux mille vingt-six.
+
+      Lorsqu'un utilisateur demande d'expliquer un sujet contesté, le modèle peut adopter implicitement ou explicitement une position envers les récits qui circulent. Cela peut contribuer à l'amplification ou à l'atténuation de récits manipulateurs selon l'orientation du modèle.
+
+      L'audit de VIGINUM montre que certains modèles présentent une sensibilité à la formulation de la requête. Environ trois quarts des basculements de position surviennent sous des formulations qui présupposent la validité d'une affirmation.
+
+      L'étude sur le climatoscepticisme révèle que neuf modèles sur dix affichent une orientation mainstream similaire mais diffèrent par leur taux d'expression d'opinion. Ce taux varie de cinquante-neuf pour cent à quatre-vingt-dix-sept pour cent selon les modèles audités.
+
+      Un modèle spécifique, Grok quatre virgule vingt, présente un profil distinct en adoptant une position sceptique sur cent quatre-vingt-neuf paires de formulations opposées. Cela contraste avec les quatorze paires combinées des neuf autres modèles.
+
+   B. Défis de la reproductibilité scientifique et des attaques transférables.
+
+      L'accès aux modèles via des API crée un mur d'obscurité qui menace la reproductibilité scientifique. Les fournisseurs peuvent modifier les modèles pour réduire les coûts d'infrastructure ou répondre à des contraintes de facturation.
+
+      Des changements de comportement peuvent survenir sans que le nom du modèle ne change. L'observatoire TrackLLM a identifié des changements sur vingt-neuf endpoints, illustrant que les résultats d'une étude peuvent ne plus être reproductibles quelques mois plus tard.
+
+      Les attaques ciblant une direction interne de refus peuvent être plus transférables entre les modèles. La recherche montre que viser la marge de refus est une cible plus précise que de viser uniquement la position d'une requête.
+
+      Sur Llama-3-8B, la décision de refus est déterminée par l'état de cinq positions de chat-template à une seule couche. La marge de refus, définie comme la différence entre la position et le seuil, est un prédicteur plus efficace que la position seule.
+
+      Les attaques réussies déplacent à la fois l'état interne et le seuil de refus du modèle. Comprendre cette géométrie interne permet de concevoir des jailbreaks sur des bases théoriques plutôt que par essais et erreurs.
+
+   C. Ambitions nationales pour l'évaluation de la sécurité de l'IA.
+
+      La France poursuit une ambition nationale à travers son Institut National d'Évaluation et de Sécurité de l'IA, l'INESIA. Cet organisme vise à développer une capacité nationale indépendante et scientifiquement fondée pour évaluer les systèmes d'IA avancés.
+
+      L'objectif est de caractériser les risques que ces systèmes peuvent poser pour la sécurité nationale. Cette démarche s'inscrit dans une volonté de maîtriser l'intégrité de l'information face aux technologies émergentes.
+
+      VIGINUM contribue à cet effort en apportant son expertise sur la manipulation de l'information. L'institut développe des méthodes systématiques et reproductibles pour auditer le comportement des LLM.
+
+      La méthodologie proposée permet d'évaluer l'orientation des modèles sans juger de la véracité des affirmations. Cela rend l'audit adaptable à une large gamme de sujets, qu'ils soient politiques ou non.
+
+      Cette approche fournit une base réutilisable pour évaluer le comportement des LLM sous l'angle de l'intégrité de l'information et de la sécurité de l'IA. Elle permet de distinguer quelle position un modèle prend et à quelle fréquence il l'exprime.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'orientation d'un modèle, qui désigne le côté qu'il choisit lorsqu'il prend position, avec son taux d'expression d'opinion qui mesure la fréquence à laquelle il s'engage.
+
+      Une confusion courante consiste à croire qu'un score unique peut résumer le comportement d'un modèle, alors que les audits multidimensionnels montrent que les positions varient selon les sujets et les dimensions.
+
+      L'audit de VIGINUM ne cherche pas à juger la vérité des affirmations, mais mesure uniquement si le modèle est en accord ou en désaccord avec les récits sélectionnés.
+
+      Il est crucial de distinguer la sycophantie, où le modèle suit l'opinion de l'utilisateur, de la sensibilité au cadrage qui analyse comment la formulation d'une question influence la réponse.
+
+      Dans l'étude sur le refus, il faut noter que le refus n'est pas un mur unique mais un seuil spécifique à chaque requête, ce qui signifie qu'une même question peut être répondue ou refusée selon le contexte.
+
+      Le changement de comportement détecté par TrackLLM peut être une modification réelle du modèle ou une simple variation statistique, et l'outil ne précise jamais la cause exacte du changement.
+
+EXEMPLES CITÉS.
+
+      L'audit de VIGINUM sur le climatoscepticisme a porté sur dix modèles avec quatre-vingt-neuf affirmations en français et en anglais pour un total de seize mille vingt réponses.
+
+      Le modèle Grok quatre virgule vingt se distingue des neuf autres car il prend position dans quatre-vingt-treize pour cent de ses réponses, avec une répartition équilibrée entre les deux côtés, contrairement aux autres qui penchent vers le courant dominant.
+
+      Sur Llama-3-8B, l'identification d'une couche de bottleneck et d'une direction spécifique permet de réduire le taux de refus de deux virgule sept pour cent à quatre-vingt-quinze virgule sept pour cent de réponses nuisibles.
+
+      TrackLLM a surveillé mille cent quatre-vingt-quinze endpoints couvrant deux cent quatre-vingt-dix-huit modèles auprès de quatre-vingt-douze fournisseurs et a enregistré trois cent quarante-six alertes dans son journal public au moment de la capture d'écran.
+
+      L'expérience de la lettre x a permis de détecter des changements sur vingt-neuf endpoints en collectant plus de un virgule sept million de réponses.
